@@ -1,0 +1,89 @@
+<!DOCTYPE html> 
+<html lang="ca"> 
+
+<head> 
+  <meta charset="UTF-8"> 
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Adapta la pàgina a pantalles de mòbil -->
+  <title>Formulari de registre</title> 
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+  <main> <!-- Contingut principal de la pàgina -->
+    <h1>Formulari de registre</h1> 
+
+    <form id="formulari" novalidate> <!-- Formulari; id per localitzar-lo amb JS; novalidate desactiva la validació automàtica del navegador -->
+
+      <!-- ( NOM I COGNOMS ) -->
+      <div class="camp"> 
+        <label for="nom">Nom i cognoms</label> <!-- Etiqueta; for="nom" la vincula amb l'input amb id="nom" -->
+        <input type="text" id="nom"> <!-- Camp de text; l'id permet agafar-lo amb JS -->
+        <span class="error" id="error-nom"></span> <!-- Espai buit on JS escriurà el missatge d'error -->
+      </div> <!-- Final del camp nom -->
+
+      <!-- ( RANG D'EDAT ) -->
+      <div class="camp"> 
+        <label for="edat">Rang d'edat</label> <!-- Etiqueta vinculada al select amb id="edat" -->
+        <select id="edat"> <!-- Llista desplegable -->
+          <option value="">Selecciona una opció</option> <!-- Opció per defecte; value buit = no vàlida -->
+          <option value="0-17">0–17</option> 
+          <option value="18-25">18–25</option> 
+          <option value="26-40">26–40</option> 
+          <option value="41-55">41–55</option> 
+          <option value="56-65">56–65</option> 
+          <option value="65+">Més de 65</option> 
+        </select> 
+        <span class="error" id="error-edat"></span> <!-- Lloc per al missatge d'error de l'edat -->
+      </div> 
+
+      <!-- ( CODI POSTAL ) -->
+      <div class="camp"> 
+        <label for="cp">Codi postal</label> <!-- Etiqueta vinculada a l'input amb id="cp" -->
+        <input type="text" id="cp" inputmode="numeric"> <!-- Text (no number, per no perdre zeros inicials); inputmode mostra teclat numèric al mòbil -->
+        <span class="error" id="error-cp"></span> <!-- Lloc per al missatge d'error del codi postal -->
+      </div> 
+
+      <!-- ( CORREU ELECTRÒNIC ) -->
+      <div class="camp"> 
+        <label for="correu">Correu electrònic</label> <!-- Etiqueta vinculada a l'input amb id="correu" -->
+        <input type="text" id="correu"> <!-- type="text" (no "email") perquè la validació la programem nosaltres -->
+        <span class="error" id="error-correu"></span> <!-- Lloc per al missatge d'error del correu -->
+      </div> 
+
+      <!-- ( CONTRASENYA ) -->
+      <div class="camp"> 
+        <label for="contrasenya">Contrasenya</label> <!-- Etiqueta vinculada a l'input amb id="contrasenya" -->
+        <input type="password" id="contrasenya"> <!-- type="password" amaga el text amb punts -->
+        <button type="button" id="mostra-contrasenya">Mostra</button> <!-- Botó per mostrar/ocultar; type="button" evita que enviï el formulari -->
+        <span class="error" id="error-contrasenya"></span> <!-- Lloc per al missatge d'error de la contrasenya -->
+      </div> 
+
+      <!-- ( CONFIRMACIÓ DE CONTRASENYA ) -->
+      <div class="camp"> 
+        <label for="confirmacio">Confirma la contrasenya</label> <!-- Etiqueta vinculada a l'input amb id="confirmacio" -->
+        <input type="password" id="confirmacio"> <!-- Segon camp de contrasenya, oculta el text -->
+        <button type="button" id="mostra-confirmacio">Mostra</button> <!-- Botó per mostrar/ocultar la confirmació -->
+        <span class="error" id="error-confirmacio"></span> <!-- Lloc per al missatge si no coincideix -->
+      </div> 
+
+      <!-- ( PRIVACITAT ) -->
+      <div class="camp"> 
+        <input type="checkbox" id="privacitat"> <!-- Casella de verificació obligatòria -->
+        <label for="privacitat">Accepto la política de privacitat</label> <!-- Text clicable que marca la casella -->
+        <span class="error" id="error-privacitat"></span> <!-- Lloc per al missatge si no s'ha marcat -->
+      </div> 
+
+      <!-- ( BOTONS ) -->
+      <div class="botons"> <!-- Contenidor dels dos botons del formulari -->
+        <button type="button" id="esborrar">Esborrar</button> <!-- Botó per netejar el formulari  -->
+        <button type="submit" id="enviar">Enviar</button> <!-- Botó que envia el formulari i activa la validació final -->
+      </div> 
+    </form> 
+
+    <!-- ========== RESUM DE DADES ========== -->
+    <section id="resum" hidden></section> <!-- Zona on JavaScript mostrarà el resum; hidden = amagada de moment -->
+  </main> 
+
+  <script src="js/formulari.js"></script> 
+</body> 
+</html> 
