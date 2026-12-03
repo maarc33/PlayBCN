@@ -1,0 +1,142 @@
+/* ========== ESTIL GENERAL ========== */
+body {
+  font-family: Arial, sans-serif;   /* Tipus de lletra de tota la pàgina */
+  background-color: #e79146;        
+  color: #150745;                   
+  margin: 0;                        
+  padding: 20px;                    /* Separació entre el contingut i la vora de la finestra */
+}
+
+main {
+  max-width: 500px;                 /* El formulari no passa mai de 500px d'ample */
+  margin: 0 auto;                   /* Marge automàtic als costats: el centra horitzontalment */
+  background-color: #ffffff;        /* Targeta blanca sobre el fons */
+  padding: 25px 30px;               /* Espai interior: 25px dalt/baix, 30px esquerra/dreta */
+  border-radius: 10px;              /* Cantonades arrodonides */
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1); /* Ombra suau que la fa destacar */
+}
+
+h1 {
+  font-size: 1.6em;                 /* Mida del títol */
+  text-align: center;               /* Centrat */
+  color: #300fe9;                   /* Verd fosc */
+  margin-top: 0;                    /* Treu el marge superior per no allunyar-lo de la vora */
+}
+
+/* ========== CAMPS DEL FORMULARI ========== */
+.camp {
+  margin-bottom: 18px;              /* Separació entre un camp i el següent */
+}
+
+.camp label {
+  display: block;                   /* L'etiqueta ocupa tota una línia, l'input queda a sota */
+  font-weight: bold;                /* Text en negreta */
+  margin-bottom: 5px;               /* Espai entre l'etiqueta i l'input */
+}
+
+.camp input[type="text"],
+.camp input[type="password"],
+.camp select {
+  width: 100%;                      /* Ocupen tot l'ample disponible */
+  padding: 8px;                     
+  font-size: 1em;                   
+  border: 1px solid #b0bac5;        /* Vora fina grisa */
+  border-radius: 5px;               
+  box-sizing: border-box;           
+}
+
+/* Les contrasenyes deixen espai a la dreta per al botó Mostra.
+   Fem servir l'id perquè JS canvia el type a "text" i així l'ample no canvia. */
+#contrasenya,
+#confirmacio {
+  width: calc(100% - 85px);         /* Ample total menys els 75px del botó i un petit marge */
+}
+
+.camp button {
+  width: 75px;                      /* Ample fix dels botons Mostra/Amaga */
+  padding: 8px 0;                   /* Alçada igual que els inputs */
+  border: 1px solid #b0bac5;        /* Mateixa vora que els inputs */
+  border-radius: 5px;               
+  background-color: #ffffff;        
+  cursor: pointer;                  /* El ratolí es converteix en una mà */
+  box-sizing: border-box;           
+}
+
+.camp-checkbox label {
+  display: inline;                  /* Aquí l'etiqueta va al costat de la casella, no a sota */
+  font-weight: normal;             
+}
+
+/* Quan l'usuari és dins d'un camp, es ressalta en blau cel */
+.camp input:focus,
+.camp select:focus {
+  outline: none;                    /* Treu el contorn per defecte del navegador */
+  border-color: #00b5fd;            
+  box-shadow: 0 0 0 3px rgba(50, 20, 250, 0.25); /* Halo blau al voltant */
+}
+
+/* ========== ERRORS ========== */
+.error {
+  display: block;                   /* El missatge va en una línia pròpia sota el camp */
+  color: #c0392b;                   
+  font-size: 0.85em;                /* Una mica més petit que el text normal */
+  min-height: 1.2em;                /* Reserva l'espai perquè el formulari no "salti" quan surt un error */
+  margin-top: 4px;                  /* Separació respecte a l'input */
+}
+
+/* Classe que JavaScript afegirà als camps incorrectes. Va DESPRÉS de les regles d'inputs i del focus perquè, a igual especificitat, guanya l'última i el vermell prevalgui sobre el blau. */
+.camp input.invalid,
+.camp select.invalid {
+  border-color: #c0392b;            /* Vora vermella */
+  background-color: #fdecea;        /* Fons vermell molt clar */
+  box-shadow: 0 0 0 3px rgba(192, 58, 43, 0.498); /* Halo vermell suau */
+}
+
+/* ========== BOTONS ========== */
+.botons {
+  display: flex;                    /* Posa els dos botons un al costat de l'altre */
+  justify-content: flex-end;        /* Els alinea a la dreta */
+  gap: 10px;                        /* Espai entre ells */
+  margin-top: 25px;                 /* Separació respecte a l'últim camp */
+}
+
+.botons button {
+  padding: 10px 20px;               /* Botons més còmodes de clicar */
+  font-size: 1em;                   
+  border: none;                     
+  border-radius: 5px;               
+  cursor: pointer;                  
+}
+
+#enviar {
+  background-color: #89f200;        
+  color: #ffffff;                   /* Text blanc */
+}
+
+#esborrar {
+  background-color: #e1e6ea;        /* Gris: és una acció secundària */
+  color: #1f2d3d;                   /* Text fosc */
+}
+
+.botons button:hover {
+  opacity: 0.85;                    /* El botó s'aclareix quan hi passes el ratolí per sobre */
+}
+
+/* ========== RESUM DE DADES ========== */
+#resum {
+  margin-top: 25px;                 
+  padding: 15px;                    
+  background-color: #e8f5f0;        
+  border-left: 4px solid #1a7f64;   
+  border-radius: 5px;               
+}
+
+/* ========== PANTALLES PETITES (MÒBIL) ========== */
+@media (max-width: 480px) {         /* Només s'aplica si la pantalla fa 480px o menys */
+  main {
+    padding: 15px;                  /* Menys espai interior per aprofitar la pantalla */
+  }
+  .botons {
+    flex-direction: column;         /* Els botons passen d'estar en fila a estar apilats */
+  }
+}
