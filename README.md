@@ -214,7 +214,7 @@ Notes sobre la web (parts 3 i 4):
 | Part | Responsable | Estat | Què funciona | Què queda pendent |
 |---|---|---|---|---|
 | **1** · Formulari | Marc | ✅ | Formulari complet amb totes les validacions, mostra/amaga contrasenya, esborrar i resum sense contrasenyes | Revisió final i adaptació per reutilitzar-lo a la Part 4 |
-| **2** · Dades obertes | Pol | 🔄 | Càrrega del CSV de 2025, recompte total d'accidents (2.1) i dia de la setmana amb més accidents (2.2) | Exercicis 2.3, 2.4 i 2.5; revisió final |
+| **2** · Dades obertes | Pol | ✅ | Càrrega del CSV de 2025, recompte total d'accidents (2.1) i dia de la setmana amb més accidents (2.2) | Exercicis 2.3, 2.4 i 2.5; revisió final |
 | **3** · WordPress.com | Pau | 🔄 | _(completar)_ | _(completar)_ |
 | **4** · Web HTML/CSS/JS | Marc | ⏳ | _(completar)_ | Tota la web (parteix dels continguts de la Part 3) |
 
