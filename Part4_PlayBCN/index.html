@@ -1,16 +1,17 @@
-<!DOCTYPE html> <!-- Indica al navegador que és un document HTML5 -->
-<html lang="ca"> <!-- Arrel del document; el contingut és en català -->
-<head> <!-- Informació de la pàgina que no es veu al cos -->
-  <meta charset="UTF-8"> <!-- Codificació: permet accents, ç, l·l... -->
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Adapta la pàgina a pantalles de mòbil -->
+<!DOCTYPE html> 
+<html lang="ca"> 
+<head> 
+  <meta charset="UTF-8"> 
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+
   <meta name="description" content="PlayBCN: catàleg dels espais esportius públics de Barcelona."> <!-- Descripció per als cercadors -->
-  <title>PlayBCN · Connectem Barcelona a través de l'esport</title> <!-- Títol de la pestanya del navegador -->
+  <title>PlayBCN · Connectem Barcelona a través de l'esport</title> 
   <link rel="stylesheet" href="css/style.css"> <!-- Enllaça el CSS de la carpeta css -->
 </head>
-<body> <!-- Tot el que veu l'usuari -->
+<body> 
 
-  <!-- ========== CAPÇALERA I MENÚ (igual a totes les pàgines) ========== -->
-  <header class="capcalera"> <!-- Banda superior -->
+  <!-- CAPÇALERA I MENÚ (igual a totes les pàgines) -->
+  <header class="capcalera"> <!-- Banda superior --> 
     <a class="logo" href="index.html">PlayBCN</a> <!-- Nom del projecte; porta a l'inici -->
     <button class="boto-menu" id="boto-menu" type="button" aria-expanded="false" aria-controls="menu">Menú</button> <!-- Botó per obrir/tancar el menú al mòbil (el programarà menu.js) -->
     <nav id="menu" class="menu" aria-label="Navegació principal"> <!-- Contenidor del menú -->
@@ -23,16 +24,13 @@
     </nav>
   </header>
 
-  <main> <!-- Contingut principal de la pàgina -->
-
-    <!-- ========== PORTADA ========== -->
+  <main>
+    <!-- PORTADA -->
     <section class="portada"> <!-- Bloc destacat de dalt de tot -->
-      <h1>PlayBCN: connectem Barcelona a través de l'esport</h1> <!-- ✏️ EDITA: títol principal -->
-      <p>Descobreix els espais esportius públics de la ciutat, consulta'n les característiques i ajuda a mantenir-los en bon estat.</p> <!-- ✏️ EDITA: lema -->
+      <h1>PlayBCN: Connectem Barcelona a través de l'esport</h1> 
+      <p>Descobreix els espais esportius públics de la ciutat, consulta'n les característiques i ajuda a mantenir-los en bon estat.</p> 
 
-      <!-- ✏️ OPCIONAL: per posar una imatge a la portada, puja-la a la carpeta img i treu els símbols de comentari:
-      <img class="portada-imatge" src="img/portada.jpg" alt="Descripció de la imatge">
-      -->
+      <img class="portada-imatge" src="img/ImatgePortadaPlayBCN.png" alt="Imatge de la Portada">
 
       <div class="accions"> <!-- Contenidor dels dos botons -->
         <a class="boto" href="pagines/espais.html">Explora els espais</a> <!-- Botó principal -->
@@ -40,10 +38,10 @@
       </div>
     </section>
 
-    <!-- ========== QUÈ HI TROBARÀS ========== -->
+    <!-- QUÈ HI TROBARÀS -->
     <section class="contenidor"> <!-- Contenidor amb ample màxim i centrat -->
-      <h2>Què hi trobaràs?</h2> <!-- Títol de la secció -->
-      <ul class="blocs"> <!-- Llista de 4 blocs (el CSS els posarà en graella) -->
+      <h2>Què hi trobaràs?</h2> 
+      <ul class="blocs"> 
         <li class="bloc"><h3>Catàleg per tipologies</h3><p>20 tipologies d'espais esportius, cadascuna amb el seu color.</p></li> <!-- ✏️ EDITA el títol i el text de cada bloc -->
         <li class="bloc"><h3>Cercador i filtres</h3><p>Per nom, tipologia, districte, barri, disponibilitat i estat de manteniment.</p></li>
         <li class="bloc"><h3>Fitxa de cada espai</h3><p>Fotografies, disponibilitat per data i franja, manteniment i avisos.</p></li>
@@ -53,9 +51,9 @@
     </section>
   </main>
 
-  <!-- ========== PEU DE PÀGINA ========== -->
-  <footer class="peu"> <!-- Banda inferior -->
-    <p>PlayBCN · Projecte final de PAI · UAB</p> <!-- Crèdit -->
+  <!-- PEU DE PÀGINA -->
+  <footer class="peu"> 
+    <p>PlayBCN · Projecte final de PAI · UAB</p>
     <p><a href="https://playbcn1.wordpress.com/">Versió WordPress.com</a></p> <!-- Enllaç a la web de la Part 3 -->
   </footer>
 
