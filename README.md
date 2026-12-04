@@ -214,7 +214,7 @@ Notes sobre la web (parts 3 i 4):
 | Part | Responsable | Estat | Què funciona | Què queda pendent |
 |---|---|---|---|---|
 | **1** · Formulari | Marc | ✅ | Formulari complet amb totes les validacions, mostra/amaga contrasenya, esborrar i resum sense contrasenyes | Revisió final i adaptació per reutilitzar-lo a la Part 4 |
-| **2** · Dades obertes | Pol | 🔄 | _(completar)_ | _(completar)_ |
+| **2** · Dades obertes | Pol | 🔄 | Càrrega del CSV de 2025, recompte total d'accidents (2.1) i dia de la setmana amb més accidents (2.2) | Exercicis 2.3, 2.4 i 2.5; revisió final |
 | **3** · WordPress.com | Pau | 🔄 | _(completar)_ | _(completar)_ |
 | **4** · Web HTML/CSS/JS | Marc | ⏳ | _(completar)_ | Tota la web (parteix dels continguts de la Part 3) |
 
@@ -234,10 +234,10 @@ Notes sobre la web (parts 3 i 4):
 
 ### 🔄 Part 2 · Anàlisi de dades obertes
 
-- [ ] Fitxers inicials del professorat incorporats al repositori
-- [ ] Càrrega del CSV oficial de 2025
-- [ ] 2.1 Nombre total de registres d'accident
-- [ ] 2.2 Dia de la setmana que concentra més accidents
+- [x] Fitxers inicials del professorat incorporats al repositori
+- [x] Càrrega del CSV oficial de 2025
+- [x] 2.1 Nombre total de registres d'accident
+- [x] 2.2 Dia de la setmana que concentra més accidents
 - [ ] 2.3 Accidents per districte (llista dinàmica, incloent-hi els sense districte)
 - [ ] 2.4 Selector de districte amb `eventListener`
 - [ ] 2.5 Estils CSS propis (mínim cinc regles)
