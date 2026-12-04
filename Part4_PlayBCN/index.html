@@ -1,0 +1,64 @@
+<!DOCTYPE html> <!-- Indica al navegador que és un document HTML5 -->
+<html lang="ca"> <!-- Arrel del document; el contingut és en català -->
+<head> <!-- Informació de la pàgina que no es veu al cos -->
+  <meta charset="UTF-8"> <!-- Codificació: permet accents, ç, l·l... -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Adapta la pàgina a pantalles de mòbil -->
+  <meta name="description" content="PlayBCN: catàleg dels espais esportius públics de Barcelona."> <!-- Descripció per als cercadors -->
+  <title>PlayBCN · Connectem Barcelona a través de l'esport</title> <!-- Títol de la pestanya del navegador -->
+  <link rel="stylesheet" href="css/style.css"> <!-- Enllaça el CSS de la carpeta css -->
+</head>
+<body> <!-- Tot el que veu l'usuari -->
+
+  <!-- ========== CAPÇALERA I MENÚ (igual a totes les pàgines) ========== -->
+  <header class="capcalera"> <!-- Banda superior -->
+    <a class="logo" href="index.html">PlayBCN</a> <!-- Nom del projecte; porta a l'inici -->
+    <button class="boto-menu" id="boto-menu" type="button" aria-expanded="false" aria-controls="menu">Menú</button> <!-- Botó per obrir/tancar el menú al mòbil (el programarà menu.js) -->
+    <nav id="menu" class="menu" aria-label="Navegació principal"> <!-- Contenidor del menú -->
+      <ul> <!-- Llista d'enllaços -->
+        <li><a href="index.html" aria-current="page">Inici</a></li> <!-- aria-current marca la pàgina actual -->
+        <li><a href="pagines/projecte.html">El projecte</a></li> <!-- Pàgina del projecte (carpeta pagines) -->
+        <li><a href="pagines/espais.html">Espais esportius</a></li> <!-- Catàleg d'espais -->
+        <li><a href="pagines/contacte.html">Contacte i incidències</a></li> <!-- Formulari d'incidències -->
+      </ul>
+    </nav>
+  </header>
+
+  <main> <!-- Contingut principal de la pàgina -->
+
+    <!-- ========== PORTADA ========== -->
+    <section class="portada"> <!-- Bloc destacat de dalt de tot -->
+      <h1>PlayBCN: connectem Barcelona a través de l'esport</h1> <!-- ✏️ EDITA: títol principal -->
+      <p>Descobreix els espais esportius públics de la ciutat, consulta'n les característiques i ajuda a mantenir-los en bon estat.</p> <!-- ✏️ EDITA: lema -->
+
+      <!-- ✏️ OPCIONAL: per posar una imatge a la portada, puja-la a la carpeta img i treu els símbols de comentari:
+      <img class="portada-imatge" src="img/portada.jpg" alt="Descripció de la imatge">
+      -->
+
+      <div class="accions"> <!-- Contenidor dels dos botons -->
+        <a class="boto" href="pagines/espais.html">Explora els espais</a> <!-- Botó principal -->
+        <a class="boto boto-secundari" href="pagines/contacte.html">Comunica una incidència</a> <!-- Botó secundari (un altre estil al CSS) -->
+      </div>
+    </section>
+
+    <!-- ========== QUÈ HI TROBARÀS ========== -->
+    <section class="contenidor"> <!-- Contenidor amb ample màxim i centrat -->
+      <h2>Què hi trobaràs?</h2> <!-- Títol de la secció -->
+      <ul class="blocs"> <!-- Llista de 4 blocs (el CSS els posarà en graella) -->
+        <li class="bloc"><h3>Catàleg per tipologies</h3><p>20 tipologies d'espais esportius, cadascuna amb el seu color.</p></li> <!-- ✏️ EDITA el títol i el text de cada bloc -->
+        <li class="bloc"><h3>Cercador i filtres</h3><p>Per nom, tipologia, districte, barri, disponibilitat i estat de manteniment.</p></li>
+        <li class="bloc"><h3>Fitxa de cada espai</h3><p>Fotografies, disponibilitat per data i franja, manteniment i avisos.</p></li>
+        <li class="bloc"><h3>Incidències ciutadanes</h3><p>Un formulari per comunicar desperfectes i propostes de millora.</p></li>
+      </ul>
+      <p class="nota">Nota: aquesta versió acadèmica utilitza informació i estats de demostració. No permet fer reserves reals ni enviar incidències a l'Ajuntament.</p> <!-- Avís de dades fictícies -->
+    </section>
+  </main>
+
+  <!-- ========== PEU DE PÀGINA ========== -->
+  <footer class="peu"> <!-- Banda inferior -->
+    <p>PlayBCN · Projecte final de PAI · UAB</p> <!-- Crèdit -->
+    <p><a href="https://playbcn1.wordpress.com/">Versió WordPress.com</a></p> <!-- Enllaç a la web de la Part 3 -->
+  </footer>
+
+  <script src="js/menu.js"></script> <!-- JS del menú; al final perquè l'HTML ja existeixi quan s'executi -->
+</body>
+</html>
