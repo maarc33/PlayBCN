@@ -1,86 +1,81 @@
+<div align="center">
+
 # 🏙️ PlayBCN
 
 ### Connectem Barcelona a través de l'esport
 
-**PlayBCN** és un projecte de desenvolupament d'una plataforma web interactiva destinada a visibilitzar, localitzar i facilitar la gestió dels espais esportius públics de Barcelona.
+🎓 **Projecte Final · Programació d'Aplicacions a Internet (PAI)**
+Curs 2026–2027 · Grau de Gestió de Ciutats Intel·ligents i Sostenibles · UAB
 
-L'objectiu és connectar la ciutadania, les entitats esportives i els responsables dels equipaments mitjançant una eina digital que permeti consultar les instal·lacions disponibles, conèixer-ne l'estat de manteniment, gestionar-ne l'ús i comunicar possibles incidències.
+</div>
 
 ---
 
 ## 📌 1. Descripció del projecte
 
-PlayBCN neix amb la voluntat de millorar l'accessibilitat, l'organització i l'aprofitament dels espais esportius públics de Barcelona.
+**PlayBCN** és un projecte de desenvolupament d'un **catàleg web dels espais esportius públics de Barcelona**. L'objectiu és visibilitzar, localitzar i facilitar la gestió d'aquestes instal·lacions, connectant la ciutadania, les entitats esportives i els responsables dels equipaments.
 
-La plataforma es basa principalment en un **mapa interactiu de la ciutat**, on es representaran les diferents instal·lacions i espais esportius mitjançant colors identificatius segons la seva tipologia.
+La web mostra cada espai esportiu en una **targeta** amb la seva fotografia, el seu nom i una breu descripció. Els espais es poden trobar filtrant per tipologia, districte, disponibilitat o estat de manteniment, i **cada tipologia té un color propi** que permet reconèixer-la d'un cop d'ull.
 
-A través d'aquest mapa, els usuaris podran explorar les instal·lacions, consultar-ne les característiques, comprovar-ne la disponibilitat horària i conèixer el seu estat de conservació.
+En fer clic a una targeta s'obre la **fitxa de l'espai**, on es pot consultar la disponibilitat (data i franja horària), veure més fotografies, llegir els avisos i comunicar una incidència.
 
-A més, PlayBCN incorporarà eines de participació ciutadana perquè qualsevol usuari pugui comunicar desperfectes, incidències, necessitats de material o propostes de millora.
+El mateix projecte es desenvolupa en **dues versions amb la mateixa temàtica**: una amb **WordPress.com** (Part 3) i una altra creada des de zero amb **HTML, CSS i JavaScript** (Part 4). A més, el projecte inclou un formulari amb validacions (Part 1) i una anàlisi de dades obertes d'accidents de Barcelona (Part 2).
 
-D'aquesta manera, es vol contribuir a una Barcelona més activa, accessible, participativa i compromesa amb l'esport i els espais públics.
+> 🗺️ Com a **millora de futur** es planteja un mapa 3D de Barcelona amb els espais i els colors per tipologia (vegeu l'[apartat 10](#-10-millores-de-futur)).
 
 ## 🎯 2. Objectius principals
 
-- Visibilitzar i centralitzar la informació dels espais esportius públics de Barcelona.
-- Facilitar la localització i consulta de les instal·lacions esportives.
-- Millorar l'organització i l'aprofitament dels equipaments mitjançant la consulta de disponibilitat.
-- Facilitar la comunicació d'incidències i necessitats de manteniment.
-- Fomentar la participació i la col·laboració entre ciutadania i entitats esportives.
-- Promoure l'activitat física, els hàbits saludables i l'accés a l'esport.
-- Contribuir a la conservació i millora dels equipaments esportius municipals.
+- 📣 Visibilitzar i centralitzar la informació dels espais esportius públics de Barcelona.
+- 🔎 Facilitar la localització i consulta de les instal·lacions esportives.
+- 🗓️ Millorar l'organització i l'aprofitament dels equipaments mitjançant la consulta de disponibilitat.
+- 🛠️ Facilitar la comunicació d'incidències i necessitats de manteniment.
+- 🤝 Fomentar la participació i la col·laboració entre ciutadania i entitats esportives.
+- 🏃 Promoure l'activitat física, els hàbits saludables i l'accés a l'esport.
+- 🏟️ Contribuir a la conservació i millora dels equipaments esportius municipals.
 
-## 🗺️ 3. Mapa interactiu de Barcelona
+## 🖼️ 3. Catàleg d'espais esportius
 
-El mapa serà l'element central de PlayBCN.
+El **catàleg** és l'element central de PlayBCN.
 
-Es planteja desenvolupar una representació cartogràfica interactiva de Barcelona que incorpori relleu, edificis en tres dimensions i la geometria dels diferents espais esportius, sempre que les dades geogràfiques disponibles ho permetin.
+- 🃏 **Targetes:** cada espai té una targeta amb fotografia, nom, tipologia, districte, estat de manteniment i una breu informació.
+- 👆 **Carrusel:** les targetes es poden desplaçar (lliscar) per anar veient els espais, cadascun amb la seva imatge i el seu nom.
+- 🎨 **Color per tipologia:** en filtrar per una tipologia, els espais que apareixen es mostren amb el color d'aquella tipologia (per exemple, taronja per a les pistes poliesportives).
+- 📋 **Fitxa de l'espai:** en fer clic a una targeta s'obre la fitxa amb la informació completa (vegeu l'[apartat 5](#-5-funcionalitats-de-la-web)).
 
-Cada instal·lació esportiva tindrà un color identificatiu segons la seva tipologia, fet que permetrà reconèixer-la visualment i diferenciar-la de la resta.
+### 🎨 3.1. Classificació cromàtica de les instal·lacions
 
-El mapa permetrà:
+Cada tipologia esportiva té un color propi:
 
-- Explorar els diferents districtes i barris de Barcelona.
-- Localitzar visualment les instal·lacions esportives.
-- Identificar cada espai segons la seva tipologia mitjançant una llegenda de colors.
-- Seleccionar una instal·lació per consultar-ne la informació.
-- Aplicar filtres per personalitzar els resultats.
-- Consultar les característiques, la disponibilitat i l'estat de manteniment de cada espai.
+| Tipologia | Color identificatiu | Codi HEX (proposta) |
+|---|---|---|
+| Pistes de bàsquet | 🔵 Blau | `#1E6FD9` |
+| Pistes de futbol sala | 🔴 Vermell | `#E03131` |
+| Pistes de voleibol | 🟡 Groc | `#FACC15` |
+| Pistes poliesportives | 🟠 Taronja | `#F97316` |
+| Camps de futbol 7 i 11 | 🟢 Verd | `#2F9E44` |
+| Pistes de vòlei platja | 🩵 Turquesa | `#20C5A8` |
+| Pistes d'handbol | 🟣 Lila | `#9B7EDE` |
+| Pavellons poliesportius | 🔷 Blau fosc | `#1E3A8A` |
+| Pistes esportives cobertes | ⚪ Gris | `#868E96` |
+| Piscines cobertes | 🩵 Blau cel | `#7CC6F2` |
+| Pistes de tennis | 🟩 Verd fosc | `#1F6F3A` |
+| Pistes de pàdel | 🩷 Magenta | `#B5179E` |
+| Pistes de petanca | 🟤 Marró | `#8D5524` |
+| Frontons | 🟨 Groc daurat | `#D4A017` |
+| Àrees de cal·listènia | 💗 Fúcsia | `#F72585` |
+| Pistes i espais d'atletisme | 🟥 Vermell fosc | `#9B1C1C` |
+| Skateparks | 🟪 Violeta | `#6D28D9` |
+| Piscines descobertes | 🔵 Blau marí | `#0077B6` |
+| Espais de vela i activitats nàutiques | 🩵 Cian | `#00B8D9` |
+| Zones de salts i llançaments | 🟢 Verd llima | `#A3E635` |
 
-### 🎨 Classificació cromàtica de les instal·lacions
-
-Cada tipologia esportiva tindrà un color propi dins del mapa:
-
-| Tipologia | Color identificatiu |
-|---|---|
-| Pistes de bàsquet | 🔵 Blau |
-| Pistes de futbol sala | 🔴 Vermell |
-| Pistes de voleibol | 🟡 Groc |
-| Pistes poliesportives | 🟠 Taronja |
-| Camps de futbol 7 i 11 | 🟢 Verd |
-| Pistes de vòlei platja | 🩵 Turquesa |
-| Pistes d'handbol | 🟣 Lila |
-| Pavellons poliesportius | 🔷 Blau fosc |
-| Pistes esportives cobertes | ⚪ Gris |
-| Piscines cobertes | 🩵 Blau cel |
-| Pistes de tennis | 🟩 Verd fosc |
-| Pistes de pàdel | 🩷 Magenta |
-| Pistes de petanca | 🟤 Marró |
-| Frontons | 🟨 Groc daurat |
-| Àrees de cal·listènia | 💗 Fúcsia |
-| Pistes i espais d'atletisme | 🟥 Vermell fosc |
-| Skateparks | 🟪 Violeta |
-| Piscines descobertes | 🔵 Blau marí |
-| Espais de vela i activitats nàutiques | 🩵 Cian |
-| Zones de salts i llançaments | 🟢 Verd llima |
-
-*Nota: la paleta cromàtica és una proposta inicial i es podrà ajustar durant el desenvolupament de la interfície.*
+*Nota: la paleta cromàtica i els codis HEX són una proposta inicial i es podran ajustar durant el desenvolupament de la interfície.*
 
 ## 🏟️ 4. Tipologies d'espais esportius incloses
 
 El projecte contempla inicialment les següents 20 tipologies d'espais esportius públics i d'accés lliure:
 
-**Esports col·lectius i pistes poliesportives**
+**⚽ Esports col·lectius i pistes poliesportives**
 - Pistes de bàsquet.
 - Pistes de futbol sala.
 - Pistes de voleibol.
@@ -89,74 +84,69 @@ El projecte contempla inicialment les següents 20 tipologies d'espais esportius
 - Pistes de vòlei platja.
 - Pistes d'handbol.
 
-**Instal·lacions esportives cobertes**
+**🏢 Instal·lacions esportives cobertes**
 - Pavellons poliesportius.
 - Pistes esportives cobertes.
 - Piscines cobertes.
 
-**Esports individuals i de raqueta**
+**🎾 Esports individuals i de raqueta**
 - Pistes de tennis.
 - Pistes de pàdel.
 - Pistes de petanca.
 - Frontons.
 
-**Activitat física i esport urbà**
+**🛹 Activitat física i esport urbà**
 - Àrees de cal·listènia.
 - Pistes i espais d'atletisme.
 - Skateparks.
 
-**Instal·lacions aquàtiques i especialitzades**
+**🏊 Instal·lacions aquàtiques i especialitzades**
 - Piscines descobertes.
 - Espais de vela i activitats nàutiques.
 - Zones de salts i llançaments.
 
-## 🔎 5. Funcionalitats de la plataforma
+## 🔎 5. Funcionalitats de la web
 
-### 5.1. Cercador d'instal·lacions
+> ⚠️ **Dades de demostració.** La web no té servidor ni base de dades. La disponibilitat, l'estat de manteniment i les incidències que es mostren són **dades fictícies** pensades per demostrar el funcionament. Fer-les veraces i actualitzades es planteja com a millora de futur (vegeu l'[apartat 10](#-10-millores-de-futur)).
 
-La web disposarà d'un cercador que permetrà localitzar ràpidament qualsevol espai esportiu mitjançant el seu nom complet o parcial.
+### 5.1. 🔍 Cercador d'instal·lacions
 
-### 5.2. Sistema de filtres
+Permet localitzar ràpidament qualsevol espai esportiu mitjançant el seu nom complet o parcial.
 
-Els usuaris podran personalitzar la cerca mitjançant diferents criteris:
+### 5.2. 🎛️ Sistema de filtres
 
-- **Tipologia esportiva:** selecció d'una o diverses categories d'instal·lacions.
-- **Ubicació:** filtratge per districtes i barris de Barcelona.
-- **Disponibilitat:** selecció de dies i franges horàries.
-- **Manteniment:** consulta dels espais segons el seu estat de conservació.
+Els usuaris poden personalitzar la cerca amb diferents criteris:
 
-### 5.3. Disponibilitat i consulta horària
+- 🏀 **Tipologia:** tipus d'esport i espai esportiu públic o d'accés lliure.
+- 📍 **Ubicació:** districte, zona o barri de Barcelona.
+- 🗓️ **Disponibilitat:** dies i franges horàries.
+- 🛠️ **Manteniment:** estat de conservació de l'espai.
 
-Cada instal·lació disposarà d'una fitxa informativa amb un calendari de disponibilitat.
+### 5.3. 📋 Fitxa de cada espai
 
-Els usuaris podran:
+Cada espai disposa d'una fitxa amb:
 
-- Consultar els dies i horaris disponibles.
-- Seleccionar una data concreta.
-- Consultar les franges horàries disponibles.
-- Seleccionar la franja horària que més els convingui.
-- Consultar les condicions d'accés i d'utilització de l'espai.
+- 🖼️ Galeria de fotografies.
+- 📝 Descripció, característiques i condicions d'accés i d'ús.
+- 🗓️ Disponibilitat: selecció de data i de franja horària.
+- 🛠️ Estat de manteniment.
+- 📣 Avisos i incidències vinculats a l'espai.
+- ➕ Botó per comunicar una incidència.
 
-La possibilitat de formalitzar una reserva dependrà de les condicions de cada equipament i dels sistemes de gestió disponibles.
+La possibilitat de formalitzar una reserva real queda com a millora de futur (apartat 10): en aquesta versió només es consulta la disponibilitat.
 
-### 5.4. Estat de manteniment
+### 5.4. 🚦 Estat de manteniment
 
-Cada espai esportiu disposarà d'informació sobre el seu estat de conservació.
+Cada espai mostra el seu estat de conservació:
 
-Es podran identificar diferents situacions, com ara:
+- 🟢 Bon estat de conservació.
+- 🟡 Necessitat de manteniment.
+- 🟠 Incidència comunicada.
+- 🔴 Instal·lació temporalment fora de servei.
 
-- Bon estat de conservació.
-- Necessitat de manteniment.
-- Incidència comunicada.
-- Instal·lació temporalment fora de servei.
+### 5.5. 📣 Avisos i incidències ciutadanes
 
-Aquesta informació permetrà conèixer les condicions de les instal·lacions abans d'utilitzar-les.
-
-### 5.5. Avisos i incidències ciutadanes
-
-PlayBCN incorporarà un apartat específic per comunicar incidències relacionades amb els espais esportius.
-
-Els usuaris podran informar de:
+Un apartat específic permet comunicar incidències relacionades amb els espais:
 
 - Desperfectes en les instal·lacions.
 - Material esportiu deteriorat o inexistent.
@@ -165,74 +155,158 @@ Els usuaris podran informar de:
 - Problemes d'accessibilitat.
 - Necessitats de millora o altres observacions.
 
-Els avisos quedaran vinculats a la instal·lació corresponent per facilitar-ne la identificació i el seguiment.
+Els avisos queden vinculats a la instal·lació corresponent. Per a aquest apartat es **reutilitza i adapta el formulari de la Part 1**, amb les seves validacions. La versió original es manté a part, en la seva carpeta, perquè es pugui corregir com a exercici independent.
 
-### 5.6. Participació ciutadana i entitats esportives
+### 5.6. 👥 Perfils d'usuari
 
-La plataforma vol fomentar la col·laboració entre els diferents agents que utilitzen i gestionen els espais esportius.
-
-**Ciutadania**
-- Consultar els espais esportius disponibles.
-- Localitzar instal·lacions properes.
-- Consultar horaris i condicions d'ús.
-- Comunicar incidències i desperfectes.
-- Proposar millores en els equipaments.
-
-**Entitats esportives**
-- Consultar les instal·lacions disponibles per desenvolupar activitats.
-- Identificar espais adequats per als seus entrenaments i esdeveniments.
-- Consultar els horaris i les condicions d'utilització.
-- Comunicar necessitats de manteniment o material.
-- Participar en la millora de la gestió dels equipaments.
-
-**Responsables dels equipaments**
-- Consultar les incidències comunicades.
-- Identificar necessitats de manteniment.
-- Actualitzar la informació de les instal·lacions.
-- Facilitar el seguiment de les actuacions de conservació.
+| Perfil | Què pot fer a PlayBCN |
+|---|---|
+| 🧑‍🤝‍🧑 **Ciutadania** | Consultar espais, localitzar-ne de propers, veure horaris i condicions, comunicar incidències i proposar millores. |
+| 🏅 **Entitats esportives** | Identificar espais adequats per a entrenaments i esdeveniments, consultar horaris i comunicar necessitats de manteniment o material. |
+| 🏛️ **Responsables dels equipaments** | Consultar incidències i identificar necessitats de manteniment. *L'edició de la informació i el seguiment d'actuacions queden com a millora de futur, ja que requereixen comptes d'usuari i servidor.* |
 
 ## 📍 6. Funcionament general
 
-El funcionament previst de la plataforma es pot resumir en el següent procés:
-
 1. L'usuari accedeix a PlayBCN.
-2. Explora el mapa interactiu o utilitza el cercador.
-3. Aplica els filtres segons les seves necessitats.
-4. Selecciona l'espai esportiu que vol consultar.
-5. Accedeix a la seva fitxa informativa.
+2. Explora el catàleg o utilitza el cercador.
+3. Aplica els filtres (tipologia, districte, disponibilitat, manteniment).
+4. Llisca per les targetes i selecciona l'espai que vol consultar.
+5. Accedeix a la seva fitxa informativa i veu més fotografies.
 6. Consulta la disponibilitat, les característiques i l'estat de manteniment.
-7. Selecciona la data i la franja horària convenient, segons les condicions d'ús.
-8. Si detecta alguna incidència, pot comunicar-la a través de l'apartat corresponent.
+7. Selecciona la data i la franja horària convenient.
+8. Si detecta alguna incidència, la comunica des de l'apartat corresponent.
 
 ## 🌱 7. Recomanacions i impacte social
 
-PlayBCN no vol ser únicament una eina de consulta, sinó també un instrument per fomentar una ciutat més saludable, sostenible i participativa.
+El projecte s'emmarca en l'àmbit dels **espais públics i els serveis ciutadans** i fa servir **dades obertes** de la ciutat (Part 2). No vol ser únicament una eina de consulta, sinó també un instrument per fomentar una ciutat més saludable, sostenible i participativa.
 
-Per aquest motiu, el projecte promou les següents recomanacions:
-
-- **Activitat física:** fomentar la pràctica regular d'esport i els hàbits saludables entre tots els grups d'edat.
-- **Accessibilitat i inclusió:** garantir que els espais esportius siguin tan accessibles com sigui possible, independentment de les capacitats o condicions personals.
-- **Ús responsable:** promoure el respecte per les instal·lacions, el material i la resta d'usuaris.
-- **Manteniment preventiu:** afavorir la detecció primerenca de desperfectes per evitar el deteriorament dels equipaments.
-- **Participació ciutadana:** implicar la població en la identificació de necessitats i en la proposta de millores.
-- **Col·laboració:** reforçar la relació entre l'Administració, les entitats esportives i la ciutadania.
-- **Sostenibilitat:** optimitzar l'aprofitament dels espais existents i promoure'n una gestió eficient.
-
-L'objectiu final és contribuir a una Barcelona on l'esport sigui accessible, proper i present en la vida quotidiana de la ciutadania.
+- 🏃 **Activitat física:** fomentar la pràctica regular d'esport i els hàbits saludables entre tots els grups d'edat.
+- ♿ **Accessibilitat i inclusió:** garantir que els espais siguin tan accessibles com sigui possible, independentment de les capacitats o condicions personals.
+- 🤲 **Ús responsable:** promoure el respecte per les instal·lacions, el material i la resta d'usuaris.
+- 🔧 **Manteniment preventiu:** afavorir la detecció primerenca de desperfectes per evitar el deteriorament dels equipaments.
+- 🗣️ **Participació ciutadana:** implicar la població en la identificació de necessitats i en la proposta de millores.
+- 🤝 **Col·laboració:** reforçar la relació entre l'Administració, les entitats esportives i la ciutadania.
+- ♻️ **Sostenibilitat:** optimitzar l'aprofitament dels espais existents i promoure'n una gestió eficient.
 
 ## 🛠️ 8. Desenvolupament tecnològic
 
-La plataforma es desenvoluparà mitjançant tecnologies de desenvolupament web i eines de representació cartogràfica interactiva.
+El projecte es divideix en quatre parts:
 
-Les tecnologies i eines concretes s'aniran definint durant el desenvolupament del projecte.
+| Part | Contingut | Tecnologies | Pes |
+|---|---|---|---|
+| **1** | Formulari web i validacions | HTML, CSS i JavaScript (sense expressions regulars) | 2 punts |
+| **2** | Anàlisi de dades obertes d'accidents de Barcelona (CSV 2025) | JavaScript sobre el codi inicial del professorat | 2 punts |
+| **3** | Web de PlayBCN amb WordPress.com | WordPress.com (pla i tema gratuïts, sense plugins) | 3 punts |
+| **4** | La mateixa web des de zero | HTML, CSS i JavaScript, sense frameworks ni CMS | 3 punts |
+
+Notes sobre la web (parts 3 i 4):
+
+- Les imatges són pròpies o amb llicència lliure, i se n'indica la font.
+- A la versió HTML/CSS/JS, els espais es guarden com a **dades fictícies** dins d'un array de JavaScript, i els filtres i el cercador manipulen el DOM amb esdeveniments.
+- El disseny és *responsive* (adaptat a pantalles petites) i cuida l'accessibilitat bàsica (etiquetes als formularis, text alternatiu a les imatges i contrast suficient).
 
 ## 🚀 9. Estat del projecte
 
-PlayBCN es troba en fase de planificació i desenvolupament dins del marc del Projecte Final de PAI.
+**Última actualització:** 4 de desembre de 2026 (Lliurament 2).
 
-Les funcionalitats descrites representen els objectius i les característiques previstes de la plataforma.
+**Llegenda:** ✅ fet · 🔄 en curs · ⏳ pendent
 
-## 👥 10. Autors
+| Part | Responsable | Estat | Què funciona | Què queda pendent |
+|---|---|---|---|---|
+| **1** · Formulari | Marc | ✅ | Formulari complet amb totes les validacions, mostra/amaga contrasenya, esborrar i resum sense contrasenyes | Revisió final i adaptació per reutilitzar-lo a la Part 4 |
+| **2** · Dades obertes | Pol | 🔄 | _(completar)_ | _(completar)_ |
+| **3** · WordPress.com | Pau | 🔄 | _(completar)_ | _(completar)_ |
+| **4** · Web HTML/CSS/JS | Marc | ⏳ | _(completar)_ | Tota la web (parteix dels continguts de la Part 3) |
+
+### ✅ Part 1 · Formulari i validacions
+
+- [x] Nom i cognoms amb la primera lletra de cada paraula en majúscula
+- [x] Rang d'edat (cal escollir una opció diferent de «Selecciona una opció»)
+- [x] Codi postal: exactament cinc dígits
+- [x] Correu: una sola `@` i, com a mínim, un punt després de l'arrova
+- [x] Contrasenya (8 caràcters, majúscula, minúscula, dos dígits i signe especial) i confirmació, amb mostra/amaga
+- [x] Privacitat obligatòria per poder enviar
+- [x] Validació progressiva (en sortir de cada camp) i en enviar, impedint avançar fins corregir
+- [x] Esborrar: restableix camps, seleccions i missatges
+- [x] Enviar: confirmació i resum de dades sense mostrar les contrasenyes
+- [x] Fitxers HTML, CSS i JS separats i comentats, sense expressions regulars
+- [ ] Adaptar-lo per a l'apartat d'incidències de la Part 4
+
+### 🔄 Part 2 · Anàlisi de dades obertes
+
+- [ ] Fitxers inicials del professorat incorporats al repositori
+- [ ] Càrrega del CSV oficial de 2025
+- [ ] 2.1 Nombre total de registres d'accident
+- [ ] 2.2 Dia de la setmana que concentra més accidents
+- [ ] 2.3 Accidents per districte (llista dinàmica, incloent-hi els sense districte)
+- [ ] 2.4 Selector de districte amb `eventListener`
+- [ ] 2.5 Estils CSS propis (mínim cinc regles)
+
+**📦 Origen del codi de partida de la Part 2:** repositori del professorat, https://github.com/MarcEsteve/projecte-final-pai
+
+### 🔄 Part 3 · WordPress.com
+
+- [ ] Lloc creat amb el pla gratuït i un tema gratuït
+- [ ] Aspecte visual i títol personalitzats
+- [ ] Mínim tres pàgines amb contingut rellevant
+- [ ] Almenys dues categories pròpies
+- [ ] Tres entrades amb text i imatges, assignades a categories
+- [ ] Navegació funcional
+- [ ] URL pública compartida amb el professorat
+
+### ⏳ Part 4 · Web des de zero
+
+- [ ] Fitxers organitzats en carpetes (HTML, CSS, JS i imatges)
+- [ ] Mínim tres pàgines o seccions navegables, coherents amb la versió de WordPress.com
+- [ ] Menú funcional i presentació visual pròpia amb CSS
+- [ ] Disseny *responsive*
+- [ ] Funcionalitat interactiva amb JavaScript (filtres i cercador del catàleg)
+- [ ] Formulari de la Part 1 reutilitzat per a les incidències
+- [ ] Enllaços i interaccions sense errors, executable en local
+
+### 📅 Calendari
+
+| Fita | Data | Estat |
+|---|---|---|
+| Lliurament 1 · Equip i proposta de temàtica | 20/11/2026 | ✅ |
+| Lliurament 2 · Versió inicial i evidències de progrés | 04/12/2026 | 🔄 |
+| Versió funcional preparada per a la defensa (orientatiu) | 16/12/2026, 23.59 h | ⏳ |
+| Defenses presencials | 17/12 i 18/12/2026 | ⏳ |
+| Lliurament final (termini administratiu) | 18/12/2026, 23.59 h | ⏳ |
+
+## 🔮 10. Millores de futur
+
+Aspectes que no s'inclouen en aquesta versió però que es plantegen com a evolució natural de PlayBCN:
+
+- 🗺️ **Mapa 3D interactiu de Barcelona:** representació cartogràfica amb relleu, edificis en tres dimensions i la geometria dels espais esportius, sempre que les dades geogràfiques disponibles ho permetin. Cada zona i cada espai públic apareixeria amb el color de la seva tipologia, i es podrien explorar els districtes i barris. Requereix una llibreria de mapes i dades geogràfiques externes.
+- ✅ **Dades veraces i actualitzades:** fer viable que la disponibilitat, l'estat de manteniment i les incidències siguin reals i coherents amb les reserves i els avisos de l'**Ajuntament de Barcelona** i de cadascun dels **espais esportius públics o d'accés lliure**, així com amb els **avisos de la ciutadania i de les entitats esportives**.
+- 🗓️ **Reserves reals** dels espais, segons les condicions de cada equipament i els sistemes de gestió disponibles.
+- 🔐 **Comptes d'usuari i rols** (ciutadania, entitats i responsables) amb permisos d'edició.
+- 🗄️ **Servidor i base de dades** per guardar les incidències i fer-ne el seguiment.
+- 📊 **Dades reals** d'equipaments esportius a partir d'Open Data BCN.
+- 🔔 **Notificacions** sobre l'estat de les incidències i els canvis de disponibilitat.
+
+## 📁 11. Fitxers de cada part i execució
+
+| Part | On és | Com executar-ho |
+|---|---|---|
+| **1** · Formulari | `part1-formulari/` | Obrir `index.html` |
+| **2** · Dades obertes | `part2-accidents/` | Obrir `index.html` amb Live Server. Cal el CSV de 2025 d'Open Data BCN (no s'inclou al repositori) |
+| **3** · WordPress.com | Web publicada | Enllaç a l'apartat 12 |
+| **4** · Web HTML/CSS/JS | `part4-web/` | Obrir `index.html` |
+
+*Per executar-ho en local, obre la carpeta amb Visual Studio Code i fes servir l'extensió **Live Server**.*
+
+## 🔗 12. Enllaços
+
+| Recurs | Enllaç |
+|---|---|
+| 💻 Repositori GitHub | _(afegir URL)_ |
+| 🌐 Web WordPress.com (Part 3) | _(afegir URL)_ |
+| 📦 Material inicial del professorat (Part 2) | https://github.com/MarcEsteve/projecte-final-pai |
+| 📊 Dades obertes d'accidents (Open Data BCN) | https://opendata-ajuntament.barcelona.cat |
+
+## 👥 13. Autors
 
 Projecte desenvolupat per:
 
@@ -240,7 +314,7 @@ Projecte desenvolupat per:
 - **Marc Esteban Álvarez**
 - **Pol Riera Llatje**
 
-Projecte Final de PAI.
+Tot i repartir-nos la feina, tots els integrants coneixem el funcionament global del projecte i participem a la defensa presencial.
 
 ---
 
