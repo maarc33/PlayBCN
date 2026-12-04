@@ -1,0 +1,192 @@
+/* ---------- 1) VARIABLES (colors i mides reutilitzables) ---------- */
+:root {
+  --color-primari: #1E3A8A;   /* blau fosc: capçalera, peu i títols */
+  --color-accent: #1E6FD9;    /* blau viu: botons i enllaços */
+  --color-fons: #F5F7FA;      /* gris molt clar: fons de la pàgina */
+  --color-text: #1F2937;      /* gris fosc: text normal */
+  --color-vora: #D8DEE8;      /* gris suau: vores de targetes */
+  --color-blanc: #FFFFFF;     /* blanc */
+
+  /* Colors de l'estat de manteniment (els farem servir a la fitxa i les targetes) */
+  --estat-bo: #2F9E44;           /* verd */
+  --estat-manteniment: #FACC15;  /* groc */
+  --estat-incidencia: #F97316;   /* taronja */
+  --estat-fora: #E03131;         /* vermell */
+
+  --radi: 12px;               /* arrodoniment de les cantonades */
+  --ample-max: 1100px;        /* ample màxim del contingut */
+}
+
+/* ---------- 2) BASE (valors per a tota la pàgina) ---------- */
+* { box-sizing: border-box; }  /* l'ample inclou padding i vora: fa els càlculs més fàcils */
+
+body {
+  margin: 0;                                          /* treu el marge per defecte del navegador */
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; /* tipus de lletra del sistema */
+  line-height: 1.6;                                   /* espai entre línies: més llegible */
+  color: var(--color-text);                           /* color del text */
+  background: var(--color-fons);                      /* color de fons */
+}
+
+h1, h2, h3 { color: var(--color-primari); line-height: 1.2; } /* títols en blau fosc */
+a { color: var(--color-accent); }                     /* enllaços en blau viu */
+img { max-width: 100%; height: auto; display: block; } /* les imatges mai surten del seu contenidor */
+
+/* ---------- 3) CAPÇALERA I MENÚ ---------- */
+.capcalera {
+  display: flex;                    /* posa logo i botó en fila */
+  flex-wrap: wrap;                  /* permet que el menú baixi a una línia nova */
+  justify-content: space-between;   /* logo a l'esquerra, botó a la dreta */
+  align-items: center;              /* alineats verticalment */
+  padding: 0.75rem 1rem;            /* espai interior */
+  background: var(--color-primari); /* fons blau fosc */
+  position: sticky;                 /* es queda fixa a dalt en fer scroll */
+  top: 0;                           /* enganxada a la part superior */
+  z-index: 10;                      /* per sobre de la resta de contingut */
+}
+
+.logo {
+  color: var(--color-blanc);        /* text blanc */
+  font-size: 1.4rem;                /* mida gran */
+  font-weight: 800;                 /* molt gruixut */
+  text-decoration: none;            /* sense subratllat */
+}
+
+.boto-menu {
+  background: transparent;                  /* sense fons */
+  color: var(--color-blanc);                /* text blanc */
+  border: 2px solid var(--color-blanc);     /* vora blanca */
+  border-radius: 8px;                       /* cantonades arrodonides */
+  padding: 0.4rem 0.9rem;                   /* espai interior */
+  font-size: 1rem;                          /* mida de lletra */
+  cursor: pointer;                          /* mà en passar-hi per sobre */
+}
+
+.menu {
+  display: none;                    /* al mòbil el menú està amagat... */
+  width: 100%;                      /* ...i quan es veu, ocupa tot l'ample */
+}
+.menu.obert { display: block; }     /* menu.js afegirà la classe "obert" per mostrar-lo */
+
+.menu ul {
+  list-style: none;                 /* treu els punts de la llista */
+  margin: 0.75rem 0 0;              /* una mica d'espai a sobre */
+  padding: 0;                       /* sense sagnat */
+}
+
+.menu a {
+  display: block;                   /* tot el rectangle és clicable */
+  padding: 0.7rem 0.5rem;           /* espai per fer-lo fàcil de tocar amb el dit */
+  color: var(--color-blanc);        /* text blanc */
+  text-decoration: none;            /* sense subratllat */
+  border-radius: 8px;               /* cantonades arrodonides */
+}
+.menu a:hover { background: rgba(255, 255, 255, 0.15); } /* fons suau en passar-hi per sobre */
+.menu a[aria-current="page"] {      /* l'enllaç de la pàgina on som... */
+  background: var(--color-accent);  /* ...es veu destacat en blau viu */
+  font-weight: 700;                 /* ...i en negreta */
+}
+
+/* ---------- 4) PORTADA ---------- */
+.portada {
+  text-align: center;                                          /* tot centrat */
+  padding: 2.5rem 1rem;                                        /* espai a dalt/baix i als costats */
+  background: linear-gradient(180deg, #E6EEFB 0%, var(--color-fons) 100%); /* degradat blau clar cap al fons */
+}
+.portada h1 { font-size: 1.9rem; margin: 0 0 0.75rem; }        /* títol principal */
+.portada p { max-width: 640px; margin: 0 auto 1.5rem; }        /* lema: ample limitat i centrat */
+
+.portada-imatge {
+  width: 100%;                       /* ocupa l'ample disponible... */
+  max-width: 800px;                  /* ...però mai més de 800 px */
+  margin: 0 auto 1.5rem;             /* centrada i amb espai a sota */
+  border-radius: var(--radi);        /* cantonades arrodonides */
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15); /* ombra suau */
+}
+
+.accions {
+  display: flex;                     /* els dos botons en fila */
+  flex-wrap: wrap;                   /* si no caben, baixen a la línia següent */
+  gap: 0.75rem;                      /* espai entre botons */
+  justify-content: center;           /* centrats */
+}
+
+/* ---------- 5) BOTONS ---------- */
+.boto {
+  display: inline-block;             /* permet padding i mida pròpia a un enllaç */
+  padding: 0.75rem 1.4rem;           /* espai interior */
+  background: var(--color-accent);   /* fons blau viu */
+  color: var(--color-blanc);         /* text blanc */
+  border: 2px solid var(--color-accent); /* vora del mateix color */
+  border-radius: 999px;              /* forma de píndola */
+  font-weight: 700;                  /* negreta */
+  text-decoration: none;             /* sense subratllat */
+}
+.boto:hover { background: var(--color-primari); border-color: var(--color-primari); } /* més fosc en passar-hi per sobre */
+
+.boto-secundari {
+  background: transparent;           /* sense fons */
+  color: var(--color-accent);        /* text blau */
+}
+.boto-secundari:hover { color: var(--color-blanc); } /* en passar-hi, text blanc sobre fons blau fosc */
+
+/* ---------- 6) CONTINGUT: "Què hi trobaràs?" ---------- */
+.contenidor {
+  max-width: var(--ample-max);       /* ample màxim */
+  margin: 0 auto;                    /* centrat horitzontalment */
+  padding: 2rem 1rem;                /* espai interior */
+}
+
+.blocs {
+  list-style: none;                  /* sense punts */
+  margin: 1.5rem 0;                  /* espai a dalt i a baix */
+  padding: 0;                        /* sense sagnat */
+  display: grid;                     /* graella... */
+  grid-template-columns: 1fr;        /* ...d'una sola columna al mòbil */
+  gap: 1rem;                         /* espai entre targetes */
+}
+
+.bloc {
+  background: var(--color-blanc);    /* targeta blanca */
+  border: 1px solid var(--color-vora); /* vora fina */
+  border-radius: var(--radi);        /* cantonades arrodonides */
+  padding: 1.25rem;                  /* espai interior */
+  border-top: 5px solid var(--color-accent); /* franja blava a dalt */
+}
+.bloc h3 { margin: 0 0 0.5rem; }     /* títol de la targeta */
+.bloc p { margin: 0; }               /* text sense marge extra */
+
+.nota {
+  font-size: 0.9rem;                 /* lletra una mica més petita */
+  background: #FFF8DB;               /* fons groc clar d'avís */
+  border-left: 4px solid var(--estat-manteniment); /* barra groga a l'esquerra */
+  padding: 0.75rem 1rem;             /* espai interior */
+  border-radius: 6px;                /* cantonades arrodonides */
+}
+
+/* ---------- 7) PEU DE PÀGINA ---------- */
+.peu {
+  background: var(--color-primari);  /* fons blau fosc */
+  color: var(--color-blanc);         /* text blanc */
+  text-align: center;                /* centrat */
+  padding: 1.5rem 1rem;              /* espai interior */
+}
+.peu p { margin: 0.25rem 0; }        /* poc espai entre línies */
+.peu a { color: var(--color-blanc); } /* enllaç blanc */
+
+/* ---------- 8) ESCRIPTORI (pantalles de 768 px o més) ---------- */
+@media (min-width: 768px) {
+  .boto-menu { display: none; }      /* el botó Menú ja no cal: el menú sempre es veu */
+
+  .menu { display: block; width: auto; } /* el menú sempre visible i ajustat al contingut */
+  .menu ul { display: flex; gap: 0.25rem; margin: 0; } /* enllaços en fila */
+
+  .portada { padding: 4rem 1rem; }          /* portada més alta */
+  .portada h1 { font-size: 2.6rem; }        /* títol més gran */
+
+  .blocs { grid-template-columns: repeat(2, 1fr); } /* 2 columnes */
+}
+
+@media (min-width: 1000px) {
+  .blocs { grid-template-columns: repeat(4, 1fr); } /* 4 columnes en pantalles grans */
+}
