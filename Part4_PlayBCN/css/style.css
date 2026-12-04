@@ -85,6 +85,7 @@ img { max-width: 100%; height: auto; display: block; } /* les imatges mai surten
 .menu a[aria-current="page"] {      /* l'enllaç de la pàgina on som... */
   background: var(--color-accent);  /* ...es veu destacat en blau viu */
   font-weight: 700;                 /* ...i en negreta */
+  color: #f77002;               
 }
 
 /* ---------- 4) PORTADA ---------- */
