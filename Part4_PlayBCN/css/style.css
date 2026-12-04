@@ -1,9 +1,9 @@
 /* ---------- 1) VARIABLES (colors i mides reutilitzables) ---------- */
 :root {
-  --color-primari: #1E3A8A;   /* blau fosc: capçalera, peu i títols */
-  --color-accent: #1E6FD9;    /* blau viu: botons i enllaços */
+  --color-primari: #000000;   /* blau fosc: capçalera, peu i títols */
+  --color-accent: #fbfbfb;    /* blau viu: botons i enllaços */
   --color-fons: #F5F7FA;      /* gris molt clar: fons de la pàgina */
-  --color-text: #1F2937;      /* gris fosc: text normal */
+  --color-text: #000000;      /* gris fosc: text normal */
   --color-vora: #D8DEE8;      /* gris suau: vores de targetes */
   --color-blanc: #FFFFFF;     /* blanc */
 
