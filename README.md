@@ -207,16 +207,16 @@ Notes sobre la web (parts 3 i 4):
 
 ## 🚀 9. Estat del projecte
 
-**Última actualització:** 4 de desembre de 2026 (Lliurament 2).
+**Última actualització:** 4 de desembre de 2026 (Lliurament 2). El projecte és una versió inicial en desenvolupament: continuarem treballant fins a la versió final.
 
 **Llegenda:** ✅ fet · 🔄 en curs · ⏳ pendent
 
 | Part | Responsable | Estat | Què funciona | Què queda pendent |
 |---|---|---|---|---|
 | **1** · Formulari | Marc | ✅ | Formulari complet amb totes les validacions, mostra/amaga contrasenya, esborrar i resum sense contrasenyes | Revisió final i adaptació per reutilitzar-lo a la Part 4 |
-| **2** · Dades obertes | Pol | ✅ | Càrrega del CSV de 2025, recompte total d'accidents (2.1) i dia de la setmana amb més accidents (2.2) | Exercicis 2.3, 2.4 i 2.5; revisió final |
-| **3** · WordPress.com | Pau | 🔄 | _(completar)_ | _(completar)_ |
-| **4** · Web HTML/CSS/JS | Marc | ⏳ | _(completar)_ | Tota la web (parteix dels continguts de la Part 3) |
+| **2** · Dades obertes | Pol | 🔄 | Càrrega del CSV, recompte total d'accidents (2.1) i dia de la setmana amb més accidents (2.2) | Exercicis 2.3, 2.4 i 2.5; provar-ho amb el CSV real de 2025 |
+| **3** · WordPress.com | Pau | 🔄 | Web publicada amb 4 pàgines (Inici, El projecte, Espais esportius, Contacte i incidències) i menú de navegació | Categories pròpies, entrades amb text i imatges, enllaços del peu de pàgina i confirmar pla i tema gratuïts |
+| **4** · Web HTML/CSS/JS | Marc | 🔄 | Pàgina d'inici (`index.html`) amb portada, menú *responsive* que s'obre i es tanca amb JavaScript, CSS propi i fitxer de dades dels espais amb els primers espais reals | Pàgines del catàleg, del projecte i de contacte; cercador, filtres i fitxa; formulari d'incidències; més espais i fotografies |
 
 ### ✅ Part 1 · Formulari i validacions
 
@@ -235,41 +235,50 @@ Notes sobre la web (parts 3 i 4):
 ### 🔄 Part 2 · Anàlisi de dades obertes
 
 - [x] Fitxers inicials del professorat incorporats al repositori
-- [x] Càrrega del CSV oficial de 2025
+- [x] Càrrega del CSV (de moment només provat amb un CSV de prova; falta provar-ho amb el CSV oficial de 2025)
 - [x] 2.1 Nombre total de registres d'accident
 - [x] 2.2 Dia de la setmana que concentra més accidents
 - [ ] 2.3 Accidents per districte (llista dinàmica, incloent-hi els sense districte)
 - [ ] 2.4 Selector de districte amb `eventListener`
-- [ ] 2.5 Estils CSS propis (mínim cinc regles)
+- [ ] 2.5 Estils CSS propis (mínim cinc regles; de moment n'hi ha dues)
+- [ ] Llegir l'any del camp `#any` a l'exercici 2.1 (ara està escrit a mà)
 
 **📦 Origen del codi de partida de la Part 2:** repositori del professorat, https://github.com/MarcEsteve/projecte-final-pai
 
 ### 🔄 Part 3 · WordPress.com
 
-- [ ] Lloc creat amb el pla gratuït i un tema gratuït
-- [ ] Aspecte visual i títol personalitzats
-- [ ] Mínim tres pàgines amb contingut rellevant
+- [x] Lloc creat i publicat: https://playbcn1.wordpress.com/
+- [ ] Confirmar al panell que el pla i el tema són gratuïts
+- [x] Aspecte visual i títol personalitzats
+- [x] Quatre pàgines amb contingut (Inici, El projecte, Espais esportius, Contacte i incidències)
 - [ ] Almenys dues categories pròpies
 - [ ] Tres entrades amb text i imatges, assignades a categories
-- [ ] Navegació funcional
-- [ ] URL pública compartida amb el professorat
+- [x] Navegació funcional (menú)
+- [ ] Revisar els enllaços del peu de pàgina (ara porten a `#`)
+- [x] URL pública disponible
 
 ### ⏳ Part 4 · Web des de zero
 
-- [ ] Fitxers organitzats en carpetes (HTML, CSS, JS i imatges)
-- [ ] Mínim tres pàgines o seccions navegables, coherents amb la versió de WordPress.com
-- [ ] Menú funcional i presentació visual pròpia amb CSS
-- [ ] Disseny *responsive*
-- [ ] Funcionalitat interactiva amb JavaScript (filtres i cercador del catàleg)
-- [ ] Formulari de la Part 1 reutilitzat per a les incidències
-- [ ] Enllaços i interaccions sense errors, executable en local
+- [x] Estructura de carpetes creada (`pagines/`, `css/`, `js/`, `img/`)
+- [x] Pàgina d'inici (`index.html`): portada, blocs informatius i peu de pàgina amb enllaç a la versió WordPress.com
+- [x] CSS propi (`css/style.css`): paleta de colors, disseny *responsive* i menú adaptat a mòbil
+- [x] Menú que s'obre i es tanca amb JavaScript (`js/menu.js`: DOM i esdeveniments)
+- [x] Fitxer de dades (`js/dades.js`): les 20 tipologies amb el seu color i els primers espais reals (bàsquet, pavelló i piscina coberta)
+- [ ] Pàgina del catàleg (`pagines/espais.html`) amb targetes en carrusel, cercador i filtres amb JavaScript
+- [ ] Fitxa de cada espai (fotografies, disponibilitat per data i franja, manteniment i avisos)
+- [ ] Pàgina del projecte (`pagines/projecte.html`)
+- [ ] Pàgina de contacte i incidències (`pagines/contacte.html`), amb el formulari de la Part 1 adaptat
+- [ ] Afegir la resta d'espais de les 20 tipologies i les fotografies (`img/`)
+- [ ] Revisar enllaços i interaccions; comprovar que s'executa en local sense errors
+
+**Nota sobre les dades:** les adreces i les descripcions dels espais són reals; l'estat de manteniment, la disponibilitat i els avisos són orientatius i de demostració.
 
 ### 📅 Calendari
 
 | Fita | Data | Estat |
 |---|---|---|
 | Lliurament 1 · Equip i proposta de temàtica | 20/11/2026 | ✅ |
-| Lliurament 2 · Versió inicial i evidències de progrés | 04/12/2026 | 🔄 |
+| Lliurament 2 · Versió inicial i evidències de progrés | 04/12/2026 | ✅ |
 | Versió funcional preparada per a la defensa (orientatiu) | 16/12/2026, 23.59 h | ⏳ |
 | Defenses presencials | 17/12 i 18/12/2026 | ⏳ |
 | Lliurament final (termini administratiu) | 18/12/2026, 23.59 h | ⏳ |
@@ -290,10 +299,10 @@ Aspectes que no s'inclouen en aquesta versió però que es plantegen com a evolu
 
 | Part | On és | Com executar-ho |
 |---|---|---|
-| **1** · Formulari | `part1-formulari/` | Obrir `index.html` |
-| **2** · Dades obertes | `part2-accidents/` | Obrir `index.html` amb Live Server. Cal el CSV de 2025 d'Open Data BCN (no s'inclou al repositori) |
+| **1** · Formulari | `formulari_part1/` | Obrir `index.html` |
+| **2** · Dades obertes | `Part2/` | Obrir `index.html` amb Live Server. Cal el CSV de 2025 d'Open Data BCN (no s'inclou al repositori) |
 | **3** · WordPress.com | Web publicada | Enllaç a l'apartat 12 |
-| **4** · Web HTML/CSS/JS | `part4-web/` | Obrir `index.html` |
+| **4** · Web HTML/CSS/JS | `Part4_PlayBCN/` | Obrir `index.html` amb Live Server |
 
 *Per executar-ho en local, obre la carpeta amb Visual Studio Code i fes servir l'extensió **Live Server**.*
 
@@ -301,8 +310,8 @@ Aspectes que no s'inclouen en aquesta versió però que es plantegen com a evolu
 
 | Recurs | Enllaç |
 |---|---|
-| 💻 Repositori GitHub | _(afegir URL)_ |
-| 🌐 Web WordPress.com (Part 3) | _(afegir URL)_ |
+| 💻 Repositori GitHub | https://github.com/maarc33/PlayBCN |
+| 🌐 Web WordPress.com (Part 3) | https://playbcn1.wordpress.com/ |
 | 📦 Material inicial del professorat (Part 2) | https://github.com/MarcEsteve/projecte-final-pai |
 | 📊 Dades obertes d'accidents (Open Data BCN) | https://opendata-ajuntament.barcelona.cat |
 
@@ -315,6 +324,10 @@ Projecte desenvolupat per:
 - **Pol Riera Llatje**
 
 Tot i repartir-nos la feina, tots els integrants coneixem el funcionament global del projecte i participem a la defensa presencial.
+
+## 🤖 14. Ús d'intel·ligència artificial
+
+Durant el projecte s'ha fet servir **Claude (Anthropic)** com a ajuda per entendre i escriure el codi, sobretot a la Part 4 (estructura, CSS i JavaScript). El codi s'ha anat explicant i revisant perquè tots els integrants el puguem entendre i defensar. L'ús d'IA es detallarà a la memòria final.
 
 ---
 
