@@ -1,0 +1,11 @@
+/* Estils propis dels resultats dels exercicis */
+
+.resultats h3 {
+  color: #006d77;
+  margin-bottom: 1rem;
+}
+
+.resultats strong {
+  color: #005158;
+  font-size: 1.2rem;
+}
