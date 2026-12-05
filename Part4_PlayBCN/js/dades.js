@@ -539,6 +539,20 @@ const ESPAIS = [
     avisos: []
   },
   // ================= FUTBOL 7 I 11 =================
+{
+    id: "municipal-can-caralleu",
+    nom: "Centre Esportiu Municipal Can Caralleu · Pista Futbol 7 i 11",
+    tipologia: "futbol",
+    districte: "Sarrià-Sant Gervasi",
+    barri: "Sarrià",
+    adreca: "Carrer dels Esports, 2-8 (08017 Barcelona)",
+    descripcio: "Compta amb un camp de gespa artificial divisible per a futbol 11 i futbol 7, a més d'espai per a futbol sala.",
+    fotos: ["img/CEMCanCaralleuFutbol.png"],
+    manteniment: "bo",
+    acces: "És accessible per a persones amb mobilitat reduïda i els Horaris són: de dilluns a divendres de 6:45 a 22:30, dissabtes de 8:00 a 20:30 i diumenges i festius de 8:30 a 15:30. Cal fer reserva prèvia al web per a activitats dirigides, fitness o ciclisme indoor i lloguers d'espais, i l'edat mínima requerida és de 15 anys per activitats fitness, de ciclisme i indoor, 12 anys per a piscina lliure (menors acompanyats) i 16 anys per hidromassatge i saunes.",
+    disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds: TOTS, dg:["mati", "tarda"] },
+    avisos: []
+  },
 
   // ================= VÒLEI PLATJA =================
 
@@ -900,6 +914,20 @@ const ESPAIS = [
     disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds:["mati", "tarda"], dg:["mati", "tarda"] },
     avisos: []
   },
+    {
+    id: "municipal-can-caralleu",
+    nom: "Centre Esportiu Municipal Can Caralleu · Piscina",
+    tipologia: "piscina-coberta",
+    districte: "Sarrià-Sant Gervasi",
+    barri: "Sarrià",
+    adreca: "Carrer dels Esports, 2-8 (08017 Barcelona)",
+    descripcio: " Disposa de dues piscines de 25 metres (una de coberta i una d'exterior descoberta amb solàrium) i una piscina infantil per a cursets i natació lliure.", 
+    fotos: ["img/CEMCanCaralleuPCoberta.png"],
+    manteniment: "bo",
+    acces: "És accessible per a persones amb mobilitat reduïda i els Horaris són: de dilluns a divendres de 6:45 a 22:30, dissabtes de 8:00 a 20:30 i diumenges i festius de 8:30 a 15:30. Cal fer reserva prèvia al web per a activitats dirigides, fitness o ciclisme indoor i lloguers d'espais, i l'edat mínima requerida és de 15 anys per activitats fitness, de ciclisme i indoor, 12 anys per a piscina lliure (menors acompanyats) i 16 anys per hidromassatge i saunes.",
+    disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds: TOTS, dg:["mati", "tarda"] },
+    avisos: []
+  },
 
   // ================= TENNIS =================
   {
@@ -916,6 +944,20 @@ const ESPAIS = [
     disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds:["mati", "tarda"], dg:["mati", "tarda"] },
     avisos: [" Alguns usuaris assenyalen que per anar dels vestidors a la piscina cal pujar trams d'escales, per la qual cosa convé confirmar amb el centre l'itinerari adaptat concret si tens mobilitat reduïda. L'ús d'espais com la piscina coberta de 25 m, la sala de fitness, les sales d'activitats dirigides o les pistes esportives pot estar subjecte a torns, cursos o normativa de socis/entrades."]
   },
+      {
+    id: "municipal-can-caralleu",
+    nom: "Centre Esportiu Municipal Can Caralleu · Tennis",
+    tipologia: "tennis",
+    districte: "Sarrià-Sant Gervasi",
+    barri: "Sarrià",
+    adreca: "Carrer dels Esports, 2-8 (08017 Barcelona)",
+    descripcio: "Compta amb 3 pistes de tennis (gespa artificial) i 6 pistes de pàdel exteriors.", 
+    fotos: ["img/CEMCanCaralleuTennis.png"],
+    manteniment: "bo",
+    acces: "És accessible per a persones amb mobilitat reduïda i els Horaris són: de dilluns a divendres de 6:45 a 22:30, dissabtes de 8:00 a 20:30 i diumenges i festius de 8:30 a 15:30. Cal fer reserva prèvia al web per a activitats dirigides, fitness o ciclisme indoor i lloguers d'espais, i l'edat mínima requerida és de 15 anys per activitats fitness, de ciclisme i indoor, 12 anys per a piscina lliure (menors acompanyats) i 16 anys per hidromassatge i saunes.",
+    disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds: TOTS, dg:["mati", "tarda"] },
+    avisos: []
+  },
   // ================= PÀDEL =================
   {
     id: "bernat-picornell",
@@ -928,6 +970,20 @@ const ESPAIS = [
     fotos: ["img/PiscinesBernatPicornellPadel.png"],
     manteniment: "bo",
     acces: "Amb accés i aparcament accessibles per a persones en cadira de rodes, però s'ha de tenir en compte que està ubicat a la muntanya de Montjuïc, amb trams de pujada si s'hi arriba a peu. Horaris: de dilluns a divendres de 6:45 a 00:00, dissabtes de 7:00 a 21:00 i diumenges i festius de 7:30 a 16:00 (fins a les 19:00 a l'estiu).",
+    disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds: TOTS, dg:["mati", "tarda"] },
+    avisos: []
+  },
+        {
+    id: "municipal-can-caralleu",
+    nom: "Centre Esportiu Municipal Can Caralleu · Padel",
+    tipologia: "padel",
+    districte: "Sarrià-Sant Gervasi",
+    barri: "Sarrià",
+    adreca: "Carrer dels Esports, 2-8 (08017 Barcelona)",
+    descripcio: "Compta amb 3 pistes de tennis (gespa artificial) i 6 pistes de pàdel exteriors.", 
+    fotos: ["img/CEMCanCaralleuPadel.png"],
+    manteniment: "bo",
+    acces: "És accessible per a persones amb mobilitat reduïda i els Horaris són: de dilluns a divendres de 6:45 a 22:30, dissabtes de 8:00 a 20:30 i diumenges i festius de 8:30 a 15:30. Cal fer reserva prèvia al web per a activitats dirigides, fitness o ciclisme indoor i lloguers d'espais, i l'edat mínima requerida és de 15 anys per activitats fitness, de ciclisme i indoor, 12 anys per a piscina lliure (menors acompanyats) i 16 anys per hidromassatge i saunes.",
     disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds: TOTS, dg:["mati", "tarda"] },
     avisos: []
   },
@@ -1032,6 +1088,20 @@ const ESPAIS = [
     fotos: ["img/PiscinesBernatPicornell.png"],
     manteniment: "bo",
     acces: "Amb accés i aparcament accessibles per a persones en cadira de rodes, però s'ha de tenir en compte que està ubicat a la muntanya de Montjuïc, amb trams de pujada si s'hi arriba a peu. Horaris: de dilluns a divendres de 6:45 a 00:00, dissabtes de 7:00 a 21:00 i diumenges i festius de 7:30 a 16:00 (fins a les 19:00 a l'estiu).",
+    disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds: TOTS, dg:["mati", "tarda"] },
+    avisos: []
+  },
+  {
+    id: "municipal-can-caralleu",
+    nom: "Centre Esportiu Municipal Can Caralleu · Padel",
+    tipologia: "piscina-descoberta",
+    districte: "Sarrià-Sant Gervasi",
+    barri: "Sarrià",
+    adreca: "Carrer dels Esports, 2-8 (08017 Barcelona)",
+    descripcio: "Disposa de dues piscines de 25 metres (una de coberta i una d'exterior descoberta amb solàrium) i una piscina infantil per a cursets i natació lliure.", 
+    fotos: ["img/CEMCanCaralleuPDescoberta.png"],
+    manteniment: "bo",
+    acces: "És accessible per a persones amb mobilitat reduïda i els Horaris són: de dilluns a divendres de 6:45 a 22:30, dissabtes de 8:00 a 20:30 i diumenges i festius de 8:30 a 15:30. Cal fer reserva prèvia al web per a activitats dirigides, fitness o ciclisme indoor i lloguers d'espais, i l'edat mínima requerida és de 15 anys per activitats fitness, de ciclisme i indoor, 12 anys per a piscina lliure (menors acompanyats) i 16 anys per hidromassatge i saunes.",
     disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds: TOTS, dg:["mati", "tarda"] },
     avisos: []
   },
