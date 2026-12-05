@@ -76,7 +76,7 @@ const ESPAIS = [
     barri: "El Fort Pienc",
     adreca: "Carrer de la Marina, 197, 08013 Barcelona",
     descripcio: "Espai verd del Fort Pienc, dins la iniciativa de recuperar interiors d'illa de l'Eixample com a espais públics. La pista de bàsquet és molt popular entre els jugadors del barri i sempre té bon ambient.",
-    fotos: [],
+    fotos: ["img/JardinsClotildeCerda.png"],
     manteniment: "manteniment",
     acces: "Lliure",
     disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds: TOTS, dg: TOTS },
@@ -90,25 +90,195 @@ const ESPAIS = [
     barri: "Vallcarca i els Penitents",
     adreca: "Avinguda de Vallcarca, 114, Barcelona",
     descripcio: "Pista senzilla però amb molt d'encant: dues cistelles i oberta fins a les 23 h. Hi ha pocs edificis al voltant i tot el dia hi ha gent fent triples, partits o un 21. L'Associació Vallcarca Street Basketball hi organitza esdeveniments i torneigs.",
-    fotos: [],
+    fotos: ["img/BasquetVallcarca.png"],
     manteniment: "manteniment",
     acces: "Lliure (accés públic fins a les 23 h)",
     disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds: TOTS, dg: TOTS },
     avisos: []
   },
+  {
+    id: "pista-poliesportiva-antoni-gilabert",
+    nom: "Pista Poliesportiva Antoni Gilabert",
+    tipologia: "basquet",
+    districte: "Nou Barris",
+    barri: "Canyelles",
+    adreca: "Via Favència, 119 - 121, 08042 Barcelona",
+    descripcio: "Sostre, una petita graderia i grafits. Sona bé la combinació? Afegiu dues cistelles de bàsquet i ja ho teniu tot llest per sumar de tres en tres a la pista d'Antoni Gilabert i recordar com el mític Andrés Montes deia el seu: ra-ta-ta-ta tripleeee! Jugarà sobre asfalt i, en cas de plugim, no es mullarà. A més, si a banda d'agradar-los la pilota taronja també té ànima de futbolistes o de tennistes, aquí hi ha camp de futbol i frontó.",
+    fotos: ["img/PoliesportivaAntoniGilabert.png"],
+    manteniment: "bo",
+    acces:"Ús comunitari i d'entitats, amb dinamització esportiva; de dilluns a divendres de 16h a 21h.",
+    disponibilitat: { dl:["tarda","vespre"], dm:["tarda","vespre"], dx:["tarda","vespre"], dj:["tarda","vespre"], dv:["tarda","vespre"], ds:[], dg:[] },
+    avisos: ["Per confirmar la disponibilitat concreta o fer reserves, cal contactar directament amb la gestió de l'equipament."]
+  },
+    {
+    id: "basquet-valldonzella",
+    nom: "Pista de Bàsquet Valldonzella",
+    tipologia: "basquet",
+    districte: "Ciutat Vella",
+    barri: "El Raval",
+    adreca: "C/ de Valldonzella, 6, 08001 Barcelona",
+    descripcio: "Es respira un ambient de bàsquet que fa una olor d'una hora lluny! A Ciutat Vella també es poden fer cistelles. Al costat de dues universitats, la UB de Geografia i Història i la de Comunicació de Ramon Llull, ha arrelat una pista senzilla però efectiva i amb molt ambient. Una cistella a banda i banda, terra d'asfalt i, sobretot a les tardes, tan magnètica que atrau molts nens i joves.",
+    fotos: ["img/PistaBasquetValldonzella.png"],
+    manteniment: "bo",
+    acces:"D'ús lliure, sense reserva previa i consta oberta les 24h.",
+    disponibilitat: { dl:TOTS, dm:TOTS, dx:TOTS, dj:TOTS, dv:TOTS, ds:TOTS, dg:TOTS },
+    avisos: []
+  },
+    {
+    id: "maritim-pavello",
+    nom: "Centre Municipal Marítim · Pavelló",
+    tipologia: "basquet",
+    districte: "Ciutat Vella",
+    barri: "La Barceloneta",
+    adreca: "Passeig Marítim de la Barceloneta, 33, Barcelona",
+    descripcio: "Pavelló Marítim cobert i polivalent (uns 640 m²), preparat per a esports d'equip com bàsquet, futbol sala i handbol, i també per a activitats, esdeveniments o tallers. Forma part del Centre Municipal Marítim.",
+    fotos: ["img/MunicipalMaritim.png"],
+    manteniment: "bo",
+    acces: "Titularitat pública i accessible per a persones amb discapacitat física",
+    disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds: TOTS, dg: ["mati", "tarda"] },
+    avisos: ["Horaris especials en festius o dates assenyalades."]
+  },
+    {
+    id: "municipal-parc-ciutadella",
+    nom: "Centre Esportiu Municipal Parc de la Ciutadella · Pavelló",
+    tipologia: "basquet",
+    districte: "Ciutat Vella",
+    barri: "Sant Pere, Santa Caterina i la Ribera",
+    adreca: "Passeig de Circumval·lació, 1, 08003 Barcelona",
+    descripcio: " Disposa d'un pavelló o pista poliesportiva interior apta per a bàsquet, integrada dins d'un equipament municipal modern que també ofereix piscines, sala de fitness i activitats dirigides.",
+    fotos: ["img/CentreMunicipalCiutadelaPavello.png"],
+    manteniment: "bo",
+    acces: "Compta amb entrada accessible, lavabos adaptats i seients accessibles per a persones amb discapacitat física. Accessible per a persones amb mobilitat reduïda i obre de dilluns a divendres de 7:00 a 23:00, els dissabtes de 8:00 a 20:00 i els diumenges i festius de 8:00 a 15:00. ",
+    disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds:["mati", "tarda"], dg:["mati"] },
+    avisos: []
+  },
+    {
+    id: "parc-barceloneta",
+    nom: "Parc de la Barceloneta",
+    tipologia: "basquet",
+    districte: "Ciutat Vella",
+    barri: "La Barceloneta",
+    adreca: "Passeig Marítim de la Barceloneta - Oriol Bohigas, 15 - 21, 08002 Barcelona",
+    descripcio: "Renovada fa uns anys gràcies a un acord amb la NBA, la pista de la Barceloneta és un paradís per als amants del bàsquet urbà i és una de les que tenen més pedigrí de la ciutat. Dues cistelles, una davant de l'altra i una estructura de ferro que les envolta i que atorga aires de grandesa a l'escenari. A més, el seu terra amb tocs de blau i el logotip de la lliga de les estrelles a terra ens trasllada a un partit de somni. I tot això, amb la platja a dos pams.",
+    fotos: ["img/PistaBasquetBarceloneta.png"],
+    manteniment: "bo",
+    acces: "Accés lliure i gratuït. Sol ser tranquil entre setmana, tot i que pot tenir més moviment a les tardes o els caps de setmana. Compte amb accessos adaptats, camins pavimentats que recorren els talussos i zones d'esbarjo, i WC Públic. ",
+    disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds: TOTS, dg: TOTS },
+    avisos: []
+  },
+
 
   // ================= FUTBOL SALA =================
+  {
+    id: "maritim-pavello",
+    nom: "Centre Municipal Marítim · Pavelló",
+    tipologia: "futbol-sala",
+    districte: "Ciutat Vella",
+    barri: "La Barceloneta",
+    adreca: "Passeig Marítim de la Barceloneta, 33, Barcelona",
+    descripcio: "Pavelló Marítim cobert i polivalent (uns 640 m²), preparat per a esports d'equip com bàsquet, futbol sala i handbol, i també per a activitats, esdeveniments o tallers. Forma part del Centre Municipal Marítim.",
+    fotos: ["img/MunicipalMaritim.png"],
+    manteniment: "bo",
+    acces: "Titularitat pública i accessible per a persones amb discapacitat física",
+    // Dl-dv 7-23 h · ds 8.30-21 h · dg 9-16 h
+    disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds: TOTS, dg: ["mati", "tarda"] },
+    avisos: ["Horaris especials en festius o dates assenyalades."]
+  },
+      {
+    id: "municipal-parc-ciutadella",
+    nom: "Centre Esportiu Municipal Parc de la Ciutadella · Pavelló",
+    tipologia: "futbol-sala",
+    districte: "Ciutat Vella",
+    barri: "Sant Pere, Santa Caterina i la Ribera",
+    adreca: "Passeig de Circumval·lació, 1, 08003 Barcelona",
+    descripcio: " El centre disposa de pista poliesportiva i canxes esportives dins d'un edifici modern de fusta i vidre",
+    fotos: ["img/CentreMunicipalCiutadelaPavello.png"],
+    manteniment: "bo",
+    acces: "Compta amb entrada accessible, lavabos adaptats i seients accessibles per a persones amb discapacitat física. Accessible per a persones amb mobilitat reduïda i obre de dilluns a divendres de 7:00 a 23:00, els dissabtes de 8:00 a 20:00 i els diumenges i festius de 8:00 a 15:00. ",
+    disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds:["mati", "tarda"], dg:["mati"] },
+    avisos: []
+  },
 
   // ================= VOLEIBOL =================
-
+  {
+    id: "maritim-pavello",
+    nom: "Centre Municipal Marítim · Pavelló",
+    tipologia: "voleibol",
+    districte: "Ciutat Vella",
+    barri: "La Barceloneta",
+    adreca: "Passeig Marítim de la Barceloneta, 33, Barcelona",
+    descripcio: "Pavelló Marítim cobert i polivalent (uns 640 m²), preparat per a esports d'equip com bàsquet, futbol sala i handbol, i també per a activitats, esdeveniments o tallers. Forma part del Centre Municipal Marítim.",
+    fotos: ["img/MunicipalMaritim.png"],
+    manteniment: "bo",
+    acces: "Titularitat pública i accessible per a persones amb discapacitat física",
+    // Dl-dv 7-23 h · ds 8.30-21 h · dg 9-16 h
+    disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds: TOTS, dg: ["mati", "tarda"] },
+    avisos: ["Horaris especials en festius o dates assenyalades."]
+  },
+      {
+    id: "municipal-parc-ciutadella",
+    nom: "Centre Esportiu Municipal Parc de la Ciutadella · Pavelló",
+    tipologia: "voleibol",
+    districte: "Ciutat Vella",
+    barri: "Sant Pere, Santa Caterina i la Ribera",
+    adreca: "Passeig de Circumval·lació, 1, 08003 Barcelona",
+    descripcio: " El centre disposa de pista poliesportiva i canxes esportives dins d'un edifici modern de fusta i vidre",
+    fotos: ["img/CentreMunicipalCiutadelaPavello.png"],
+    manteniment: "bo",
+    acces: "Compta amb entrada accessible, lavabos adaptats i seients accessibles per a persones amb discapacitat física. Accessible per a persones amb mobilitat reduïda i obre de dilluns a divendres de 7:00 a 23:00, els dissabtes de 8:00 a 20:00 i els diumenges i festius de 8:00 a 15:00. ",
+    disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds:["mati", "tarda"], dg:["mati"] },
+    avisos: []
+  },
   // ================= POLIESPORTIVES =================
+  {
+    id: "pista-poliesportiva-antoni-gilabert",
+    nom: "Pista Poliesportiva Antoni Gilabert",
+    tipologia: "poliesportiva",
+    districte: "Nou Barris",
+    barri: "Canyelles",
+    adreca: "Via Favència, 119 - 121, 08042 Barcelona",
+    descripcio: "Sostre, una petita graderia i grafits. Sona bé la combinació? Afegiu dues cistelles de bàsquet i ja ho teniu tot llest per sumar de tres en tres a la pista d'Antoni Gilabert i recordar com el mític Andrés Montes deia el seu: ra-ta-ta-ta tripleeee! Jugarà sobre asfalt i, en cas de plugim, no es mullarà. A més, si a banda d'agradar-los la pilota taronja també té ànima de futbolistes o de tennistes, aquí hi ha camp de futbol i frontó.",
+    fotos: ["img/PoliesportivaAntoniGilabert.png"],
+    manteniment: "bo",
+    acces:"Ús comunitari i d'entitats, amb dinamització esportiva; de dilluns a divendres de 16h a 21h.",
+    disponibilitat: { dl:["tarda","vespre"], dm:["tarda","vespre"], dx:["tarda","vespre"], dj:["tarda","vespre"], dv:["tarda","vespre"], ds:[], dg:[] },
+    avisos: ["Per confirmar la disponibilitat concreta o fer reserves, cal contactar directament amb la gestió de l'equipament."]
+  },
 
   // ================= FUTBOL 7 I 11 =================
 
   // ================= VÒLEI PLATJA =================
 
   // ================= HANDBOL =================
-
+  {
+    id: "maritim-pavello",
+    nom: "Centre Municipal Marítim · Pavelló",
+    tipologia: "handbol",
+    districte: "Ciutat Vella",
+    barri: "La Barceloneta",
+    adreca: "Passeig Marítim de la Barceloneta, 33, Barcelona",
+    descripcio: "Pavelló Marítim cobert i polivalent (uns 640 m²), preparat per a esports d'equip com bàsquet, futbol sala i handbol, i també per a activitats, esdeveniments o tallers. Forma part del Centre Municipal Marítim.",
+    fotos: ["img/MunicipalMaritim.png"],
+    manteniment: "bo",
+    acces: "Titularitat pública i accessible per a persones amb discapacitat física",
+    // Dl-dv 7-23 h · ds 8.30-21 h · dg 9-16 h
+    disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds: TOTS, dg: ["mati", "tarda"] },
+    avisos: ["Horaris especials en festius o dates assenyalades."]
+  },
+      {
+    id: "municipal-parc-ciutadella",
+    nom: "Centre Esportiu Municipal Parc de la Ciutadella · Pavelló",
+    tipologia: "handbol",
+    districte: "Ciutat Vella",
+    barri: "Sant Pere, Santa Caterina i la Ribera",
+    adreca: "Passeig de Circumval·lació, 1, 08003 Barcelona",
+    descripcio: " El centre disposa de pista poliesportiva i canxes esportives dins d'un edifici modern de fusta i vidre",
+    fotos: ["img/CentreMunicipalCiutadelaPavello.png"],
+    manteniment: "bo",
+    acces: "Compta amb entrada accessible, lavabos adaptats i seients accessibles per a persones amb discapacitat física. Accessible per a persones amb mobilitat reduïda i obre de dilluns a divendres de 7:00 a 23:00, els dissabtes de 8:00 a 20:00 i els diumenges i festius de 8:00 a 15:00. ",
+    disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds:["mati", "tarda"], dg:["mati"] },
+    avisos: []
+  },
   // ================= PAVELLONS =================
   {
     id: "maritim-pavello",
@@ -118,14 +288,27 @@ const ESPAIS = [
     barri: "La Barceloneta",
     adreca: "Passeig Marítim de la Barceloneta, 33, Barcelona",
     descripcio: "Pavelló Marítim cobert i polivalent (uns 640 m²), preparat per a esports d'equip com bàsquet, futbol sala i handbol, i també per a activitats, esdeveniments o tallers. Forma part del Centre Municipal Marítim.",
-    fotos: [],
+    fotos: ["img/MunicipalMaritim.png"],
     manteniment: "bo",
     acces: "Titularitat pública i accessible per a persones amb discapacitat física",
     // Dl-dv 7-23 h · ds 8.30-21 h · dg 9-16 h
     disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds: TOTS, dg: ["mati", "tarda"] },
     avisos: ["Horaris especials en festius o dates assenyalades."]
   },
-
+      {
+    id: "municipal-parc-ciutadella",
+    nom: "Centre Esportiu Municipal Parc de la Ciutadella · Pavelló",
+    tipologia: "pavello",
+    districte: "Ciutat Vella",
+    barri: "Sant Pere, Santa Caterina i la Ribera",
+    adreca: "Passeig de Circumval·lació, 1, 08003 Barcelona",
+    descripcio: " El centre disposa de pista poliesportiva i canxes esportives dins d'un edifici modern de fusta i vidre",
+    fotos: ["img/CentreMunicipalCiutadelaPavello.png"],
+    manteniment: "bo",
+    acces: "Compta amb entrada accessible, lavabos adaptats i seients accessibles per a persones amb discapacitat física. Accessible per a persones amb mobilitat reduïda i obre de dilluns a divendres de 7:00 a 23:00, els dissabtes de 8:00 a 20:00 i els diumenges i festius de 8:00 a 15:00. ",
+    disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds:["mati", "tarda"], dg:["mati"] },
+    avisos: []
+  },
   // ================= PISTES COBERTES =================
 
   // ================= PISCINES COBERTES =================
@@ -137,7 +320,7 @@ const ESPAIS = [
     barri: "La Barceloneta",
     adreca: "Passeig Marítim de la Barceloneta, 33, Barcelona",
     descripcio: "Piscina coberta de 20 metres i piscina infantil, amb propostes vinculades a l'aigua de mar i circuit de talassoteràpia i spa.",
-    fotos: [],
+    fotos: ["img/MunicipalMaritim.png"],
     manteniment: "bo",
     acces: "Titularitat pública i accessible per a persones amb discapacitat física",
     // Dl-dv 7-23 h · ds 8.30-21 h · dg 9-16 h
@@ -149,10 +332,38 @@ const ESPAIS = [
   // ================= PÀDEL =================
   // ================= PETANCA =================
   // ================= FRONTONS =================
+  {
+    id: "pista-poliesportiva-antoni-gilabert",
+    nom: "Pista Poliesportiva Antoni Gilabert",
+    tipologia:"fronto",
+    districte: "Nou Barris",
+    barri: "Canyelles",
+    adreca: "Via Favència, 119 - 121, 08042 Barcelona",
+    descripcio: "Sostre, una petita graderia i grafits. Sona bé la combinació? Afegiu dues cistelles de bàsquet i ja ho teniu tot llest per sumar de tres en tres a la pista d'Antoni Gilabert i recordar com el mític Andrés Montes deia el seu: ra-ta-ta-ta tripleeee! Jugarà sobre asfalt i, en cas de plugim, no es mullarà. A més, si a banda d'agradar-los la pilota taronja també té ànima de futbolistes o de tennistes, aquí hi ha camp de futbol i frontó.",
+    fotos: ["img/PoliesportivaAntoniGilabert.png"],
+    manteniment: "bo",
+    acces:"Ús comunitari i d'entitats, amb dinamització esportiva; de dilluns a divendres de 16h a 21h.",
+    disponibilitat: { dl:["tarda","vespre"], dm:["tarda","vespre"], dx:["tarda","vespre"], dj:["tarda","vespre"], dv:["tarda","vespre"], ds:[], dg:[] },
+    avisos: ["Per confirmar la disponibilitat concreta o fer reserves, cal contactar directament amb la gestió de l'equipament."]
+  },
   // ================= CAL·LISTÈNIA =================
   // ================= ATLETISME =================
   // ================= SKATEPARKS =================
   // ================= PISCINES DESCOBERTES =================
+      {
+    id: "municipal-parc-ciutadella",
+    nom: "Centre Esportiu Municipal Parc de la Ciutadella · Pavelló",
+    tipologia: "piscina-descoberta",
+    districte: "Ciutat Vella",
+    barri: "Sant Pere, Santa Caterina i la Ribera",
+    adreca: "Passeig de Circumval·lació, 1, 08003 Barcelona",
+    descripcio: "Disposa d'una piscina descoberta (d'uns 1,10 m de fondària) pensada per refrescar-se a l'aire lliure durant la temporada càlida.  Sol obrir a la primavera i l'estiu",
+    fotos: ["img/CentreMunicipalCiutadelaPiscina.png"],
+    manteniment: "bo",
+    acces: "Compta amb entrada accessible, lavabos adaptats i seients accessibles per a persones amb discapacitat física. Accessible per a persones amb mobilitat reduïda i obre de dilluns a divendres de 7:00 a 23:00, els dissabtes de 8:00 a 20:00 i els diumenges i festius de 8:00 a 15:00. ",
+    disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds:["mati", "tarda"], dg:["mati"] },
+    avisos: []
+  },
   // ================= VELA I NÀUTICA =================
   // ================= SALTS I LLANÇAMENTS =================
 ];
