@@ -166,7 +166,34 @@ const ESPAIS = [
     disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds: TOTS, dg: TOTS },
     avisos: []
   },
-
+    {
+    id: "municipal-can-ricart",
+    nom: "Centre Esportiu Municipal Can Ricart · Pavelló",
+    tipologia: "basquet",
+    districte: "Ciutat Vella",
+    barri: "El Raval",
+    adreca: "Carrer de Sant Oleguer, 10, 08001 Barcelona",
+    descripcio: "Es pot fer servir per a esports com bàsquet, futbol sala i voleibol (i altres modalitats d'equip o polivalents), tant per a entrenaments com per a lloguer puntual o de temporada",
+    fotos: ["img/CEMCanRicart.png"],
+    manteniment: "bo",
+    acces: "És accessible per a persones amb discapacitat física, amb entrada i lavabo adaptats. Horaris: de dilluns a divendres de 7:00 a 22:00, dissabtes de 9:00 a 20:00 i diumenges i festius de 9:00 a 14:30.",
+    disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds:["mati", "tarda"], dg:["mati"] },
+    avisos: []
+  },
+        {
+    id: "aiguajoc-borrell",
+    nom: "Centre Esportiu Municipal Aiguajoc Borrell · Pavelló",
+    tipologia: "basquet",
+    districte: "Eixample",
+    barri: "Sant Antoni",
+    adreca: "C/ Comte Borrell, 21-33 (08015 Barcelona)",
+    descripcio: " Compta amb una pista reglamentària de 43,5 x 21,65 metres de superfície sintètica, que està pensada per a futbol sala, bàsquet, voleibol i handbol, tant per a entrenaments com per a partits.  Té un ambient recollit i pràctic, sense grades ni marcador electrònic, i disposa de desfibril·lador.",
+    fotos: ["img/AiguajocBorrellPavello.png"],
+    manteniment: "bo",
+    acces: " Compta amb entrada, aparcament, lavabos i seients accessibles en cadira de rodes; disposa d'aparcament de pagamaent. Horaris (fer reserva prèvia): de dilluns a divendres de 6:30 a 22:00, dissabtes de 8:00 a 21:00 i diumenges i festius de 8:00 a 15:00; cal desallotjar les sales 15 minuts abans del tancament.",
+    disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds: TOTS, dg:["mati", "tarda"] },
+    avisos: []
+  },
 
   // ================= FUTBOL SALA =================
   {
@@ -196,6 +223,34 @@ const ESPAIS = [
     manteniment: "bo",
     acces: "Compta amb entrada accessible, lavabos adaptats i seients accessibles per a persones amb discapacitat física. Accessible per a persones amb mobilitat reduïda i obre de dilluns a divendres de 7:00 a 23:00, els dissabtes de 8:00 a 20:00 i els diumenges i festius de 8:00 a 15:00. ",
     disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds:["mati", "tarda"], dg:["mati"] },
+    avisos: []
+  },
+      {
+    id: "municipal-can-ricart",
+    nom: "Centre Esportiu Municipal Can Ricart · Pavelló",
+    tipologia: "futbol-sala",
+    districte: "Ciutat Vella",
+    barri: "El Raval",
+    adreca: "Carrer de Sant Oleguer, 10, 08001 Barcelona",
+    descripcio: "Es pot fer servir per a esports com bàsquet, futbol sala i voleibol (i altres modalitats d'equip o polivalents), tant per a entrenaments com per a lloguer puntual o de temporada",
+    fotos: ["img/CEMCanRicart.png"],
+    manteniment: "bo",
+    acces: "És accessible per a persones amb discapacitat física, amb entrada i lavabo adaptats. Horaris: de dilluns a divendres de 7:00 a 22:00, dissabtes de 9:00 a 20:00 i diumenges i festius de 9:00 a 14:30.",
+    disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds:["mati", "tarda"], dg:["mati"] },
+    avisos: []
+  },
+          {
+    id: "aiguajoc-borrell",
+    nom: "Centre Esportiu Municipal Aiguajoc Borrell · Pavelló",
+    tipologia: "futbol-sala",
+    districte: "Eixample",
+    barri: "Sant Antoni",
+    adreca: "C/ Comte Borrell, 21-33 (08015 Barcelona)",
+    descripcio: " Compta amb una pista reglamentària de 43,5 x 21,65 metres de superfície sintètica, que està pensada per a futbol sala, bàsquet, voleibol i handbol, tant per a entrenaments com per a partits.  Té un ambient recollit i pràctic, sense grades ni marcador electrònic, i disposa de desfibril·lador.",
+    fotos: ["img/AiguajocBorrellPavello.png"],
+    manteniment: "bo",
+    acces: " Compta amb entrada, aparcament, lavabos i seients accessibles en cadira de rodes; disposa d'aparcament de pagamaent. Horaris (fer reserva prèvia): de dilluns a divendres de 6:30 a 22:00, dissabtes de 8:00 a 21:00 i diumenges i festius de 8:00 a 15:00; cal desallotjar les sales 15 minuts abans del tancament.",
+    disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds: TOTS, dg:["mati", "tarda"] },
     avisos: []
   },
 
@@ -229,6 +284,34 @@ const ESPAIS = [
     disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds:["mati", "tarda"], dg:["mati"] },
     avisos: []
   },
+      {
+    id: "municipal-can-ricart",
+    nom: "Centre Esportiu Municipal Can Ricart · Pavelló",
+    tipologia: "voleibol",
+    districte: "Ciutat Vella",
+    barri: "El Raval",
+    adreca: "Carrer de Sant Oleguer, 10, 08001 Barcelona",
+    descripcio: "Es pot fer servir per a esports com bàsquet, futbol sala i voleibol (i altres modalitats d'equip o polivalents), tant per a entrenaments com per a lloguer puntual o de temporada",
+    fotos: ["img/CEMCanRicart.png"],
+    manteniment: "bo",
+    acces: "És accessible per a persones amb discapacitat física, amb entrada i lavabo adaptats. Horaris: de dilluns a divendres de 7:00 a 22:00, dissabtes de 9:00 a 20:00 i diumenges i festius de 9:00 a 14:30.",
+    disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds:["mati", "tarda"], dg:["mati"] },
+    avisos: []
+  },
+          {
+    id: "aiguajoc-borrell",
+    nom: "Centre Esportiu Municipal Aiguajoc Borrell · Pavelló",
+    tipologia: "voleibol",
+    districte: "Eixample",
+    barri: "Sant Antoni",
+    adreca: "C/ Comte Borrell, 21-33 (08015 Barcelona)",
+    descripcio: " Compta amb una pista reglamentària de 43,5 x 21,65 metres de superfície sintètica, que està pensada per a futbol sala, bàsquet, voleibol i handbol, tant per a entrenaments com per a partits.  Té un ambient recollit i pràctic, sense grades ni marcador electrònic, i disposa de desfibril·lador.",
+    fotos: ["img/AiguajocBorrellPavello.png"],
+    manteniment: "bo",
+    acces: " Compta amb entrada, aparcament, lavabos i seients accessibles en cadira de rodes; disposa d'aparcament de pagamaent. Horaris (fer reserva prèvia): de dilluns a divendres de 6:30 a 22:00, dissabtes de 8:00 a 21:00 i diumenges i festius de 8:00 a 15:00; cal desallotjar les sales 15 minuts abans del tancament.",
+    disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds: TOTS, dg:["mati", "tarda"] },
+    avisos: []
+  },
   // ================= POLIESPORTIVES =================
   {
     id: "pista-poliesportiva-antoni-gilabert",
@@ -244,7 +327,20 @@ const ESPAIS = [
     disponibilitat: { dl:["tarda","vespre"], dm:["tarda","vespre"], dx:["tarda","vespre"], dj:["tarda","vespre"], dv:["tarda","vespre"], ds:[], dg:[] },
     avisos: ["Per confirmar la disponibilitat concreta o fer reserves, cal contactar directament amb la gestió de l'equipament."]
   },
-
+  {
+    id: "municipal-estacio-nord",
+    nom: "Centre Esportiu Municipal Estació del Nord · Pista Poliesportiva",
+    tipologia: "poliesportiva",
+    districte: "Eixample",
+    barri: "El Fort Pienc",
+    adreca: "Carrer de Nàpols, 42, 08018 Barcelona",
+    descripcio: "Disposa d'espais per a patinatge sobre rodes i en línia, hoquei sobre patines, handbol, 4 pistes de bàsquet, 2 de futbol sala, 2 de voleibol, 1 de vòlei platja, 4 de tennis, 2 de bàdminton i 8 taules de tennis de taula.",
+    fotos: ["img/PoliesportivaEstacioNord.png"],
+    manteniment: "bo",
+    acces: "Consta com a accessible per a persones amb discapacitat física, i la seva disponibilitat depèn dels horaris d'obertura, l'afluència per franges i la reserva prèvia per a determinades activitats. Horaris: de dilluns a divendres de 6:30 a 22:45, dissabtes de 8:00 a 19:45 i diumenges i festius de 9:00 a 14:45.",
+    disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds:["mati", "tarda"], dg:["mati", "tarda"] },
+    avisos: [" Alguns usuaris assenyalen que per anar dels vestidors a la piscina cal pujar trams d'escales, per la qual cosa convé confirmar amb el centre l'itinerari adaptat concret si tens mobilitat reduïda. L'ús d'espais com la piscina coberta de 25 m, la sala de fitness, les sales d'activitats dirigides o les pistes esportives pot estar subjecte a torns, cursos o normativa de socis/entrades."]
+  },
   // ================= FUTBOL 7 I 11 =================
 
   // ================= VÒLEI PLATJA =================
@@ -279,6 +375,34 @@ const ESPAIS = [
     disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds:["mati", "tarda"], dg:["mati"] },
     avisos: []
   },
+      {
+    id: "municipal-can-ricart",
+    nom: "Centre Esportiu Municipal Can Ricart · Pavelló",
+    tipologia: "handbol",
+    districte: "Ciutat Vella",
+    barri: "El Raval",
+    adreca: "Carrer de Sant Oleguer, 10, 08001 Barcelona",
+    descripcio: "Es pot fer servir per a esports com bàsquet, futbol sala i voleibol (i altres modalitats d'equip o polivalents), tant per a entrenaments com per a lloguer puntual o de temporada",
+    fotos: ["img/CEMCanRicart.png"],
+    manteniment: "bo",
+    acces: "És accessible per a persones amb discapacitat física, amb entrada i lavabo adaptats. Horaris: de dilluns a divendres de 7:00 a 22:00, dissabtes de 9:00 a 20:00 i diumenges i festius de 9:00 a 14:30.",
+    disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds:["mati", "tarda"], dg:["mati"] },
+    avisos: []
+  },
+          {
+    id: "aiguajoc-borrell",
+    nom: "Centre Esportiu Municipal Aiguajoc Borrell · Pavelló",
+    tipologia: "handbol",
+    districte: "Eixample",
+    barri: "Sant Antoni",
+    adreca: "C/ Comte Borrell, 21-33 (08015 Barcelona)",
+    descripcio: " Compta amb una pista reglamentària de 43,5 x 21,65 metres de superfície sintètica, que està pensada per a futbol sala, bàsquet, voleibol i handbol, tant per a entrenaments com per a partits.  Té un ambient recollit i pràctic, sense grades ni marcador electrònic, i disposa de desfibril·lador.",
+    fotos: ["img/AiguajocBorrellPavello.png"],
+    manteniment: "bo",
+    acces: " Compta amb entrada, aparcament, lavabos i seients accessibles en cadira de rodes; disposa d'aparcament de pagamaent. Horaris (fer reserva prèvia): de dilluns a divendres de 6:30 a 22:00, dissabtes de 8:00 a 21:00 i diumenges i festius de 8:00 a 15:00; cal desallotjar les sales 15 minuts abans del tancament.",
+    disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds: TOTS, dg:["mati", "tarda"] },
+    avisos: []
+  },
   // ================= PAVELLONS =================
   {
     id: "maritim-pavello",
@@ -309,6 +433,48 @@ const ESPAIS = [
     disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds:["mati", "tarda"], dg:["mati"] },
     avisos: []
   },
+      {
+    id: "municipal-can-ricart",
+    nom: "Centre Esportiu Municipal Can Ricart · Pavelló",
+    tipologia: "pavello",
+    districte: "Ciutat Vella",
+    barri: "El Raval",
+    adreca: "Carrer de Sant Oleguer, 10, 08001 Barcelona",
+    descripcio: "Es pot fer servir per a esports com bàsquet, futbol sala i voleibol (i altres modalitats d'equip o polivalents), tant per a entrenaments com per a lloguer puntual o de temporada",
+    fotos: ["img/CEMCanRicart.png"],
+    manteniment: "bo",
+    acces: "És accessible per a persones amb discapacitat física, amb entrada i lavabo adaptats. Horaris: de dilluns a divendres de 7:00 a 22:00, dissabtes de 9:00 a 20:00 i diumenges i festius de 9:00 a 14:30.",
+    disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds:["mati", "tarda"], dg:["mati"] },
+    avisos: []
+  },
+     {
+    id: "municipal-colom",
+    nom: "Centre Municipal Colom · Pavelló",
+    tipologia: "pavello",
+    districte: "Ciutat Vella",
+    barri: "El Barri Gòtic",
+    adreca: "La Rambla, 18, 08002 Barcelona",
+    descripcio: "Té pista poliesportiva (vàlida per a bàsquet, futbol sala, voleibol, bàdminton, etc.); amb opció de lloguer o cessió despais.",
+    fotos: ["img/CEMColomPavello.png"],
+    manteniment: "bo",
+    acces: "Disposa d'entrada accessible per a cadires de rodes i lavabo adaptat; compta amb un departament social  compta amb un departament social orientat a promoure la inclusió i l'accés a la pràctica esportiva, així com opcions de quotes i accés adaptades a diferents col·lectius. Horari: de dilluns a divendres de 6:45 a 22:00, dissabtes de 9:00 a 20:00 i diumenges i festius de 9:00 a 14:30.",
+    disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds:["mati", "tarda"], dg:["mati"] },
+    avisos: []
+  },
+          {
+    id: "aiguajoc-borrell",
+    nom: "Centre Esportiu Municipal Aiguajoc Borrell · Pavelló",
+    tipologia: "pavello",
+    districte: "Eixample",
+    barri: "Sant Antoni",
+    adreca: "C/ Comte Borrell, 21-33 (08015 Barcelona)",
+    descripcio: " Compta amb una pista reglamentària de 43,5 x 21,65 metres de superfície sintètica, que està pensada per a futbol sala, bàsquet, voleibol i handbol, tant per a entrenaments com per a partits.  Té un ambient recollit i pràctic, sense grades ni marcador electrònic, i disposa de desfibril·lador.",
+    fotos: ["img/AiguajocBorrellPavello.png"],
+    manteniment: "bo",
+    acces: " Compta amb entrada, aparcament, lavabos i seients accessibles en cadira de rodes; disposa d'aparcament de pagamaent. Horaris (fer reserva prèvia): de dilluns a divendres de 6:30 a 22:00, dissabtes de 8:00 a 21:00 i diumenges i festius de 8:00 a 15:00; cal desallotjar les sales 15 minuts abans del tancament.",
+    disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds: TOTS, dg:["mati", "tarda"] },
+    avisos: []
+  },
   // ================= PISTES COBERTES =================
 
   // ================= PISCINES COBERTES =================
@@ -327,7 +493,76 @@ const ESPAIS = [
     disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds: TOTS, dg: ["mati", "tarda"] },
     avisos: ["Horaris especials en festius o dates assenyalades."]
   },
-
+    {
+    id: "municipal-can-ricart",
+    nom: "Centre Esportiu Municipal Can Ricart · Pavelló",
+    tipologia: "piscina-coberta",
+    districte: "Ciutat Vella",
+    barri: "El Raval",
+    adreca: "Carrer de Sant Oleguer, 10, 08001 Barcelona",
+    descripcio: "Compta amb piscina coberta de 25 metres i zona d'aigua/relaxació, amb accés per a nado lliure i cursets segons modalitat d'accés.",
+    fotos: ["img/CEMCanRicartPiscina.png"],
+    manteniment: "bo",
+    acces: "És accessible per a persones amb discapacitat física, amb entrada i lavabo adaptats. Horaris: de dilluns a divendres de 7:00 a 22:00, dissabtes de 9:00 a 20:00 i diumenges i festius de 9:00 a 14:30.",
+    disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds:["mati", "tarda"], dg:["mati"] },
+    avisos: []
+  },
+      {
+    id: "municipal-colom",
+    nom: "Centre Municipal Colom · Piscina",
+    tipologia: "piscina-coberta",
+    districte: "Ciutat Vella",
+    barri: "El Barri Gòtic",
+    adreca: "La Rambla, 18, 08002 Barcelona",
+    descripcio: "Disposa d'una piscina coberta de dimensions reduïdes (uns 20 x 4 m) destinada a nadó, zona aquàtica i cursets.",
+    fotos: ["img/CEMColomPiscina.png"],
+    manteniment: "bo",
+    acces: "Disposa d'entrada accessible per a cadires de rodes i lavabo adaptat; compta amb un departament social  compta amb un departament social orientat a promoure la inclusió i l'accés a la pràctica esportiva, així com opcions de quotes i accés adaptades a diferents col·lectius. Horari: de dilluns a divendres de 6:45 a 22:00, dissabtes de 9:00 a 20:00 i diumenges i festius de 9:00 a 14:30.",
+    disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds:["mati", "tarda"], dg:["mati"] },
+    avisos: []
+  },
+        {
+    id: "municipal-sant-sebastia",
+    nom: "Centre Esportiu Municipal Sant Sebastià · Piscina",
+    tipologia: "piscina-descoberta",
+    districte: "Ciutat Vella",
+    barri: "La Barceloneta",
+    adreca: "Plaça del Mar, 1 (08003 Barcelona)",
+    descripcio: "Piscina esportiva coberta i diverses piscines exteriors (incloent-hi opcions climatitzades i recreatives/infantils), amb vistes al mar i solàrium.",
+    fotos: ["img/MunicipalSantSebastiaPCoberta.png"],
+    manteniment: "bo",
+    acces: "Entrada accessible per a cadira de rodes i connexió directa amb l'entorn de la platja de Sant Sebastià. També, disposa d'aparcament accessible per a cadira de rodes i lavabos adaptats. Horaris: de dilluns a divendres de 6:30 a 23:00, dissabtes de 7:00 a 23:00 i diumenges i festius de 8:00 a 17:00.",
+    disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds:TOT, dg:["mati", "tarda"] },
+    avisos: []
+  },
+        {
+    id: "esportiu-sant-jordi",
+    nom: "Centre Esportiu Piscina Sant Jordi",
+    tipologia: "piscina-coberta",
+    districte: "Eixample",
+    barri: "La Nova Esquerra de l'Eixample",
+    adreca: "Carrer de París, 114, 08029 Barcelona (dins del recinte de l'Escola Industrial)",
+    descripcio: "Una piscina coberta de 50 metres amb 10 carrils (va ser la primera olímpica coberta d'Espanya, inaugurada el 1966). S'usa per a bebè lliure, cursos/escola de natació, aigües obertes/triatló i competicions.",
+    fotos: ["img/PiscinaSantJordi.png"],
+    manteniment: "bo",
+    acces: "Compta amb accés adaptat per a cadira de rodes a l'entrada i aparcament accessible, i actualment presenta una ocupació moderada o baixa, amb més afluència entre setmana a la tarda. Horaris: de dilluns a divendres de 7:00 a 22:00, dissabtes de 8:00 a 20:00 i diumenges i festius de 9:00 a 14:00.",
+    disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds:["mati","tarda"], dg:["mati"] },
+    avisos: []
+  },
+    {
+    id: "aiguajoc-borrell",
+    nom: "Centre Esportiu Municipal Aiguajoc Borrell · Piscina",
+    tipologia: "piscina-coberta",
+    districte: "Eixample",
+    barri: "Sant Antoni",
+    adreca: "C/ Comte Borrell, 21-33 (08015 Barcelona)",
+    descripcio: "Combina natació lliure, cursos i activitats dirigides dins d'un equipament que també compta amb zona d'SPA, gimnàs i altres pistes esportives. S'hi fan cursos de natació per a diferents edats (des d'infants fins a adults) i activitats dirigides a l'aigua.",
+    fotos: ["img/AiguajocBorrellPCoberta.png"],
+    manteniment: "bo",
+    acces: " Compta amb entrada, aparcament, lavabos i seients accessibles en cadira de rodes; disposa d'aparcament de pagamaent. Horaris (fer reserva prèvia): de dilluns a divendres de 6:30 a 22:00, dissabtes de 8:00 a 21:00 i diumenges i festius de 8:00 a 15:00; cal desallotjar les sales 15 minuts abans del tancament.",
+    disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds: TOTS, dg:["mati", "tarda"] },
+    avisos: []
+  },
   // ================= TENNIS =================
   // ================= PÀDEL =================
   // ================= PETANCA =================
@@ -346,7 +581,35 @@ const ESPAIS = [
     disponibilitat: { dl:["tarda","vespre"], dm:["tarda","vespre"], dx:["tarda","vespre"], dj:["tarda","vespre"], dv:["tarda","vespre"], ds:[], dg:[] },
     avisos: ["Per confirmar la disponibilitat concreta o fer reserves, cal contactar directament amb la gestió de l'equipament."]
   },
+       {
+    id: "municipal-colom",
+    nom: "Centre Municipal Colom · Frontó",
+    tipologia: "fronto",
+    districte: "Ciutat Vella",
+    barri: "El Barri Gòtic",
+    adreca: "La Rambla, 18, 08002 Barcelona",
+    descripcio: "Espai vinculat a l'històric frontó restaurat per als Jocs Olímpics de 1992; amb opció de lloguer o cessió despais.",
+    fotos: ["img/CEMColomFronto.png"],
+    manteniment: "bo",
+    acces: "Disposa d'entrada accessible per a cadires de rodes i lavabo adaptat; compta amb un departament social  compta amb un departament social orientat a promoure la inclusió i l'accés a la pràctica esportiva, així com opcions de quotes i accés adaptades a diferents col·lectius. Horari: de dilluns a divendres de 6:45 a 22:00, dissabtes de 9:00 a 20:00 i diumenges i festius de 9:00 a 14:30.",
+    disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds:["mati", "tarda"], dg:["mati"] },
+    avisos: []
+  },
   // ================= CAL·LISTÈNIA =================
+  {
+    id: "aiguajoc-borrell",
+    nom: "Centre Esportiu Municipal Aiguajoc Borrell · Calistenia",
+    tipologia: "calistenia",
+    districte: "Eixample",
+    barri: "Sant Antoni",
+    adreca: "C/ Comte Borrell, 21-33 (08015 Barcelona)",
+    descripcio: "Està pensat per treballar la força, la flexibilitat, la coordinació i la resistència utilitzant el propi pes corporal; siutat a l'aire lliure (d'uns 1.000 m²), amb llum natural i paviment antilliscament.",
+    fotos: ["img/AiguajocBorrellCalistenia.png"],
+    manteniment: "bo",
+    acces: " Compta amb entrada, aparcament, lavabos i seients accessibles en cadira de rodes; disposa d'aparcament de pagamaent. Horaris (fer reserva prèvia): de dilluns a divendres de 6:30 a 22:00, dissabtes de 8:00 a 21:00 i diumenges i festius de 8:00 a 15:00; cal desallotjar les sales 15 minuts abans del tancament.",
+    disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds: TOTS, dg:["mati", "tarda"] },
+    avisos: []
+  },
   // ================= ATLETISME =================
   // ================= SKATEPARKS =================
   // ================= PISCINES DESCOBERTES =================
@@ -362,6 +625,34 @@ const ESPAIS = [
     manteniment: "bo",
     acces: "Compta amb entrada accessible, lavabos adaptats i seients accessibles per a persones amb discapacitat física. Accessible per a persones amb mobilitat reduïda i obre de dilluns a divendres de 7:00 a 23:00, els dissabtes de 8:00 a 20:00 i els diumenges i festius de 8:00 a 15:00. ",
     disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds:["mati", "tarda"], dg:["mati"] },
+    avisos: []
+  },
+      {
+    id: "municipal-sant-sebastia",
+    nom: "Centre Esportiu Municipal Sant Sebastià · Piscina",
+    tipologia: "piscina-descoberta",
+    districte: "Ciutat Vella",
+    barri: "La Barceloneta",
+    adreca: "Plaça del Mar, 1 (08003 Barcelona)",
+    descripcio: "Piscina esportiva coberta i diverses piscines exteriors (incloent-hi opcions climatitzades i recreatives/infantils), amb vistes al mar i solàrium.",
+    fotos: ["img/MunicipalSantSebastiaPDescoberta.png"],
+    manteniment: "bo",
+    acces: "Entrada accessible per a cadira de rodes i connexió directa amb l'entorn de la platja de Sant Sebastià. També, disposa d'aparcament accessible per a cadira de rodes i lavabos adaptats. Horaris: de dilluns a divendres de 6:30 a 23:00, dissabtes de 7:00 a 23:00 i diumenges i festius de 8:00 a 17:00.",
+    disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds:TOT, dg:["mati", "tarda"] },
+    avisos: []
+  },
+{
+    id: "aiguajoc-borrell",
+    nom: "Centre Esportiu Municipal Aiguajoc Borrell · Piscina",
+    tipologia: "piscina-descoberta",
+    districte: "Eixample",
+    barri: "Sant Antoni",
+    adreca: "C/ Comte Borrell, 21-33 (08015 Barcelona)",
+    descripcio: "Combina natació lliure, cursos i activitats dirigides dins d'un equipament que també compta amb zona d'SPA, gimnàs i altres pistes esportives. S'hi fan cursos de natació per a diferents edats (des d'infants fins a adults) i activitats dirigides a l'aigua.",
+    fotos: ["img/AiguajocBorrellPDescoberta.png"],
+    manteniment: "bo",
+    acces: " Compta amb entrada, aparcament, lavabos i seients accessibles en cadira de rodes; disposa d'aparcament de pagamaent. Horaris (fer reserva prèvia): de dilluns a divendres de 6:30 a 22:00, dissabtes de 8:00 a 21:00 i diumenges i festius de 8:00 a 15:00; cal desallotjar les sales 15 minuts abans del tancament.",
+    disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds: TOTS, dg:["mati", "tarda"] },
     avisos: []
   },
   // ================= VELA I NÀUTICA =================
