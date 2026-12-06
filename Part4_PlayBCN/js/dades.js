@@ -250,6 +250,34 @@ const ESPAIS = [
     disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds:["mati", "tarda"], dg:["mati", "tarda"] },
     avisos: []
   },
+            {
+    id: "municipal-sardenya",
+    nom: "Centre Esportiu Municipal Sardenya · Pavelló",
+    tipologia: "basquet",
+    districte: "Gràcia",
+    barri: "El Camp d'en Grassot i Gràcia Nova",
+    adreca: "Carrer de Sardenya, 549-553, 08024 Barcelona",
+    descripcio: "Compta amb una pista poliesportiva interior (amb terra de parquet/fusta, utilitzada també per a escoles esportives, campus i activitats de bàsquet o futbol sala).", 
+    fotos: ["img/CEMSardenyaPista.png"],
+    manteniment: "bo",
+    acces: "És totalment accessible per a persones amb discapacitat física i disposa d'un ampli horari d'obertura durant tota la setmana, a més d'isntal·lacions adaptades per a persones amb mobilitat reduïda. Horaris: de dilluns a divendres de 7:00 a 23:00, dissabtes de 8:00 a 20:00 i diumenges de 9:00 a 20:00 i festius de 9:00 a 15:00.",
+    disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds: TOTS, dg:["mati", "tarda"] },
+    avisos: []
+  },
+              {
+    id: "municipal-carmel",
+    nom: "Centre Esportiu Municipal Carmel · Pavelló",
+    tipologia: "basquet",
+    districte: "Horta-Guinardó",
+    barri: "El Carmel",
+    adreca: "Carrer de Pedrell, 192-202, 08032 Barcelona",
+    descripcio: "El Pavelló Municipal El Carmel és un pavelló poliesportiu cobert totalment i reformat, amb paviment sintètic, on entrenen i juguen diversos clubs del barri en les modalitats de bàsquet, futbol sala, gimnàstica rítmica i voleibol. També s'hi fan activitats dirigides i tallers.", 
+    fotos: ["img/CEMelCarmelPista.png"],
+    manteniment: "bo",
+    acces: "Les instal·lacions van ser objecte d'una reforma integral per eliminar barreres arquitectòniques i facilitar l'accés a tots els usuaris, i l'equipament està oficialment catalogat com a accesible per a persones amb mobilitat reduida. Horaris: de dilluns a divendres de 7:00 a 22:00 i dissabtes, diumenges i festius de 9:00 a 14:30.",
+    disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds:["mati", "tarda"], dg:["mati", "tarda"] },
+    avisos: []
+  },
 
   // ================= FUTBOL SALA =================
   {
@@ -365,6 +393,34 @@ const ESPAIS = [
     disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds:["mati", "tarda"], dg:["mati", "tarda"] },
     avisos: []
   },
+            {
+    id: "municipal-sardenya",
+    nom: "Centre Esportiu Municipal Sardenya · Pavelló",
+    tipologia: "futbol-sala",
+    districte: "Gràcia",
+    barri: "El Camp d'en Grassot i Gràcia Nova",
+    adreca: "Carrer de Sardenya, 549-553, 08024 Barcelona",
+    descripcio: "Compta amb una pista poliesportiva interior (amb terra de parquet/fusta, utilitzada també per a escoles esportives, campus i activitats de bàsquet o futbol sala).", 
+    fotos: ["img/CEMSardenyaPista.png"],
+    manteniment: "bo",
+    acces: "És totalment accessible per a persones amb discapacitat física i disposa d'un ampli horari d'obertura durant tota la setmana, a més d'isntal·lacions adaptades per a persones amb mobilitat reduïda. Horaris: de dilluns a divendres de 7:00 a 23:00, dissabtes de 8:00 a 20:00 i diumenges de 9:00 a 20:00 i festius de 9:00 a 15:00.",
+    disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds: TOTS, dg:["mati", "tarda"] },
+    avisos: []
+  },
+                {
+    id: "municipal-carmel",
+    nom: "Centre Esportiu Municipal Carmel · Pavelló",
+    tipologia: "futbol-sala",
+    districte: "Horta-Guinardó",
+    barri: "El Carmel",
+    adreca: "Carrer de Pedrell, 192-202, 08032 Barcelona",
+    descripcio: "El Pavelló Municipal El Carmel és un pavelló poliesportiu cobert totalment i reformat, amb paviment sintètic, on entrenen i juguen diversos clubs del barri en les modalitats de bàsquet, futbol sala, gimnàstica rítmica i voleibol. També s'hi fan activitats dirigides i tallers.", 
+    fotos: ["img/CEMelCarmelPista.png"],
+    manteniment: "bo",
+    acces: "Les instal·lacions van ser objecte d'una reforma integral per eliminar barreres arquitectòniques i facilitar l'accés a tots els usuaris, i l'equipament està oficialment catalogat com a accesible per a persones amb mobilitat reduida. Horaris: de dilluns a divendres de 7:00 a 22:00 i dissabtes, diumenges i festius de 9:00 a 14:30.",
+    disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds:["mati", "tarda"], dg:["mati", "tarda"] },
+    avisos: []
+  },
 
   // ================= VOLEIBOL =================
   {
@@ -466,6 +522,20 @@ const ESPAIS = [
     disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds: TOTS, dg:["mati", "tarda"] },
     avisos: []
   },
+                {
+    id: "municipal-carmel",
+    nom: "Centre Esportiu Municipal Carmel · Pavelló",
+    tipologia: "voleibol",
+    districte: "Horta-Guinardó",
+    barri: "El Carmel",
+    adreca: "Carrer de Pedrell, 192-202, 08032 Barcelona",
+    descripcio: "El Pavelló Municipal El Carmel és un pavelló poliesportiu cobert totalment i reformat, amb paviment sintètic, on entrenen i juguen diversos clubs del barri en les modalitats de bàsquet, futbol sala, gimnàstica rítmica i voleibol. També s'hi fan activitats dirigides i tallers.", 
+    fotos: ["img/CEMelCarmelPista.png"],
+    manteniment: "bo",
+    acces: "Les instal·lacions van ser objecte d'una reforma integral per eliminar barreres arquitectòniques i facilitar l'accés a tots els usuaris, i l'equipament està oficialment catalogat com a accesible per a persones amb mobilitat reduida. Horaris: de dilluns a divendres de 7:00 a 22:00 i dissabtes, diumenges i festius de 9:00 a 14:30.",
+    disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds:["mati", "tarda"], dg:["mati", "tarda"] },
+    avisos: []
+  },
 
   // ================= POLIESPORTIVES =================
   {
@@ -538,6 +608,35 @@ const ESPAIS = [
     disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds:["mati", "tarda"], dg:["mati", "tarda"] },
     avisos: []
   },
+          {
+    id: "municipal-sardenya",
+    nom: "Centre Esportiu Municipal Sardenya · Pavelló",
+    tipologia: "poliesportiva",
+    districte: "Gràcia",
+    barri: "El Camp d'en Grassot i Gràcia Nova",
+    adreca: "Carrer de Sardenya, 549-553, 08024 Barcelona",
+    descripcio: "Compta amb una pista poliesportiva interior (amb terra de parquet/fusta, utilitzada també per a escoles esportives, campus i activitats de bàsquet o futbol sala).", 
+    fotos: ["img/CEMSardenyaPista.png"],
+    manteniment: "bo",
+    acces: "És totalment accessible per a persones amb discapacitat física i disposa d'un ampli horari d'obertura durant tota la setmana, a més d'isntal·lacions adaptades per a persones amb mobilitat reduïda. Horaris: de dilluns a divendres de 7:00 a 23:00, dissabtes de 8:00 a 20:00 i diumenges de 9:00 a 20:00 i festius de 9:00 a 15:00.",
+    disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds: TOTS, dg:["mati", "tarda"] },
+    avisos: []
+  },
+                {
+    id: "municipal-carmel",
+    nom: "Centre Esportiu Municipal Carmel · Pavelló",
+    tipologia: "poliesportiva",
+    districte: "Horta-Guinardó",
+    barri: "El Carmel",
+    adreca: "Carrer de Pedrell, 192-202, 08032 Barcelona",
+    descripcio: "El Pavelló Municipal El Carmel és un pavelló poliesportiu cobert totalment i reformat, amb paviment sintètic, on entrenen i juguen diversos clubs del barri en les modalitats de bàsquet, futbol sala, gimnàstica rítmica i voleibol. També s'hi fan activitats dirigides i tallers.", 
+    fotos: ["img/CEMelCarmelPista.png"],
+    manteniment: "bo",
+    acces: "Les instal·lacions van ser objecte d'una reforma integral per eliminar barreres arquitectòniques i facilitar l'accés a tots els usuaris, i l'equipament està oficialment catalogat com a accesible per a persones amb mobilitat reduida. Horaris: de dilluns a divendres de 7:00 a 22:00 i dissabtes, diumenges i festius de 9:00 a 14:30.",
+    disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds:["mati", "tarda"], dg:["mati", "tarda"] },
+    avisos: []
+  },
+
   // ================= FUTBOL 7 I 11 =================
 {
     id: "municipal-can-caralleu",
@@ -553,7 +652,20 @@ const ESPAIS = [
     disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds: TOTS, dg:["mati", "tarda"] },
     avisos: []
   },
-
+              {
+    id: "municipal-carmel",
+    nom: "Centre Esportiu Municipal Carmel · Futbol 7 i 11",
+    tipologia: "futbol",
+    districte: "Horta-Guinardó",
+    barri: "El Carmel",
+    adreca: "Carrer de Pedrell, 192-202, 08032 Barcelona",
+    descripcio: "2 camps de futbol 7 i 11 annexats al complex El Carmel.", 
+    fotos: ["img/CEMelCarmelFutbol.png"],
+    manteniment: "bo",
+    acces: "Les instal·lacions van ser objecte d'una reforma integral per eliminar barreres arquitectòniques i facilitar l'accés a tots els usuaris, i l'equipament està oficialment catalogat com a accesible per a persones amb mobilitat reduida. Horaris: de dilluns a divendres de 7:00 a 22:00 i dissabtes, diumenges i festius de 9:00 a 14:30.",
+    disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds:["mati", "tarda"], dg:["mati", "tarda"] },
+    avisos: []
+  },
   // ================= VÒLEI PLATJA =================
 
   // ================= HANDBOL =================
@@ -656,6 +768,35 @@ const ESPAIS = [
     disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds: TOTS, dg:["mati", "tarda"] },
     avisos: []
   },
+          {
+    id: "municipal-sardenya",
+    nom: "Centre Esportiu Municipal Sardenya · Pavelló",
+    tipologia: "handbol",
+    districte: "Gràcia",
+    barri: "El Camp d'en Grassot i Gràcia Nova",
+    adreca: "Carrer de Sardenya, 549-553, 08024 Barcelona",
+    descripcio: "Compta amb una pista poliesportiva interior (amb terra de parquet/fusta, utilitzada també per a escoles esportives, campus i activitats de bàsquet o futbol sala).", 
+    fotos: ["img/CEMSardenyaPista.png"],
+    manteniment: "bo",
+    acces: "És totalment accessible per a persones amb discapacitat física i disposa d'un ampli horari d'obertura durant tota la setmana, a més d'isntal·lacions adaptades per a persones amb mobilitat reduïda. Horaris: de dilluns a divendres de 7:00 a 23:00, dissabtes de 8:00 a 20:00 i diumenges de 9:00 a 20:00 i festius de 9:00 a 15:00.",
+    disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds: TOTS, dg:["mati", "tarda"] },
+    avisos: []
+  },
+                {
+    id: "municipal-carmel",
+    nom: "Centre Esportiu Municipal Carmel · Pavelló",
+    tipologia: "handbol",
+    districte: "Horta-Guinardó",
+    barri: "El Carmel",
+    adreca: "Carrer de Pedrell, 192-202, 08032 Barcelona",
+    descripcio: "El Pavelló Municipal El Carmel és un pavelló poliesportiu cobert totalment i reformat, amb paviment sintètic, on entrenen i juguen diversos clubs del barri en les modalitats de bàsquet, futbol sala, gimnàstica rítmica i voleibol. També s'hi fan activitats dirigides i tallers.", 
+    fotos: ["img/CEMelCarmelPista.png"],
+    manteniment: "bo",
+    acces: "Les instal·lacions van ser objecte d'una reforma integral per eliminar barreres arquitectòniques i facilitar l'accés a tots els usuaris, i l'equipament està oficialment catalogat com a accesible per a persones amb mobilitat reduida. Horaris: de dilluns a divendres de 7:00 a 22:00 i dissabtes, diumenges i festius de 9:00 a 14:30.",
+    disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds:["mati", "tarda"], dg:["mati", "tarda"] },
+    avisos: []
+  },
+
   // ================= PAVELLONS =================
   {
     id: "maritim-pavello",
@@ -754,6 +895,34 @@ const ESPAIS = [
     manteniment: "bo",
     acces: "Compta amb accés i lavabos adaptats per a persones amb mobilitat reduïda i horari habitual de dilluns a divendres de 7:00 a 23:00 h, dissabtes de 8:00 a 21:00 h (fins a les 21:30 h segons la fitxa del centre) i diumenges i festius de 8:00 a 14:30.",
     disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds: TOTS, dg:["mati", "tarda"] },
+    avisos: []
+  },
+          {
+    id: "municipal-sardenya",
+    nom: "Centre Esportiu Municipal Sardenya · Pavelló",
+    tipologia: "pavello",
+    districte: "Gràcia",
+    barri: "El Camp d'en Grassot i Gràcia Nova",
+    adreca: "Carrer de Sardenya, 549-553, 08024 Barcelona",
+    descripcio: "Compta amb una pista poliesportiva interior (amb terra de parquet/fusta, utilitzada també per a escoles esportives, campus i activitats de bàsquet o futbol sala).", 
+    fotos: ["img/CEMSardenyaPista.png"],
+    manteniment: "bo",
+    acces: "És totalment accessible per a persones amb discapacitat física i disposa d'un ampli horari d'obertura durant tota la setmana, a més d'isntal·lacions adaptades per a persones amb mobilitat reduïda. Horaris: de dilluns a divendres de 7:00 a 23:00, dissabtes de 8:00 a 20:00 i diumenges de 9:00 a 20:00 i festius de 9:00 a 15:00.",
+    disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds: TOTS, dg:["mati", "tarda"] },
+    avisos: []
+  },
+                {
+    id: "municipal-carmel",
+    nom: "Centre Esportiu Municipal Carmel · Pavelló",
+    tipologia: "pavello",
+    districte: "Horta-Guinardó",
+    barri: "El Carmel",
+    adreca: "Carrer de Pedrell, 192-202, 08032 Barcelona",
+    descripcio: "El Pavelló Municipal El Carmel és un pavelló poliesportiu cobert totalment i reformat, amb paviment sintètic, on entrenen i juguen diversos clubs del barri en les modalitats de bàsquet, futbol sala, gimnàstica rítmica i voleibol. També s'hi fan activitats dirigides i tallers.", 
+    fotos: ["img/CEMelCarmelPista.png"],
+    manteniment: "bo",
+    acces: "Les instal·lacions van ser objecte d'una reforma integral per eliminar barreres arquitectòniques i facilitar l'accés a tots els usuaris, i l'equipament està oficialment catalogat com a accesible per a persones amb mobilitat reduida. Horaris: de dilluns a divendres de 7:00 a 22:00 i dissabtes, diumenges i festius de 9:00 a 14:30.",
+    disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds:["mati", "tarda"], dg:["mati", "tarda"] },
     avisos: []
   },
   // ================= PISTES COBERTES =================
@@ -928,6 +1097,48 @@ const ESPAIS = [
     disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds: TOTS, dg:["mati", "tarda"] },
     avisos: []
   },
+      {
+    id: "municipal-can-toda",
+    nom: "Centre Esportiu Municipal Can Toda · Piscina",
+    tipologia: "piscina-coberta",
+    districte: "Gràcia",
+    barri: "La Salut",
+    adreca: "Carrer d'Ana María Matute Ausejo, 25-27 / Ctra. del Carmel, 5, 08024 Barcelona",
+    descripcio: "Compta amb una piscina exterior descoberta reglamentària de waterpolo (33 x 20 m), usada també per a bany lliure i solàrium a l'estiu.", 
+    fotos: ["img/CEMCanTodaPCoberta.png"],
+    manteniment: "bo",
+    acces: "És accessible per a persones amb discapacitat física i disposa d'entrada accessible per a cadira de rodes, i la piscina exterior disposa d'accés a peu pla després de la seva renovació. Horaris: de dilluns a divendres de 7:00 a 23:00, dissabtes de 7:00 a 21:30 i diumenges i festius de 7:00 a 15:00.",
+    disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds: TOTS, dg:["mati", "tarda"] },
+    avisos: []
+  },
+        {
+    id: "municipal-sardenya",
+    nom: "Centre Esportiu Municipal Sardenya · Piscina",
+    tipologia: "piscina-coberta",
+    districte: "Gràcia",
+    barri: "El Camp d'en Grassot i Gràcia Nova",
+    adreca: "Carrer de Sardenya, 549-553, 08024 Barcelona",
+    descripcio: " Disposa de zona aquàtica interior climatitzada per a natació lliure, cursets i activitats dirigides a l'aigua, complementada amb espai de spa.", 
+    fotos: ["img/CEMSardenya.png"],
+    manteniment: "bo",
+    acces: "És totalment accessible per a persones amb discapacitat física i disposa d'un ampli horari d'obertura durant tota la setmana, a més d'isntal·lacions adaptades per a persones amb mobilitat reduïda. Horaris: de dilluns a divendres de 7:00 a 23:00, dissabtes de 8:00 a 20:00 i diumenges de 9:00 a 20:00 i festius de 9:00 a 15:00.",
+    disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds: TOTS, dg:["mati", "tarda"] },
+    avisos: []
+  },
+                {
+    id: "municipal-carmel",
+    nom: "Centre Esportiu Municipal Carmel · Piscina",
+    tipologia: "piscina-coberta",
+    districte: "Horta-Guinardó",
+    barri: "El Carmel",
+    adreca: "Carrer de Pedrell, 192-202, 08032 Barcelona",
+    descripcio: "Compta amb piscina coberta climatitzada (a més de vas d'aprenentatge/activitats aquàtiques) per a natació lliure, cursets i gimnàstica aquàtica.", 
+    fotos: ["img/CEMelCarmelPista.png"],
+    manteniment: "bo",
+    acces: "Les instal·lacions van ser objecte d'una reforma integral per eliminar barreres arquitectòniques i facilitar l'accés a tots els usuaris, i l'equipament està oficialment catalogat com a accesible per a persones amb mobilitat reduida. Horaris: de dilluns a divendres de 7:00 a 22:00 i dissabtes, diumenges i festius de 9:00 a 14:30.",
+    disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds:["mati", "tarda"], dg:["mati", "tarda"] },
+    avisos: []
+  },
 
   // ================= TENNIS =================
   {
@@ -984,6 +1195,20 @@ const ESPAIS = [
     fotos: ["img/CEMCanCaralleuPadel.png"],
     manteniment: "bo",
     acces: "És accessible per a persones amb mobilitat reduïda i els Horaris són: de dilluns a divendres de 6:45 a 22:30, dissabtes de 8:00 a 20:30 i diumenges i festius de 8:30 a 15:30. Cal fer reserva prèvia al web per a activitats dirigides, fitness o ciclisme indoor i lloguers d'espais, i l'edat mínima requerida és de 15 anys per activitats fitness, de ciclisme i indoor, 12 anys per a piscina lliure (menors acompanyats) i 16 anys per hidromassatge i saunes.",
+    disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds: TOTS, dg:["mati", "tarda"] },
+    avisos: []
+  },
+      {
+    id: "municipal-can-toda",
+    nom: "Centre Esportiu Municipal Can Toda · Padel",
+    tipologia: "padel",
+    districte: "Gràcia",
+    barri: "La Salut",
+    adreca: "Carrer d'Ana María Matute Ausejo, 25-27 / Ctra. del Carmel, 5, 08024 Barcelona",
+    descripcio: "Disposa de pistes de pàdel exteriors dins del mateix recinte esportiu.", 
+    fotos: ["img/CEMCanTodaPadel.png"],
+    manteniment: "bo",
+    acces: "És accessible per a persones amb discapacitat física i disposa d'entrada accessible per a cadira de rodes, i la piscina exterior disposa d'accés a peu pla després de la seva renovació. Horaris: de dilluns a divendres de 7:00 a 23:00, dissabtes de 7:00 a 21:30 i diumenges i festius de 7:00 a 15:00.",
     disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds: TOTS, dg:["mati", "tarda"] },
     avisos: []
   },
@@ -1102,6 +1327,20 @@ const ESPAIS = [
     fotos: ["img/CEMCanCaralleuPDescoberta.png"],
     manteniment: "bo",
     acces: "És accessible per a persones amb mobilitat reduïda i els Horaris són: de dilluns a divendres de 6:45 a 22:30, dissabtes de 8:00 a 20:30 i diumenges i festius de 8:30 a 15:30. Cal fer reserva prèvia al web per a activitats dirigides, fitness o ciclisme indoor i lloguers d'espais, i l'edat mínima requerida és de 15 anys per activitats fitness, de ciclisme i indoor, 12 anys per a piscina lliure (menors acompanyats) i 16 anys per hidromassatge i saunes.",
+    disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds: TOTS, dg:["mati", "tarda"] },
+    avisos: []
+  },
+    {
+    id: "municipal-can-toda",
+    nom: "Centre Esportiu Municipal Can Toda · Piscina",
+    tipologia: "piscina-descoberta",
+    districte: "Gràcia",
+    barri: "La Salut",
+    adreca: "Carrer d'Ana María Matute Ausejo, 25-27 / Ctra. del Carmel, 5, 08024 Barcelona",
+    descripcio: "Compta amb una piscina exterior descoberta reglamentària de waterpolo (33 x 20 m), usada també per a bany lliure i solàrium a l'estiu.", 
+    fotos: ["img/CEMCanTodaPDescoberta.png"],
+    manteniment: "bo",
+    acces: "És accessible per a persones amb discapacitat física i disposa d'entrada accessible per a cadira de rodes, i la piscina exterior disposa d'accés a peu pla després de la seva renovació. Horaris: de dilluns a divendres de 7:00 a 23:00, dissabtes de 7:00 a 21:30 i diumenges i festius de 7:00 a 15:00.",
     disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds: TOTS, dg:["mati", "tarda"] },
     avisos: []
   },
