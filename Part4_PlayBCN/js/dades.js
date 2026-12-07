@@ -278,6 +278,20 @@ const ESPAIS = [
     disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds:["mati", "tarda"], dg:["mati", "tarda"] },
     avisos: []
   },
+           {
+    id: "municipal-vall-dhebron",
+    nom: "Centre Municipal Esportiu Olímpics Vall d'Hèbron · Pavelló",
+    tipologia: "basquet",
+    districte: "Horta-Guinardó",
+    barri: "La Vall d'Hebron",
+    adreca: "Passeig de la Vall d'Hebron, 166-176, 08035 Barcelona",
+    descripcio: "Disposa d'un gran pavelló poliesportiu cobert amb graderies (seu olímpica de voleibol el 1992) amb pistes reglamentàries per a voleibol, bàsquet, handbol, futbol sala i bàdminton.",
+    fotos: ["img/VallDhebronPavello1.png" , "img/VallDhebronPavello2.png"],
+    manteniment: "bo",
+    acces: "És totalment accessible per a persones amb discapacitat física; amb aparcament accesible per cadires de rodes. Obre tots els dies de la setmana amb horaris de dilluns a divendres de 7:00 a 22:30, dissabtes de 9:00 a 20:00 i diumenges i festius de 9:00 a 15:00.",
+    disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds:["mati", "tarda"], dg:["mati", "tarda"] },
+    avisos: []
+  },
 
   // ================= FUTBOL SALA =================
   {
@@ -421,6 +435,20 @@ const ESPAIS = [
     disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds:["mati", "tarda"], dg:["mati", "tarda"] },
     avisos: []
   },
+            {
+    id: "municipal-vall-dhebron",
+    nom: "Centre Municipal Esportiu Olímpics Vall d'Hèbron · Pavelló",
+    tipologia: "futbol-sala",
+    districte: "Horta-Guinardó",
+    barri: "La Vall d'Hebron",
+    adreca: "Passeig de la Vall d'Hebron, 166-176, 08035 Barcelona",
+    descripcio: "Disposa d'un gran pavelló poliesportiu cobert amb graderies (seu olímpica de voleibol el 1992) amb pistes reglamentàries per a voleibol, bàsquet, handbol, futbol sala i bàdminton.",
+    fotos: ["img/VallDhebronPavello1.png" , "img/VallDhebronPavello2.png"],
+    manteniment: "bo",
+    acces: "És totalment accessible per a persones amb discapacitat física; amb aparcament accesible per cadires de rodes. Obre tots els dies de la setmana amb horaris de dilluns a divendres de 7:00 a 22:30, dissabtes de 9:00 a 20:00 i diumenges i festius de 9:00 a 15:00.",
+    disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds:["mati", "tarda"], dg:["mati", "tarda"] },
+    avisos: []
+  },
 
   // ================= VOLEIBOL =================
   {
@@ -536,6 +564,20 @@ const ESPAIS = [
     disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds:["mati", "tarda"], dg:["mati", "tarda"] },
     avisos: []
   },
+            {
+    id: "municipal-vall-dhebron",
+    nom: "Centre Municipal Esportiu Olímpics Vall d'Hèbron · Pavelló",
+    tipologia: "voleibol",
+    districte: "Horta-Guinardó",
+    barri: "La Vall d'Hebron",
+    adreca: "Passeig de la Vall d'Hebron, 166-176, 08035 Barcelona",
+    descripcio: "Disposa d'un gran pavelló poliesportiu cobert amb graderies (seu olímpica de voleibol el 1992) amb pistes reglamentàries per a voleibol, bàsquet, handbol, futbol sala i bàdminton.",
+    fotos: ["img/VallDhebronPavello1.png" , "img/VallDhebronPavello2.png"],
+    manteniment: "bo",
+    acces: "És totalment accessible per a persones amb discapacitat física; amb aparcament accesible per cadires de rodes. Obre tots els dies de la setmana amb horaris de dilluns a divendres de 7:00 a 22:30, dissabtes de 9:00 a 20:00 i diumenges i festius de 9:00 a 15:00.",
+    disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds:["mati", "tarda"], dg:["mati", "tarda"] },
+    avisos: []
+  },
 
   // ================= POLIESPORTIVES =================
   {
@@ -633,6 +675,20 @@ const ESPAIS = [
     fotos: ["img/CEMelCarmelPista.png"],
     manteniment: "bo",
     acces: "Les instal·lacions van ser objecte d'una reforma integral per eliminar barreres arquitectòniques i facilitar l'accés a tots els usuaris, i l'equipament està oficialment catalogat com a accesible per a persones amb mobilitat reduida. Horaris: de dilluns a divendres de 7:00 a 22:00 i dissabtes, diumenges i festius de 9:00 a 14:30.",
+    disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds:["mati", "tarda"], dg:["mati", "tarda"] },
+    avisos: []
+  },
+            {
+    id: "municipal-vall-dhebron",
+    nom: "Centre Municipal Esportiu Olímpics Vall d'Hèbron · Pavelló",
+    tipologia: "poliesportiva",
+    districte: "Horta-Guinardó",
+    barri: "La Vall d'Hebron",
+    adreca: "Passeig de la Vall d'Hebron, 166-176, 08035 Barcelona",
+    descripcio: "Disposa d'un gran pavelló poliesportiu cobert amb graderies (seu olímpica de voleibol el 1992) amb pistes reglamentàries per a voleibol, bàsquet, handbol, futbol sala i bàdminton.",
+    fotos: ["img/VallDhebronPavello1.png" , "img/VallDhebronPavello2.png"],
+    manteniment: "bo",
+    acces: "És totalment accessible per a persones amb discapacitat física; amb aparcament accesible per cadires de rodes. Obre tots els dies de la setmana amb horaris de dilluns a divendres de 7:00 a 22:30, dissabtes de 9:00 a 20:00 i diumenges i festius de 9:00 a 15:00.",
     disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds:["mati", "tarda"], dg:["mati", "tarda"] },
     avisos: []
   },
@@ -796,6 +852,20 @@ const ESPAIS = [
     disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds:["mati", "tarda"], dg:["mati", "tarda"] },
     avisos: []
   },
+            {
+    id: "municipal-vall-dhebron",
+    nom: "Centre Municipal Esportiu Olímpics Vall d'Hèbron · Pavelló",
+    tipologia: "handbol",
+    districte: "Horta-Guinardó",
+    barri: "La Vall d'Hebron",
+    adreca: "Passeig de la Vall d'Hebron, 166-176, 08035 Barcelona",
+    descripcio: "Disposa d'un gran pavelló poliesportiu cobert amb graderies (seu olímpica de voleibol el 1992) amb pistes reglamentàries per a voleibol, bàsquet, handbol, futbol sala i bàdminton.",
+    fotos: ["img/VallDhebronPavello1.png" , "img/VallDhebronPavello2.png"],
+    manteniment: "bo",
+    acces: "És totalment accessible per a persones amb discapacitat física; amb aparcament accesible per cadires de rodes. Obre tots els dies de la setmana amb horaris de dilluns a divendres de 7:00 a 22:30, dissabtes de 9:00 a 20:00 i diumenges i festius de 9:00 a 15:00.",
+    disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds:["mati", "tarda"], dg:["mati", "tarda"] },
+    avisos: []
+  },
 
   // ================= PAVELLONS =================
   {
@@ -922,6 +992,20 @@ const ESPAIS = [
     fotos: ["img/CEMelCarmelPista.png"],
     manteniment: "bo",
     acces: "Les instal·lacions van ser objecte d'una reforma integral per eliminar barreres arquitectòniques i facilitar l'accés a tots els usuaris, i l'equipament està oficialment catalogat com a accesible per a persones amb mobilitat reduida. Horaris: de dilluns a divendres de 7:00 a 22:00 i dissabtes, diumenges i festius de 9:00 a 14:30.",
+    disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds:["mati", "tarda"], dg:["mati", "tarda"] },
+    avisos: []
+  },
+            {
+    id: "municipal-vall-dhebron",
+    nom: "Centre Municipal Esportiu Olímpics Vall d'Hèbron · Pavelló",
+    tipologia: "pavello",
+    districte: "Horta-Guinardó",
+    barri: "La Vall d'Hebron",
+    adreca: "Passeig de la Vall d'Hebron, 166-176, 08035 Barcelona",
+    descripcio: "Disposa d'un gran pavelló poliesportiu cobert amb graderies (seu olímpica de voleibol el 1992) amb pistes reglamentàries per a voleibol, bàsquet, handbol, futbol sala i bàdminton.",
+    fotos: ["img/VallDhebronPavello1.png" , "img/VallDhebronPavello2.png"],
+    manteniment: "bo",
+    acces: "És totalment accessible per a persones amb discapacitat física; amb aparcament accesible per cadires de rodes. Obre tots els dies de la setmana amb horaris de dilluns a divendres de 7:00 a 22:30, dissabtes de 9:00 a 20:00 i diumenges i festius de 9:00 a 15:00.",
     disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds:["mati", "tarda"], dg:["mati", "tarda"] },
     avisos: []
   },
@@ -1139,6 +1223,20 @@ const ESPAIS = [
     disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds:["mati", "tarda"], dg:["mati", "tarda"] },
     avisos: []
   },
+              {
+    id: "municipal-vall-dhebron",
+    nom: "Centre Municipal Esportiu Olímpics Vall d'Hèbron · Piscina",
+    tipologia: "piscina-coberta",
+    districte: "Horta-Guinardó",
+    barri: "La Vall d'Hebron",
+    adreca: "Passeig de la Vall d'Hebron, 166-176, 08035 Barcelona",
+    descripcio: "Compta amb piscina coberta climatitzada per a natació lliure i cursets.",
+    fotos: ["img/VallDhebronPCoberta.png"],
+    manteniment: "bo",
+    acces: "És totalment accessible per a persones amb discapacitat física; amb aparcament accesible per cadires de rodes. Obre tots els dies de la setmana amb horaris de dilluns a divendres de 7:00 a 22:30, dissabtes de 9:00 a 20:00 i diumenges i festius de 9:00 a 15:00.",
+    disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds:["mati", "tarda"], dg:["mati", "tarda"] },
+    avisos: []
+  },
 
   // ================= TENNIS =================
   {
@@ -1242,6 +1340,20 @@ const ESPAIS = [
     disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds:["mati", "tarda"], dg:["mati"] },
     avisos: []
   },
+         {
+    id: "municipal-vall-dhebron",
+    nom: "Centre Municipal Esportiu Olímpics Vall d'Hèbron · Frontó",
+    tipologia: "fronto",
+    districte: "Horta-Guinardó",
+    barri: "La Vall d'Hebron",
+    adreca: "Passeig de la Vall d'Hebron, 166-176, 08035 Barcelona",
+    descripcio: "És la instal·lació de referència de pilota basca a Barcelona (antic Centre Municipal de Pilota olímpic). Compta amb un frontó llarg (54 m), un frontó curt (36 m) i un trinquet (30 m).",
+    fotos: ["img/VallDhebronFronto1.png" , "img/VallDhebronFronto2.png"],
+    manteniment: "bo",
+    acces: "És totalment accessible per a persones amb discapacitat física; amb aparcament accesible per cadires de rodes. Obre tots els dies de la setmana amb horaris de dilluns a divendres de 7:00 a 22:30, dissabtes de 9:00 a 20:00 i diumenges i festius de 9:00 a 15:00.",
+    disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds:["mati", "tarda"], dg:["mati", "tarda"] },
+    avisos: []
+  },
   // ================= CAL·LISTÈNIA =================
   {
     id: "aiguajoc-borrell",
@@ -1262,7 +1374,7 @@ const ESPAIS = [
   // ================= PISCINES DESCOBERTES =================
       {
     id: "municipal-parc-ciutadella",
-    nom: "Centre Esportiu Municipal Parc de la Ciutadella · Pavelló",
+    nom: "Centre Esportiu Municipal Parc de la Ciutadella · Piscina",
     tipologia: "piscina-descoberta",
     districte: "Ciutat Vella",
     barri: "Sant Pere, Santa Caterina i la Ribera",
@@ -1342,6 +1454,20 @@ const ESPAIS = [
     manteniment: "bo",
     acces: "És accessible per a persones amb discapacitat física i disposa d'entrada accessible per a cadira de rodes, i la piscina exterior disposa d'accés a peu pla després de la seva renovació. Horaris: de dilluns a divendres de 7:00 a 23:00, dissabtes de 7:00 a 21:30 i diumenges i festius de 7:00 a 15:00.",
     disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds: TOTS, dg:["mati", "tarda"] },
+    avisos: []
+  },
+    {
+    id: "municipal-vall-dhebron",
+    nom: "Centre Municipal Esportiu Olímpics Vall d'Hèbron · Piscina",
+    tipologia: "piscina-descoberta",
+    districte: "Horta-Guinardó",
+    barri: "La Vall d'Hebron",
+    adreca: "Passeig de la Vall d'Hebron, 166-176, 08035 Barcelona",
+    descripcio: "• Vinculada al mateix complex hi consta la Piscina Municipal Descoberta de la Clota, que obre durant la temporada d'estiu.",
+    fotos: ["img/VallDhebronPDescoberta.png"],
+    manteniment: "bo",
+    acces: "És totalment accessible per a persones amb discapacitat física; amb aparcament accesible per cadires de rodes. Obre tots els dies de la setmana amb horaris de dilluns a divendres de 7:00 a 22:30, dissabtes de 9:00 a 20:00 i diumenges i festius de 9:00 a 15:00.",
+    disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds:["mati", "tarda"], dg:["mati", "tarda"] },
     avisos: []
   },
   // ================= VELA I NÀUTICA =================
