@@ -82,6 +82,20 @@ const ESPAIS = [
     disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds: TOTS, dg: TOTS },
     avisos: []
   },
+              {
+    id: "pista-drassanes",
+    nom: "Pista Poliesportiva Municipal Drassanes",
+    tipologia: "basquet",
+    districte: "Ciutat Vella",
+    barri: "El Raval",
+    adreca: "Avinguda de les Drassanes, 8 (també referenciada com a núm. 8-10)",
+    descripcio: "És actualment una pista esportiva exterior a l'aire lliure d'ús comunitari i escolar amb servei de lloguer per hores. (Nota: L'Ajuntament de Barcelona té aprovat el projecte de reforma per cobrir-la i transformar-la en un pavelló poliesportiu tancat).",
+    fotos: ["img/MunicipalDrassanes.png"],
+    manteniment: "bo",
+    acces: "És una pista exterior a peu de carrer que funciona mitjançant reserva d'hores tant per a entitats com per a usuaris particulars, amb horaris per a particulars de dilluns a divendres de 20:00 a 23:00 i dissabtes i diumenges de 16:00 a 21:00; per a escoles, entitats i clubs es de dilluns a divendres de 09:00 a 14:00 i de 17:00 a 20:00, i dissabtes i diumenges de 09:00 a 14:00. ",
+    disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds: TOTS, dg: TOTS },
+    avisos: []
+  }, 
   {
     id: "basquet-vallcarca",
     nom: "Bàsquet Vallcarca",
@@ -292,6 +306,20 @@ const ESPAIS = [
     disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds:["mati", "tarda"], dg:["mati", "tarda"] },
     avisos: []
   },
+          {
+    id: "municipal-mundet",
+    nom: "Centre Esportiu Municipal Mundet · Pavelló",
+    tipologia: "basquet",
+    districte: "Horta-Guinardó",
+    barri: "Montbau",
+    adreca: "Carrer d'Olympe de Gouges, s/n, 08035 Barcelona",
+    descripcio: "Disposa d'un gran pavelló poliesportiu cobert de 50 x 25 m amb marcatges i equipaments per a bàsquet, futbol sala, handbol, hoquei patines i arts marcials.",
+    fotos: ["img/CEMundetPavello1.png" , "img/CEMundetPavello2"],
+    manteniment: "bo",
+    acces: "És totalment accessible per a persones amb discapacitat física i intel·lectual. Disposa d'entrada accessible per a cadires de rodes i aparcament gratuït dins del recinte i compta amb escoles esportives especialitzades (amb fins a 15 modalitats per a persones amb discapacitat intel·lectual) i activitats aquàtiques adaptades. Horaris: de dilluns a divendres de 07:00 a 23:00, dissabtes de 08:00 a 20:00 i diumenges i festius de 09:00 a 13:30.",
+    disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds: ["mati", "tarda"], dg:["mati"] },
+    avisos: []
+  },
 
   // ================= FUTBOL SALA =================
   {
@@ -351,6 +379,20 @@ const ESPAIS = [
     disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds: TOTS, dg:["mati", "tarda"] },
     avisos: []
   },
+                {
+    id: "pista-drassanes",
+    nom: "Pista Poliesportiva Municipal Drassanes",
+    tipologia: "futbol-sala",
+    districte: "Ciutat Vella",
+    barri: "El Raval",
+    adreca: "Avinguda de les Drassanes, 8 (també referenciada com a núm. 8-10)",
+    descripcio: "És actualment una pista esportiva exterior a l'aire lliure d'ús comunitari i escolar amb servei de lloguer per hores. (Nota: L'Ajuntament de Barcelona té aprovat el projecte de reforma per cobrir-la i transformar-la en un pavelló poliesportiu tancat).",
+    fotos: ["img/MunicipalDrassanes.png"],
+    manteniment: "bo",
+    acces: "És una pista exterior a peu de carrer que funciona mitjançant reserva d'hores tant per a entitats com per a usuaris particulars, amb horaris per a particulars de dilluns a divendres de 20:00 a 23:00 i dissabtes i diumenges de 16:00 a 21:00; per a escoles, entitats i clubs es de dilluns a divendres de 09:00 a 14:00 i de 17:00 a 20:00, i dissabtes i diumenges de 09:00 a 14:00. ",
+    disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds: TOTS, dg: TOTS },
+    avisos: []
+  }, 
  {
     id: "municipal-estacio-nord",
     nom: "Centre Esportiu Municipal Estació del Nord · Pista Poliesportiva",
@@ -449,6 +491,20 @@ const ESPAIS = [
     disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds:["mati", "tarda"], dg:["mati", "tarda"] },
     avisos: []
   },
+          {
+    id: "municipal-mundet",
+    nom: "Centre Esportiu Municipal Mundet · Pavelló",
+    tipologia: "futbol-sala",
+    districte: "Horta-Guinardó",
+    barri: "Montbau",
+    adreca: "Carrer d'Olympe de Gouges, s/n, 08035 Barcelona",
+    descripcio: "Disposa d'un gran pavelló poliesportiu cobert de 50 x 25 m amb marcatges i equipaments per a bàsquet, futbol sala, handbol, hoquei patines i arts marcials.",
+    fotos: ["img/CEMundetPavello1.png" , "img/CEMundetPavello2"],
+    manteniment: "bo",
+    acces: "És totalment accessible per a persones amb discapacitat física i intel·lectual. Disposa d'entrada accessible per a cadires de rodes i aparcament gratuït dins del recinte i compta amb escoles esportives especialitzades (amb fins a 15 modalitats per a persones amb discapacitat intel·lectual) i activitats aquàtiques adaptades. Horaris: de dilluns a divendres de 07:00 a 23:00, dissabtes de 08:00 a 20:00 i diumenges i festius de 09:00 a 13:30.",
+    disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds: ["mati", "tarda"], dg:["mati"] },
+    avisos: []
+  },
 
   // ================= VOLEIBOL =================
   {
@@ -466,6 +522,20 @@ const ESPAIS = [
     disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds: TOTS, dg: ["mati", "tarda"] },
     avisos: ["Horaris especials en festius o dates assenyalades."]
   },
+                {
+    id: "pista-drassanes",
+    nom: "Pista Poliesportiva Municipal Drassanes",
+    tipologia: "voleibol",
+    districte: "Ciutat Vella",
+    barri: "El Raval",
+    adreca: "Avinguda de les Drassanes, 8 (també referenciada com a núm. 8-10)",
+    descripcio: "És actualment una pista esportiva exterior a l'aire lliure d'ús comunitari i escolar amb servei de lloguer per hores. (Nota: L'Ajuntament de Barcelona té aprovat el projecte de reforma per cobrir-la i transformar-la en un pavelló poliesportiu tancat).",
+    fotos: ["img/MunicipalDrassanes.png"],
+    manteniment: "bo",
+    acces: "És una pista exterior a peu de carrer que funciona mitjançant reserva d'hores tant per a entitats com per a usuaris particulars, amb horaris per a particulars de dilluns a divendres de 20:00 a 23:00 i dissabtes i diumenges de 16:00 a 21:00; per a escoles, entitats i clubs es de dilluns a divendres de 09:00 a 14:00 i de 17:00 a 20:00, i dissabtes i diumenges de 09:00 a 14:00. ",
+    disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds: TOTS, dg: TOTS },
+    avisos: []
+  }, 
       {
     id: "municipal-parc-ciutadella",
     nom: "Centre Esportiu Municipal Parc de la Ciutadella · Pavelló",
@@ -578,6 +648,20 @@ const ESPAIS = [
     disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds:["mati", "tarda"], dg:["mati", "tarda"] },
     avisos: []
   },
+          {
+    id: "municipal-mundet",
+    nom: "Centre Esportiu Municipal Mundet · Pavelló",
+    tipologia: "voleibol",
+    districte: "Horta-Guinardó",
+    barri: "Montbau",
+    adreca: "Carrer d'Olympe de Gouges, s/n, 08035 Barcelona",
+    descripcio: "Disposa d'un gran pavelló poliesportiu cobert de 50 x 25 m amb marcatges i equipaments per a bàsquet, futbol sala, handbol, hoquei patines i arts marcials.",
+    fotos: ["img/CEMundetPavello1.png" , "img/CEMundetPavello2"],
+    manteniment: "bo",
+    acces: "És totalment accessible per a persones amb discapacitat física i intel·lectual. Disposa d'entrada accessible per a cadires de rodes i aparcament gratuït dins del recinte i compta amb escoles esportives especialitzades (amb fins a 15 modalitats per a persones amb discapacitat intel·lectual) i activitats aquàtiques adaptades. Horaris: de dilluns a divendres de 07:00 a 23:00, dissabtes de 08:00 a 20:00 i diumenges i festius de 09:00 a 13:30.",
+    disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds: ["mati", "tarda"], dg:["mati"] },
+    avisos: []
+  },
 
   // ================= POLIESPORTIVES =================
   {
@@ -594,6 +678,20 @@ const ESPAIS = [
     disponibilitat: { dl:["tarda","vespre"], dm:["tarda","vespre"], dx:["tarda","vespre"], dj:["tarda","vespre"], dv:["tarda","vespre"], ds:[], dg:[] },
     avisos: ["Per confirmar la disponibilitat concreta o fer reserves, cal contactar directament amb la gestió de l'equipament."]
   },
+                {
+    id: "pista-drassanes",
+    nom: "Pista Poliesportiva Municipal Drassanes",
+    tipologia: "poliesportiva",
+    districte: "Ciutat Vella",
+    barri: "El Raval",
+    adreca: "Avinguda de les Drassanes, 8 (també referenciada com a núm. 8-10)",
+    descripcio: "És actualment una pista esportiva exterior a l'aire lliure d'ús comunitari i escolar amb servei de lloguer per hores. (Nota: L'Ajuntament de Barcelona té aprovat el projecte de reforma per cobrir-la i transformar-la en un pavelló poliesportiu tancat).",
+    fotos: ["img/MunicipalDrassanes.png"],
+    manteniment: "bo",
+    acces: "És una pista exterior a peu de carrer que funciona mitjançant reserva d'hores tant per a entitats com per a usuaris particulars, amb horaris per a particulars de dilluns a divendres de 20:00 a 23:00 i dissabtes i diumenges de 16:00 a 21:00; per a escoles, entitats i clubs es de dilluns a divendres de 09:00 a 14:00 i de 17:00 a 20:00, i dissabtes i diumenges de 09:00 a 14:00. ",
+    disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds: TOTS, dg: TOTS },
+    avisos: []
+  }, 
   {
     id: "municipal-estacio-nord",
     nom: "Centre Esportiu Municipal Estació del Nord · Pista Poliesportiva",
@@ -692,6 +790,20 @@ const ESPAIS = [
     disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds:["mati", "tarda"], dg:["mati", "tarda"] },
     avisos: []
   },
+          {
+    id: "municipal-mundet",
+    nom: "Centre Esportiu Municipal Mundet · Pavelló",
+    tipologia: "poliesportiva",
+    districte: "Horta-Guinardó",
+    barri: "Montbau",
+    adreca: "Carrer d'Olympe de Gouges, s/n, 08035 Barcelona",
+    descripcio: "Disposa d'un gran pavelló poliesportiu cobert de 50 x 25 m amb marcatges i equipaments per a bàsquet, futbol sala, handbol, hoquei patines i arts marcials.",
+    fotos: ["img/CEMundetPavello1.png" , "img/CEMundetPavello2"],
+    manteniment: "bo",
+    acces: "És totalment accessible per a persones amb discapacitat física i intel·lectual. Disposa d'entrada accessible per a cadires de rodes i aparcament gratuït dins del recinte i compta amb escoles esportives especialitzades (amb fins a 15 modalitats per a persones amb discapacitat intel·lectual) i activitats aquàtiques adaptades. Horaris: de dilluns a divendres de 07:00 a 23:00, dissabtes de 08:00 a 20:00 i diumenges i festius de 09:00 a 13:30.",
+    disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds: ["mati", "tarda"], dg:["mati"] },
+    avisos: []
+  },
 
   // ================= FUTBOL 7 I 11 =================
 {
@@ -722,7 +834,49 @@ const ESPAIS = [
     disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds:["mati", "tarda"], dg:["mati", "tarda"] },
     avisos: []
   },
+          {
+    id: "municipal-mundet",
+    nom: "Centre Esportiu Municipal Mundet · Fútbol 7 i 11",
+    tipologia: "futbol",
+    districte: "Horta-Guinardó",
+    barri: "Montbau",
+    adreca: "Carrer d'Olympe de Gouges, s/n, 08035 Barcelona",
+    descripcio: "Compta amb una pista de fútbol 7 i 11 accessible per a tothom.",
+    fotos: ["img/CEMundetFutbol.png"],
+    manteniment: "bo",
+    acces: "És totalment accessible per a persones amb discapacitat física i intel·lectual. Disposa d'entrada accessible per a cadires de rodes i aparcament gratuït dins del recinte i compta amb escoles esportives especialitzades (amb fins a 15 modalitats per a persones amb discapacitat intel·lectual) i activitats aquàtiques adaptades. Horaris: de dilluns a divendres de 07:00 a 23:00, dissabtes de 08:00 a 20:00 i diumenges i festius de 09:00 a 13:30.",
+    disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds: ["mati", "tarda"], dg:["mati"] },
+    avisos: []
+  },
+            {
+    id: "futbol-parc-catalana",
+    nom: "Camp Municipal de Fútbol Parc de la Catalana",
+    tipologia: "futbol",
+    districte: "Ciutat Vella",
+    barri: "La Barceloneta",
+    adreca: "Carrer del Doctor Aiguader, 56 (o 58)",
+    descripcio: "Disposa d'un camp gran de gespa artificial a l'aire lliure homologat per a partits de futbol 11 i divisible transversalment en camps de futbol 7. Compta amb il·luminació artificial, graderia descoberta amb capacitat per a uns 300 espectadors, vestidors i servei de lloguer d'espais per a tercers.",
+    fotos: ["img/FutbolParcCatalana.png"],
+    manteniment: "bo",
+    acces: "Compte amb entrada accessible per a cadires de rodes i funciona principalment sota l'activitat del club, amb horaris d'atenció de dilluns a divendres i obertura de caps de setmana per a competicions. Horaris: de dilluns a divendres de 09:00 a 13:00 i de 16:00 a 20:00; i caps de setmana obert segons el calendari de partits, lligues, tornejos i/o reserves programats.",
+    disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds: ["mati", "tarda"], dg:["mati"] },
+    avisos: []
+  },  
   // ================= VÒLEI PLATJA =================
+        {
+    id: "espai-mar-barceloneta",
+    nom: "Instal·lació Esportiva Espai de Mar",
+    tipologia: "vela",
+    districte: "Ciutat Vella",
+    barri: "La Barceloneta",
+    adreca: " Passeig Marítim de la Barceloneta (també indicat com a Passeig Marítim - Oriol Bohigas), Porxos, local 5, 08003 Barcelona (a peu de platja, a l'altura del Centre Cívic de la Barceloneta).",
+    descripcio: "Utilitza la sorra de la platja de la Barceloneta, davant mateix del centre, per organitzar partits, entrenaments i cursets de vòlei platja",
+    fotos: ["img/VoleiDeMar.png"],
+    manteniment: "bo",
+    acces: "Disposa d'entrada accessible i tres vestuaris adaptats i obre cada dia de l'any amb horaris que varien segons la temporada. Per consultar la disponibilitat dels cursos i d'horaris trucar al telèfon 932214989.",
+    disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds: TOTS, dg: TOTS },
+    avisos: []
+  },
 
   // ================= HANDBOL =================
   {
@@ -740,6 +894,20 @@ const ESPAIS = [
     disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds: TOTS, dg: ["mati", "tarda"] },
     avisos: ["Horaris especials en festius o dates assenyalades."]
   },
+                {
+    id: "pista-drassanes",
+    nom: "Pista Poliesportiva Municipal Drassanes",
+    tipologia: "handbol",
+    districte: "Ciutat Vella",
+    barri: "El Raval",
+    adreca: "Avinguda de les Drassanes, 8 (també referenciada com a núm. 8-10)",
+    descripcio: "És actualment una pista esportiva exterior a l'aire lliure d'ús comunitari i escolar amb servei de lloguer per hores. (Nota: L'Ajuntament de Barcelona té aprovat el projecte de reforma per cobrir-la i transformar-la en un pavelló poliesportiu tancat).",
+    fotos: ["img/MunicipalDrassanes.png"],
+    manteniment: "bo",
+    acces: "És una pista exterior a peu de carrer que funciona mitjançant reserva d'hores tant per a entitats com per a usuaris particulars, amb horaris per a particulars de dilluns a divendres de 20:00 a 23:00 i dissabtes i diumenges de 16:00 a 21:00; per a escoles, entitats i clubs es de dilluns a divendres de 09:00 a 14:00 i de 17:00 a 20:00, i dissabtes i diumenges de 09:00 a 14:00. ",
+    disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds: TOTS, dg: TOTS },
+    avisos: []
+  }, 
       {
     id: "municipal-parc-ciutadella",
     nom: "Centre Esportiu Municipal Parc de la Ciutadella · Pavelló",
@@ -864,6 +1032,20 @@ const ESPAIS = [
     manteniment: "bo",
     acces: "És totalment accessible per a persones amb discapacitat física; amb aparcament accesible per cadires de rodes. Obre tots els dies de la setmana amb horaris de dilluns a divendres de 7:00 a 22:30, dissabtes de 9:00 a 20:00 i diumenges i festius de 9:00 a 15:00.",
     disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds:["mati", "tarda"], dg:["mati", "tarda"] },
+    avisos: []
+  },
+          {
+    id: "municipal-mundet",
+    nom: "Centre Esportiu Municipal Mundet · Pavelló",
+    tipologia: "handbol",
+    districte: "Horta-Guinardó",
+    barri: "Montbau",
+    adreca: "Carrer d'Olympe de Gouges, s/n, 08035 Barcelona",
+    descripcio: "Disposa d'un gran pavelló poliesportiu cobert de 50 x 25 m amb marcatges i equipaments per a bàsquet, futbol sala, handbol, hoquei patines i arts marcials.",
+    fotos: ["img/CEMundetPavello1.png" , "img/CEMundetPavello2"],
+    manteniment: "bo",
+    acces: "És totalment accessible per a persones amb discapacitat física i intel·lectual. Disposa d'entrada accessible per a cadires de rodes i aparcament gratuït dins del recinte i compta amb escoles esportives especialitzades (amb fins a 15 modalitats per a persones amb discapacitat intel·lectual) i activitats aquàtiques adaptades. Horaris: de dilluns a divendres de 07:00 a 23:00, dissabtes de 08:00 a 20:00 i diumenges i festius de 09:00 a 13:30.",
+    disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds: ["mati", "tarda"], dg:["mati"] },
     avisos: []
   },
 
@@ -1009,6 +1191,21 @@ const ESPAIS = [
     disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds:["mati", "tarda"], dg:["mati", "tarda"] },
     avisos: []
   },
+        {
+    id: "municipal-mundet",
+    nom: "Centre Esportiu Municipal Mundet · Pavelló",
+    tipologia: "pavello",
+    districte: "Horta-Guinardó",
+    barri: "Montbau",
+    adreca: "Carrer d'Olympe de Gouges, s/n, 08035 Barcelona",
+    descripcio: "Disposa d'un gran pavelló poliesportiu cobert de 50 x 25 m amb marcatges i equipaments per a bàsquet, futbol sala, handbol, hoquei patines i arts marcials.",
+    fotos: ["img/CEMundetPavello1.png" , "img/CEMundetPavello2"],
+    manteniment: "bo",
+    acces: "És totalment accessible per a persones amb discapacitat física i intel·lectual. Disposa d'entrada accessible per a cadires de rodes i aparcament gratuït dins del recinte i compta amb escoles esportives especialitzades (amb fins a 15 modalitats per a persones amb discapacitat intel·lectual) i activitats aquàtiques adaptades. Horaris: de dilluns a divendres de 07:00 a 23:00, dissabtes de 08:00 a 20:00 i diumenges i festius de 09:00 a 13:30.",
+    disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds: ["mati", "tarda"], dg:["mati"] },
+    avisos: []
+  },
+  
   // ================= PISTES COBERTES =================
 
   // ================= PISCINES COBERTES =================
@@ -1237,6 +1434,20 @@ const ESPAIS = [
     disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds:["mati", "tarda"], dg:["mati", "tarda"] },
     avisos: []
   },
+      {
+    id: "municipal-mundet",
+    nom: "Centre Esportiu Municipal Mundet · Piscina",
+    tipologia: "piscina-coberta",
+    districte: "Horta-Guinardó",
+    barri: "Montbau",
+    adreca: "Carrer d'Olympe de Gouges, s/n, 08035 Barcelona",
+    descripcio: "Compta amb dues piscines cobertes climatitzades: una piscina gran de 25 x 12 m (amb 2 m de profunditat) per a natació lliure i cursets, i una piscina d'aprenentatge de 12,5 x 6 m destinada a nadons, aiguagim i natació adaptada.",
+    fotos: ["img/CEMundetPiscina1.png" , "img/CEMundetPiscina2"],
+    manteniment: "bo",
+    acces: "És totalment accessible per a persones amb discapacitat física i intel·lectual. Disposa d'entrada accessible per a cadires de rodes i aparcament gratuït dins del recinte i compta amb escoles esportives especialitzades (amb fins a 15 modalitats per a persones amb discapacitat intel·lectual) i activitats aquàtiques adaptades. Horaris: de dilluns a divendres de 07:00 a 23:00, dissabtes de 08:00 a 20:00 i diumenges i festius de 09:00 a 13:30.",
+    disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds: ["mati", "tarda"], dg:["mati"] },
+    avisos: []
+  },
 
   // ================= TENNIS =================
   {
@@ -1369,6 +1580,21 @@ const ESPAIS = [
     disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds: TOTS, dg:["mati", "tarda"] },
     avisos: []
   },
+    {
+    id: "municipal-mundet",
+    nom: "Centre Esportiu Municipal Mundet · Calistenia",
+    tipologia: "calistenia",
+    districte: "Horta-Guinardó",
+    barri: "Montbau",
+    adreca: "Carrer d'Olympe de Gouges, s/n, 08035 Barcelona",
+    descripcio: "Té una gàbia de fitness/estructura d'entrenament funcional a l'aire lliure equipada amb barres i elements per treballar amb el pes corporal propi.",
+    fotos: ["img/CEMundetCalistenia.png"],
+    manteniment: "bo",
+    acces: "És totalment accessible per a persones amb discapacitat física i intel·lectual. Disposa d'entrada accessible per a cadires de rodes i aparcament gratuït dins del recinte i compta amb escoles esportives especialitzades (amb fins a 15 modalitats per a persones amb discapacitat intel·lectual) i activitats aquàtiques adaptades. Horaris: de dilluns a divendres de 07:00 a 23:00, dissabtes de 08:00 a 20:00 i diumenges i festius de 09:00 a 13:30.",
+    disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds: ["mati", "tarda"], dg:["mati"] },
+    avisos: []
+  },
+  
   // ================= ATLETISME =================
   // ================= SKATEPARKS =================
   // ================= PISCINES DESCOBERTES =================
@@ -1463,7 +1689,7 @@ const ESPAIS = [
     districte: "Horta-Guinardó",
     barri: "La Vall d'Hebron",
     adreca: "Passeig de la Vall d'Hebron, 166-176, 08035 Barcelona",
-    descripcio: "• Vinculada al mateix complex hi consta la Piscina Municipal Descoberta de la Clota, que obre durant la temporada d'estiu.",
+    descripcio: "Vinculada al mateix complex hi consta la Piscina Municipal Descoberta de la Clota, que obre durant la temporada d'estiu.",
     fotos: ["img/VallDhebronPDescoberta.png"],
     manteniment: "bo",
     acces: "És totalment accessible per a persones amb discapacitat física; amb aparcament accesible per cadires de rodes. Obre tots els dies de la setmana amb horaris de dilluns a divendres de 7:00 a 22:30, dissabtes de 9:00 a 20:00 i diumenges i festius de 9:00 a 15:00.",
@@ -1471,5 +1697,19 @@ const ESPAIS = [
     avisos: []
   },
   // ================= VELA I NÀUTICA =================
+      {
+    id: "espai-mar-barceloneta",
+    nom: "Instal·lació Esportiva Espai de Mar",
+    tipologia: "vela",
+    districte: "Ciutat Vella",
+    barri: "La Barceloneta",
+    adreca: " Passeig Marítim de la Barceloneta (també indicat com a Passeig Marítim - Oriol Bohigas), Porxos, local 5, 08003 Barcelona (a peu de platja, a l'altura del Centre Cívic de la Barceloneta).",
+    descripcio: "Funciona com a base nàutica a peu de platja amb lloguer de material, cursos i Surf Box (guardatables) per practicar surf, pàdel surf (SUP), caiac, snorkeling i natació en aigües obertes.",
+    fotos: ["img/VelaDeMar.png" , "img/VelaDeMar2.png"],
+    manteniment: "bo",
+    acces: "Disposa d'entrada accessible i tres vestuaris adaptats i obre cada dia de l'any amb horaris que varien segons la temporada. Per consultar la disponibilitat dels cursos i d'horaris trucar al telèfon 932214989.",
+    disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds: TOTS, dg: TOTS },
+    avisos: []
+  },
   // ================= SALTS I LLANÇAMENTS =================
 ];
