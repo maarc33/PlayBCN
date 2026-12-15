@@ -100,7 +100,7 @@ body:has(dialog[open]) { overflow: hidden; }
   border-radius: 999px;
   cursor: pointer;
 }
-.llegenda-boto:hover { background: #eef1f5; }
+.llegenda-boto:hover { background: var(--color-accent-suau); border-color: var(--color-accent-fosc); }
 .llegenda-boto[aria-pressed="true"] {  /* tipologia que s'està filtrant */
   background: var(--color-primari);
   color: var(--color-blanc);
@@ -151,9 +151,9 @@ body:has(dialog[open]) { overflow: hidden; }
   border-radius: 50%;
   cursor: pointer;
 }
-.carrusel-fletxa:hover { background: var(--color-primari); color: var(--color-blanc); }
+.carrusel-fletxa:hover { background: var(--color-accent); border-color: var(--color-accent); color: var(--color-primari); }
 .carrusel-fletxa[aria-disabled="true"] { opacity: 0.35; cursor: default; }
-.carrusel-fletxa[aria-disabled="true"]:hover { background: var(--color-blanc); color: var(--color-primari); }
+.carrusel-fletxa[aria-disabled="true"]:hover { background: var(--color-blanc); border-color: var(--color-primari); color: var(--color-primari); }
 
 /* Cada targeta té el color de la seva tipologia (variable --color-tipologia, posada per cataleg.js) */
 .targeta {
@@ -241,10 +241,7 @@ body:has(dialog[open]) { overflow: hidden; }
   border: 2px dashed var(--color-vora);
   border-radius: var(--radi);
 }
-.sense-resultats .boto {               /* botons de style.css amb colors segurs */
-  background: var(--color-primari);
-  color: var(--color-blanc);
-  border-color: var(--color-primari);
+.sense-resultats .boto {               /* botó de style.css (taronja amb text negre); aquí només ajustem la lletra */
   font: inherit;
   font-weight: 700;
   cursor: pointer;
@@ -312,7 +309,7 @@ body:has(dialog[open]) { overflow: hidden; }
   cursor: pointer;
 }
 .miniatura img { width: 100%; height: 100%; object-fit: cover; }
-.miniatura[aria-current="true"] { border-color: var(--color-primari); } /* foto que s'està veient */
+.miniatura[aria-current="true"] { border-color: var(--color-accent); } /* foto que s'està veient */
 
 .fitxa-capcalera { margin: 1rem 0 0.5rem; }
 .fitxa-capcalera h2 { margin: 0.5rem 0 0.25rem; font-size: 1.6rem; }
@@ -361,8 +358,8 @@ body:has(dialog[open]) { overflow: hidden; }
 .taula-disponibilitat caption { padding: 0.3rem 0; font-weight: 700; text-align: left; }
 .taula-disponibilitat th,
 .taula-disponibilitat td { padding: 0.45rem; border: 1px solid var(--color-vora); }
-.taula-disponibilitat thead th { background: #eef1f5; }
-.taula-disponibilitat tbody th { text-align: left; background: #f8fafc; }
+.taula-disponibilitat thead th { background: var(--color-primari); color: var(--color-blanc); border-color: var(--color-primari); }
+.taula-disponibilitat tbody th { text-align: left; background: var(--color-fons); }
 .taula-disponibilitat td.si { background: #e3f4e8; color: #1b5e2e; font-weight: 700; }
 .taula-disponibilitat td.no { background: #f3f4f6; color: #6b7280; }
 
@@ -370,25 +367,22 @@ body:has(dialog[open]) { overflow: hidden; }
 .avisos { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.5rem; }
 .avisos li {
   padding: 0.6rem 0.9rem;
-  background: #fff4e6;
-  border-left: 5px solid var(--estat-incidencia);
+  background: var(--color-accent-suau);
+  border-left: 5px solid var(--color-accent);
   border-radius: 6px;
 }
 .avisos li.sense-avisos { background: #f3f4f6; border-left-color: #9ca3af; }
 
-/* Botons de la fitxa (amb colors propis perquè es llegeixin bé) */
+/* Botons de la fitxa: mateixos colors que a la portada (principal taronja, secundari amb contorn negre).
+   Aquí només ajustem la lletra, perquè el botó "Tanca" és un <button> i no un enllaç. */
 .fitxa-accions { justify-content: flex-start; margin-top: 1.5rem; }
 .fitxa-accions .boto {
   font: inherit;
   font-weight: 700;
-  color: var(--color-blanc);
-  background: var(--color-primari);
-  border-color: var(--color-primari);
   cursor: pointer;
 }
-.fitxa-accions .boto:hover { background: #374151; border-color: #374151; }
-.fitxa-accions .boto-secundari { color: var(--color-primari); background: transparent; }
-.fitxa-accions .boto-secundari:hover { color: var(--color-blanc); background: var(--color-primari); }
+.fitxa-accions .boto-secundari { background: transparent; }
+.fitxa-accions .boto-secundari:hover { background: var(--color-primari); }
 
 /* ---------- 5) PANTALLES MITJANES I GRANS ---------- */
 @media (min-width: 600px) {
