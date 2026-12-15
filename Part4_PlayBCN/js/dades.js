@@ -33,24 +33,6 @@ const TIPOLOGIES = [
   { clau: "salts",               nom: "Salts i llançaments",   color: "#A3E635" }
 ];
 
-// ---------- 3) ESPAIS ----------
-// COM AFEGIR UN ESPAI: copia un bloc { ... }, enganxa'l sota (amb una coma al bloc anterior)
-// i canvia'n els valors. Posa'l dins la secció de la seva tipologia.
-//
-// Camps:
-//   id             text únic, sense espais ni accents (ex.: "parc-central-poblenou")
-//   nom            nom de l'espai
-//   tipologia      UNA de les claus de TIPOLOGIES de dalt
-//   districte      districte de Barcelona
-//   barri          barri
-//   adreca         adreça completa
-//   descripcio     text explicatiu (sense enllaços)
-//   fotos          llista de rutes ["img/espais/x-1.jpg", ...] o [] si encara no n'hi ha
-//   manteniment    "bo" (verd) | "manteniment" (groc) | "incidencia" (taronja) | "fora" (vermell)
-//   acces          text: com s'hi accedeix (lliure, reserva, accessibilitat...)
-//   disponibilitat franges lliures per dia: dl, dm, dx, dj, dv, ds, dg
-//                  TOTS = matí+tarda+vespre · [] = tancat · ["mati","tarda"] = només aquestes
-//   avisos         llista de textos, o [] si no n'hi ha
 const ESPAIS = [
 
   // ================= BÀSQUET =================
@@ -65,6 +47,104 @@ const ESPAIS = [
     fotos: ["img/ParcCentralPoblenouPistaBasquet.png"],
     manteniment: "bo",
     acces: "Lliure",
+    disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds: TOTS, dg: TOTS },
+    avisos: []
+  },
+           {
+    id: "la-palmera",
+    nom: "Pista Poliesportiva Municipal La Palmera",
+    tipologia: "basquet",
+    districte: "Sant Martí",
+    barri: "La Verneda i la Pau",
+    adreca: "Carrer d'Andrade, 236-238, 08020 Barcelona.",
+    descripcio: "És un equipament esportiu públic orientat al patinatge artístic, el futbol sala, el bàsquet i les activitats comunitàries del barri; que disposa d'una pista poliesportiva semicoberta (amb coberta superior però oberta als laterals, de 40 x 20 m / 1.575 m² amb paviment esportiu) habilitada i marcada per a futbol sala, bàsquet, patinatge artístic i gimnàstica rítmica.",
+    fotos: ["img/PistaLaPalmera.png"],
+    manteniment: "manteniment",
+    acces: "És una pista coberta sense tancaments laterals que no disposa d'aparcament adaptat propi i centra la seva disponibilitat en entrenaments i competicions de patinatge artístic, futbol sala, bàsquet i gimnàstica, així com en lloguers i activitats comunitàries. Per conèixer els horaris trucar al telèfon 932783135.",
+    disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds: TOTS, dg: TOTS },
+    avisos: []
+  },
+       {
+    id: "pavello-nau-clot",
+    nom: "Pavelló Poliesportiu Municipal la Nau del Clot",
+    tipologia: "basquet",
+    districte: "Sant Martí",
+    barri: "El Clot",
+    adreca: "Carrer de la Llacuna, 172, 08018 Barcelona.",
+    descripcio: "Disposa d'una pista poliesportiva interior coberta (seu de partits i entrenaments d'entitats com el CB Grup Barna) equipada i marcada per a bàsquet, futbol sala i voleibol, amb vestidors i espais de servei.",
+    fotos: ["img/MunicipalNauDelClot.png"],
+    manteniment: "bo",
+    acces: "És un equipament cobert integrat en una antiga nau industrial rehabilitada que obre tots els dies de la setmana per a entrenaments de clubs, competicions federades, ús escolar i lloguer de pista. Horaris de dilluns a divendres de 17:30 a 23:00 i dissabtes i diumenges de 10:00 a 14:00.",
+    disponibilitat: { dl: ["tarda", "vespre"], dm: ["tarda", "vespre"], dx: ["tarda", "vespre"], dj: ["tarda", "vespre"], dv: ["tarda", "vespre"], ds: ["mati"], dg: ["mati"] },
+    avisos: []
+  },
+        {
+    id: "clot-mel",
+    nom: "CEM Clot de la Mel · Pista Poliesportiva",
+    tipologia: "basquet",
+    districte: "Sant Martí",
+    barri: "El Clot",
+    adreca: "Carrer d'Andrade, 40, 08018 Barcelona.",
+    descripcio: "Compta amb una pista coberta polivalent i pistes de bàsquet habilitades per a esports de sala com el bàsquet i el futbol sala.",
+    fotos: ["img/CEMClotMelPista.png"],
+    manteniment: "bo",
+    acces: "És accessible per a persones amb discapacitat física i obre tots els dies de la setmana per als entrenaments i partits del club, així com per al lloguer d'hores de camp i pistes",
+    disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds: TOTS, dg: TOTS },
+    avisos: []
+  },
+    {
+    id: "torras-bages",
+    nom: "Pavellò Poliesportiu Municipal Torras i Bages",
+    tipologia: "basquet",
+    districte: "Sant Andreu",
+    barri: "Sant Andreu",
+    adreca: " Passeig de Torras i Bages, 170-172, 08030 Barcelona.",
+    descripcio: "Disposa d'un pavelló poliesportiu cobert amb pista interior habilitada per a bàsquet, utilitzat habitualment per als equips de base de l'entitat gestora i entitats del districte",
+    fotos: ["img/TorrasBages.png"],
+    manteniment: "manteniment",
+    acces: "És un equipament públic de gestió comunitària que funciona sense abonament general i centra la seva disponibilitat en l'esport de formació, els entrenaments de tarda i les competicions de cap de setmana.",
+    disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds: TOTS, dg: TOTS },
+    avisos: []
+  },
+     {
+    id: "la-marbella",
+    nom: "CEM Mar Bella · Pavelló",
+    tipologia: "basquet",
+    districte: "Sant Martí",
+    barri: "Diagonal Mar i el Front Marítim del Poblenou",
+    adreca: "Avinguda del Litoral, 86-96, 08005 Barcelona.",
+    descripcio: "Compta amb el gran Pavelló Olímpic de La Mar Bella (70,5 x 34 m, renovat amb nou paviment esportiu, graderies per a més de 1.000 espectadors i divisible en 4 sectors mitjançant cortines), senyalitzat amb 4 pistes de bàsquet, 4 de voleibol, 3 de futbol sala, 3 d'handbol i fins a 16 de bàdminton.",
+    fotos: ["img/CEMLaMarBellaPavello.png" , "img/CEMLaMarBellaPavello2.png"],
+    manteniment: "bo",
+    acces: "És totalment accessible per a persones amb discapacitat física i obre tots els dies de la setmana d'1 de setembre a 31 de juliol (tancat tot el mes d'agost). Construït per als Jocs Olímpics de 1992 i renovat recentment (amb nou paviment al pavelló i vestidors reformats), presenta les següents condicions d'accés i espais: accés i aparcaments adaptats, gran pavelló de 2.400m², espais exteriors i serveis, i molt bona comunicació de transport públic. Horaris de dilluns a dissabtes de 09:00 a 23:00 i diumenges de 09:00 a 15:00. ",
+    disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds: TOTS, dg: ["mati", "tarda"] },
+    avisos: []
+  },
+      {
+    id: "pista-sagrera",
+    nom: "Pista Poliesportiva Municipal La Sagrera",
+    tipologia: "basquet",
+    districte: "Sant Andreu",
+    barri: "La Sagrera",
+    adreca: "Carrer d'Hondures, 18, 08027 Barcelona.",
+    descripcio: "Disposa de dues pistes poliesportives amb paviment de terratzo: una pista doble poliesportiva coberta (amb estructura de coberta i tancament perimetral, graderia lateral, vestidors i tanca d'hoquei) i una pista bàsica exterior descoberta annexa, utilitzades habitualment per a hoquei sobre patins, patinatge artístic, futbol sala i bàsquet.",
+    fotos: ["img/PistaLaSagrera.png"],
+    manteniment: "bo",
+    acces: "És accessible per a persones amb discapacitat física i obre tots els dies de la setmana en horari de tarda entre setmana i en franges de matí i tarda els caps de setmana per a activitats d'entitats, competicions i lloguer d'espais.",
+    disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds: TOTS, dg: TOTS },
+    avisos: []
+  },
+  {
+    id: "pavellons-camp-ferro",
+    nom: "Pavellons Poliesportius Municipal Camp del Ferro",
+    tipologia: "basquet",
+    districte: "Sant Andreu",
+    barri: "La Sagrera",
+    adreca: "Plaça d'Albert Badia i Mur, 1 (toca amb el Carrer del Camp del Ferro), 08027 Barcelona.",
+    descripcio: "Disposa de tres pistes poliesportives cobertes independents de 40 x 20 m amb graderies (aforament total de fins a 1.600-1.800 persones): · Pista 1 a la planta -2: Paviment de parquet amb tanca perimetral mòbil i graderia per a 491 espectadors, habilitada per a bàsquet, futbol sala, handbol, hoquei patins i patinatge artístic. · Pista 2 a la planta -2: Paviment de terratzo amb tanques fixes i graderia per a 123 espectadors, especialitzada en hoquei sobre patins i patinatge artístic. · Pista 3 a la planta 1: : Paviment de parquet divisible amb 2 cortines separadores i graderia per a 272 espectadors, habilitada per a bàsquet, voleibol, futbol sala, handbol i bàdminton.",
+    fotos: ["img/PavelloCampDelFerro.png" , "img/PavelloCampDelFerro2" , "img/PavelloCampDelFerro3"],
+    manteniment: "bo",
+    acces: "Són totalment accessibles per a persones amb discapacitat física i obren tots els dies de la setmana amb un ampli horari per a activitats dirigides, clubs esportius, escoles i lloguer de pistes.",
     disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds: TOTS, dg: TOTS },
     avisos: []
   },
@@ -491,6 +571,34 @@ const ESPAIS = [
     disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds: TOTS, dg: ["mati", "tarda"] },
     avisos: ["Horaris especials en festius o dates assenyalades."]
   },
+        {
+    id: "pista-sagrera",
+    nom: "Pista Poliesportiva Municipal La Sagrera",
+    tipologia: "futbol-sala",
+    districte: "Sant Andreu",
+    barri: "La Sagrera",
+    adreca: "Carrer d'Hondures, 18, 08027 Barcelona.",
+    descripcio: "Disposa de dues pistes poliesportives amb paviment de terratzo: una pista doble poliesportiva coberta (amb estructura de coberta i tancament perimetral, graderia lateral, vestidors i tanca d'hoquei) i una pista bàsica exterior descoberta annexa, utilitzades habitualment per a hoquei sobre patins, patinatge artístic, futbol sala i bàsquet.",
+    fotos: ["img/PistaLaSagrera.png"],
+    manteniment: "bo",
+    acces: "És accessible per a persones amb discapacitat física i obre tots els dies de la setmana en horari de tarda entre setmana i en franges de matí i tarda els caps de setmana per a activitats d'entitats, competicions i lloguer d'espais.",
+    disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds: TOTS, dg: TOTS },
+    avisos: []
+  },
+         {
+    id: "pavello-nau-clot",
+    nom: "Pavelló Poliesportiu Municipal la Nau del Clot",
+    tipologia: "futbol-sala",
+    districte: "Sant Martí",
+    barri: "El Clot",
+    adreca: "Carrer de la Llacuna, 172, 08018 Barcelona.",
+    descripcio: "Disposa d'una pista poliesportiva interior coberta (seu de partits i entrenaments d'entitats com el CB Grup Barna) equipada i marcada per a bàsquet, futbol sala i voleibol, amb vestidors i espais de servei.",
+    fotos: ["img/MunicipalNauDelClot.png"],
+    manteniment: "bo",
+    acces: "És un equipament cobert integrat en una antiga nau industrial rehabilitada que obre tots els dies de la setmana per a entrenaments de clubs, competicions federades, ús escolar i lloguer de pista. Horaris de dilluns a divendres de 17:30 a 23:00 i dissabtes i diumenges de 10:00 a 14:00.",
+    disponibilitat: { dl: ["tarda", "vespre"], dm: ["tarda", "vespre"], dx: ["tarda", "vespre"], dj: ["tarda", "vespre"], dv: ["tarda", "vespre"], ds: ["mati"], dg: ["mati"] },
+    avisos: []
+  },
     {
     id: "can-baro",
     nom: "Pista Poliesportiva Municipal Can Baró",
@@ -503,6 +611,20 @@ const ESPAIS = [
     manteniment: "bo",
     acces: " L'estacionament als carrers de Can Baró és molt limitat i el barri presenta desnivells importants. L'opció més accessible per arribar-hi és l'autobús de barri o urbà o el metro. Horaris escolars i d'accés lliure de dilluns a divendres de 09:00 a 17:00, dissabtes de 09:00 a 10:00 i de 21:00 a 22:30 i diumenges de 09:00 a 22:30. Els horaris de lloguer i activitat reservada són de dilluns a divendres de 17:00 a 22:30 i dissabtes de 10:00 a 21:00.",
     disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds: TOT, dg: TOT},
+    avisos: []
+  },
+      {
+    id: "bogatell",
+    nom: "CEM Bogatell",
+    tipologia: "futbol-sala",
+    districte: "Sant Martí",
+    barri: "El Poblenou",
+    adreca: "Carrer de Carmen Amaya, 4-6, 08005 Barcelona.",
+    descripcio: "Disposa d'un gran camp exterior de futbol 7 de gespa artificial d'última generació divisible transversalment en 3 camps de futbol sala (també sobre gespa artificial), destinat a lloguers per hores, lligues amateurs i escola de futbol sala.",
+    fotos: ["img/CEMBogatell.png"],
+    manteniment: "bo",
+    acces: "Compta amb entrada i aparcament accessibles per a cadires de rodes i obre tots els dies de la setmana per al lloguer de camps de futbol 7 i futbol sala, lligues amateurs i escola de futbol base.",
+    disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds: TOTS, dg: TOTS },
     avisos: []
   },
           {
@@ -589,6 +711,34 @@ const ESPAIS = [
     disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds: TOTS, dg: TOTS },
     avisos: []
   },
+       {
+    id: "la-marbella",
+    nom: "CEM Mar Bella · Pavelló",
+    tipologia: "futbol-sala",
+    districte: "Sant Martí",
+    barri: "Diagonal Mar i el Front Marítim del Poblenou",
+    adreca: "Avinguda del Litoral, 86-96, 08005 Barcelona.",
+    descripcio: "Compta amb el gran Pavelló Olímpic de La Mar Bella (70,5 x 34 m, renovat amb nou paviment esportiu, graderies per a més de 1.000 espectadors i divisible en 4 sectors mitjançant cortines), senyalitzat amb 4 pistes de bàsquet, 4 de voleibol, 3 de futbol sala, 3 d'handbol i fins a 16 de bàdminton.",
+    fotos: ["img/CEMLaMarBellaPavello.png" , "img/CEMLaMarBellaPavello2.png"],
+    manteniment: "bo",
+    acces: "És totalment accessible per a persones amb discapacitat física i obre tots els dies de la setmana d'1 de setembre a 31 de juliol (tancat tot el mes d'agost). Construït per als Jocs Olímpics de 1992 i renovat recentment (amb nou paviment al pavelló i vestidors reformats), presenta les següents condicions d'accés i espais: accés i aparcaments adaptats, gran pavelló de 2.400m², espais exteriors i serveis, i molt bona comunicació de transport públic. Horaris de dilluns a dissabtes de 09:00 a 23:00 i diumenges de 09:00 a 15:00. ",
+    disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds: TOTS, dg: ["mati", "tarda"] },
+    avisos: []
+  },
+   {
+    id: "pavellons-camp-ferro",
+    nom: "Pavellons Poliesportius Municipal Camp del Ferro",
+    tipologia: "futbol-sala",
+    districte: "Sant Andreu",
+    barri: "La Sagrera",
+    adreca: "Plaça d'Albert Badia i Mur, 1 (toca amb el Carrer del Camp del Ferro), 08027 Barcelona.",
+    descripcio: "Disposa de tres pistes poliesportives cobertes independents de 40 x 20 m amb graderies (aforament total de fins a 1.600-1.800 persones): · Pista 1 a la planta -2: Paviment de parquet amb tanca perimetral mòbil i graderia per a 491 espectadors, habilitada per a bàsquet, futbol sala, handbol, hoquei patins i patinatge artístic. · Pista 2 a la planta -2: Paviment de terratzo amb tanques fixes i graderia per a 123 espectadors, especialitzada en hoquei sobre patins i patinatge artístic. · Pista 3 a la planta 1: : Paviment de parquet divisible amb 2 cortines separadores i graderia per a 272 espectadors, habilitada per a bàsquet, voleibol, futbol sala, handbol i bàdminton.",
+    fotos: ["img/PavelloCampDelFerro.png" , "img/PavelloCampDelFerro2" , "img/PavelloCampDelFerro3"],
+    manteniment: "bo",
+    acces: "Són totalment accessibles per a persones amb discapacitat física i obren tots els dies de la setmana amb un ampli horari per a activitats dirigides, clubs esportius, escoles i lloguer de pistes.",
+    disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds: TOTS, dg: TOTS },
+    avisos: []
+  },
           {
     id: "aiguajoc-borrell",
     nom: "Centre Esportiu Municipal Aiguajoc Borrell · Pavelló",
@@ -617,6 +767,20 @@ const ESPAIS = [
     disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds: TOTS, dg: ["mati"]},
     avisos: []
   },
+          {
+    id: "clot-mel",
+    nom: "CEM Clot de la Mel · Pista Poliesportiva",
+    tipologia: "futbol-sala",
+    districte: "Sant Martí",
+    barri: "El Clot",
+    adreca: "Carrer d'Andrade, 40, 08018 Barcelona.",
+    descripcio: "Compta amb una pista coberta polivalent i pistes de bàsquet habilitades per a esports de sala com el bàsquet i el futbol sala.",
+    fotos: ["img/CEMClotMelPista.png"],
+    manteniment: "bo",
+    acces: "És accessible per a persones amb discapacitat física i obre tots els dies de la setmana per als entrenaments i partits del club, així com per al lloguer d'hores de camp i pistes",
+    disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds: TOTS, dg: TOTS },
+    avisos: []
+  },
                 {
     id: "pista-drassanes",
     nom: "Pista Poliesportiva Municipal Drassanes",
@@ -631,6 +795,21 @@ const ESPAIS = [
     disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds: TOTS, dg: TOTS },
     avisos: []
   }, 
+             {
+    id: "la-palmera",
+    nom: "Pista Poliesportiva Municipal La Palmera",
+    tipologia: "futbol-sala",
+    districte: "Sant Martí",
+    barri: "La Verneda i la Pau",
+    adreca: "Carrer d'Andrade, 236-238, 08020 Barcelona.",
+    descripcio: "És un equipament esportiu públic orientat al patinatge artístic, el futbol sala, el bàsquet i les activitats comunitàries del barri; que disposa d'una pista poliesportiva semicoberta (amb coberta superior però oberta als laterals, de 40 x 20 m / 1.575 m² amb paviment esportiu) habilitada i marcada per a futbol sala, bàsquet, patinatge artístic i gimnàstica rítmica.",
+    fotos: ["img/PistaLaPalmera.png"],
+    manteniment: "manteniment",
+    acces: "És una pista coberta sense tancaments laterals que no disposa d'aparcament adaptat propi i centra la seva disponibilitat en entrenaments i competicions de patinatge artístic, futbol sala, bàsquet i gimnàstica, així com en lloguers i activitats comunitàries. Per conèixer els horaris trucar al telèfon 932783135.",
+    disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds: TOTS, dg: TOTS },
+    avisos: []
+  },
+
  {
     id: "municipal-estacio-nord",
     nom: "Centre Esportiu Municipal Estació del Nord · Pista Poliesportiva",
@@ -830,6 +1009,34 @@ const ESPAIS = [
     disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds: TOTS, dg: TOTS },
     avisos: []
   }, 
+         {
+    id: "la-marbella",
+    nom: "CEM Mar Bella · Pavelló",
+    tipologia: "voleibol",
+    districte: "Sant Martí",
+    barri: "Diagonal Mar i el Front Marítim del Poblenou",
+    adreca: "Avinguda del Litoral, 86-96, 08005 Barcelona.",
+    descripcio: "Compta amb el gran Pavelló Olímpic de La Mar Bella (70,5 x 34 m, renovat amb nou paviment esportiu, graderies per a més de 1.000 espectadors i divisible en 4 sectors mitjançant cortines), senyalitzat amb 4 pistes de bàsquet, 4 de voleibol, 3 de futbol sala, 3 d'handbol i fins a 16 de bàdminton.",
+    fotos: ["img/CEMLaMarBellaPavello.png" , "img/CEMLaMarBellaPavello2.png"],
+    manteniment: "bo",
+    acces: "És totalment accessible per a persones amb discapacitat física i obre tots els dies de la setmana d'1 de setembre a 31 de juliol (tancat tot el mes d'agost). Construït per als Jocs Olímpics de 1992 i renovat recentment (amb nou paviment al pavelló i vestidors reformats), presenta les següents condicions d'accés i espais: accés i aparcaments adaptats, gran pavelló de 2.400m², espais exteriors i serveis, i molt bona comunicació de transport públic. Horaris de dilluns a dissabtes de 09:00 a 23:00 i diumenges de 09:00 a 15:00. ",
+    disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds: TOTS, dg: ["mati", "tarda"] },
+    avisos: []
+  },
+         {
+    id: "pavello-nau-clot",
+    nom: "Pavelló Poliesportiu Municipal la Nau del Clot",
+    tipologia: "voleibol",
+    districte: "Sant Martí",
+    barri: "El Clot",
+    adreca: "Carrer de la Llacuna, 172, 08018 Barcelona.",
+    descripcio: "Disposa d'una pista poliesportiva interior coberta (seu de partits i entrenaments d'entitats com el CB Grup Barna) equipada i marcada per a bàsquet, futbol sala i voleibol, amb vestidors i espais de servei.",
+    fotos: ["img/MunicipalNauDelClot.png"],
+    manteniment: "bo",
+    acces: "És un equipament cobert integrat en una antiga nau industrial rehabilitada que obre tots els dies de la setmana per a entrenaments de clubs, competicions federades, ús escolar i lloguer de pista. Horaris de dilluns a divendres de 17:30 a 23:00 i dissabtes i diumenges de 10:00 a 14:00.",
+    disponibilitat: { dl: ["tarda", "vespre"], dm: ["tarda", "vespre"], dx: ["tarda", "vespre"], dj: ["tarda", "vespre"], dv: ["tarda", "vespre"], ds: ["mati"], dg: ["mati"] },
+    avisos: []
+  },
       {
     id: "municipal-parc-ciutadella",
     nom: "Centre Esportiu Municipal Parc de la Ciutadella · Pavelló",
@@ -870,6 +1077,20 @@ const ESPAIS = [
     manteniment: "bo",
     acces: " Compta amb entrada, aparcament, lavabos i seients accessibles en cadira de rodes; disposa d'aparcament de pagamaent. Horaris (fer reserva prèvia): de dilluns a divendres de 6:30 a 22:00, dissabtes de 8:00 a 21:00 i diumenges i festius de 8:00 a 15:00; cal desallotjar les sales 15 minuts abans del tancament.",
     disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds: TOTS, dg:["mati", "tarda"] },
+    avisos: []
+  },
+   {
+    id: "pavellons-camp-ferro",
+    nom: "Pavellons Poliesportius Municipal Camp del Ferro",
+    tipologia: "voleibol",
+    districte: "Sant Andreu",
+    barri: "La Sagrera",
+    adreca: "Plaça d'Albert Badia i Mur, 1 (toca amb el Carrer del Camp del Ferro), 08027 Barcelona.",
+    descripcio: "Disposa de tres pistes poliesportives cobertes independents de 40 x 20 m amb graderies (aforament total de fins a 1.600-1.800 persones): · Pista 1 a la planta -2: Paviment de parquet amb tanca perimetral mòbil i graderia per a 491 espectadors, habilitada per a bàsquet, futbol sala, handbol, hoquei patins i patinatge artístic. · Pista 2 a la planta -2: Paviment de terratzo amb tanques fixes i graderia per a 123 espectadors, especialitzada en hoquei sobre patins i patinatge artístic. · Pista 3 a la planta 1: : Paviment de parquet divisible amb 2 cortines separadores i graderia per a 272 espectadors, habilitada per a bàsquet, voleibol, futbol sala, handbol i bàdminton.",
+    fotos: ["img/PavelloCampDelFerro.png" , "img/PavelloCampDelFerro2" , "img/PavelloCampDelFerro3"],
+    manteniment: "bo",
+    acces: "Són totalment accessibles per a persones amb discapacitat física i obren tots els dies de la setmana amb un ampli horari per a activitats dirigides, clubs esportius, escoles i lloguer de pistes.",
+    disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds: TOTS, dg: TOTS },
     avisos: []
   },
  {
@@ -1028,6 +1249,34 @@ const ESPAIS = [
     disponibilitat: { dl:["tarda","vespre"], dm:["tarda","vespre"], dx:["tarda","vespre"], dj:["tarda","vespre"], dv:["tarda","vespre"], ds:[], dg:[] },
     avisos: ["Per confirmar la disponibilitat concreta o fer reserves, cal contactar directament amb la gestió de l'equipament."]
   },
+        {
+    id: "pista-sagrera",
+    nom: "Pista Poliesportiva Municipal La Sagrera",
+    tipologia: "poliesportiva",
+    districte: "Sant Andreu",
+    barri: "La Sagrera",
+    adreca: "Carrer d'Hondures, 18, 08027 Barcelona.",
+    descripcio: "Disposa de dues pistes poliesportives amb paviment de terratzo: una pista doble poliesportiva coberta (amb estructura de coberta i tancament perimetral, graderia lateral, vestidors i tanca d'hoquei) i una pista bàsica exterior descoberta annexa, utilitzades habitualment per a hoquei sobre patins, patinatge artístic, futbol sala i bàsquet.",
+    fotos: ["img/PistaLaSagrera.png"],
+    manteniment: "bo",
+    acces: "És accessible per a persones amb discapacitat física i obre tots els dies de la setmana en horari de tarda entre setmana i en franges de matí i tarda els caps de setmana per a activitats d'entitats, competicions i lloguer d'espais.",
+    disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds: TOTS, dg: TOTS },
+    avisos: []
+  },
+         {
+    id: "pavello-nau-clot",
+    nom: "Pavelló Poliesportiu Municipal la Nau del Clot",
+    tipologia: "poliesportiva",
+    districte: "Sant Martí",
+    barri: "El Clot",
+    adreca: "Carrer de la Llacuna, 172, 08018 Barcelona.",
+    descripcio: "Disposa d'una pista poliesportiva interior coberta (seu de partits i entrenaments d'entitats com el CB Grup Barna) equipada i marcada per a bàsquet, futbol sala i voleibol, amb vestidors i espais de servei.",
+    fotos: ["img/MunicipalNauDelClot.png"],
+    manteniment: "bo",
+    acces: "És un equipament cobert integrat en una antiga nau industrial rehabilitada que obre tots els dies de la setmana per a entrenaments de clubs, competicions federades, ús escolar i lloguer de pista. Horaris de dilluns a divendres de 17:30 a 23:00 i dissabtes i diumenges de 10:00 a 14:00.",
+    disponibilitat: { dl: ["tarda", "vespre"], dm: ["tarda", "vespre"], dx: ["tarda", "vespre"], dj: ["tarda", "vespre"], dv: ["tarda", "vespre"], ds: ["mati"], dg: ["mati"] },
+    avisos: []
+  },
                 {
     id: "pista-drassanes",
     nom: "Pista Poliesportiva Municipal Drassanes",
@@ -1056,6 +1305,35 @@ const ESPAIS = [
     disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds:["mati", "tarda"], dg:["mati", "tarda"] },
     avisos: [" Alguns usuaris assenyalen que per anar dels vestidors a la piscina cal pujar trams d'escales, per la qual cosa convé confirmar amb el centre l'itinerari adaptat concret si tens mobilitat reduïda. L'ús d'espais com la piscina coberta de 25 m, la sala de fitness, les sales d'activitats dirigides o les pistes esportives pot estar subjecte a torns, cursos o normativa de socis/entrades."]
   },
+          {
+    id: "clot-mel",
+    nom: "CEM Clot de la Mel · Pista Poliesportiva",
+    tipologia: "poliesportiva",
+    districte: "Sant Martí",
+    barri: "El Clot",
+    adreca: "Carrer d'Andrade, 40, 08018 Barcelona.",
+    descripcio: "Compta amb una pista coberta polivalent i pistes de bàsquet habilitades per a esports de sala com el bàsquet i el futbol sala.",
+    fotos: ["img/CEMClotMelPista.png"],
+    manteniment: "bo",
+    acces: "És accessible per a persones amb discapacitat física i obre tots els dies de la setmana per als entrenaments i partits del club, així com per al lloguer d'hores de camp i pistes",
+    disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds: TOTS, dg: TOTS },
+    avisos: []
+  },
+             {
+    id: "la-palmera",
+    nom: "Pista Poliesportiva Municipal La Palmera",
+    tipologia: "poliesportiva",
+    districte: "Sant Martí",
+    barri: "La Verneda i la Pau",
+    adreca: "Carrer d'Andrade, 236-238, 08020 Barcelona.",
+    descripcio: "És un equipament esportiu públic orientat al patinatge artístic, el futbol sala, el bàsquet i les activitats comunitàries del barri; que disposa d'una pista poliesportiva semicoberta (amb coberta superior però oberta als laterals, de 40 x 20 m / 1.575 m² amb paviment esportiu) habilitada i marcada per a futbol sala, bàsquet, patinatge artístic i gimnàstica rítmica.",
+    fotos: ["img/PistaLaPalmera.png"],
+    manteniment: "manteniment",
+    acces: "És una pista coberta sense tancaments laterals que no disposa d'aparcament adaptat propi i centra la seva disponibilitat en entrenaments i competicions de patinatge artístic, futbol sala, bàsquet i gimnàstica, així com en lloguers i activitats comunitàries. Per conèixer els horaris trucar al telèfon 932783135.",
+    disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds: TOTS, dg: TOTS },
+    avisos: []
+  },
+
      {
     id: "municipal-sagrada-familia",
     nom: "Centre Esportiu Municipal Sagrada Família · Pavelló",
@@ -1096,6 +1374,20 @@ const ESPAIS = [
     manteniment: "bo",
     acces: "Compta amb entrada accessible per a cadires de rodes i obre tots els dies de la setmana per als entrenaments i partits del club, així com per al lloguer d'espais amb reserva prèvia. Horaris de dilluns a diumenge de 08:00 a 23:00.",
     disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds: TOTS, dg: TOTS },
+    avisos: []
+  },
+         {
+    id: "la-marbella",
+    nom: "CEM Mar Bella · Pavelló",
+    tipologia: "poliesportiva",
+    districte: "Sant Martí",
+    barri: "Diagonal Mar i el Front Marítim del Poblenou",
+    adreca: "Avinguda del Litoral, 86-96, 08005 Barcelona.",
+    descripcio: "Compta amb el gran Pavelló Olímpic de La Mar Bella (70,5 x 34 m, renovat amb nou paviment esportiu, graderies per a més de 1.000 espectadors i divisible en 4 sectors mitjançant cortines), senyalitzat amb 4 pistes de bàsquet, 4 de voleibol, 3 de futbol sala, 3 d'handbol i fins a 16 de bàdminton.",
+    fotos: ["img/CEMLaMarBellaPavello.png" , "img/CEMLaMarBellaPavello2.png"],
+    manteniment: "bo",
+    acces: "És totalment accessible per a persones amb discapacitat física i obre tots els dies de la setmana d'1 de setembre a 31 de juliol (tancat tot el mes d'agost). Construït per als Jocs Olímpics de 1992 i renovat recentment (amb nou paviment al pavelló i vestidors reformats), presenta les següents condicions d'accés i espais: accés i aparcaments adaptats, gran pavelló de 2.400m², espais exteriors i serveis, i molt bona comunicació de transport públic. Horaris de dilluns a dissabtes de 09:00 a 23:00 i diumenges de 09:00 a 15:00. ",
+    disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds: TOTS, dg: ["mati", "tarda"] },
     avisos: []
   },
       {
@@ -1237,6 +1529,76 @@ const ESPAIS = [
     fotos: ["img/MunicipalAristidesMaillolFutbol.png"],
     manteniment: "bo",
     acces: "Compta amb entrada accessible per a cadires de rodes i aparcament adaptat, i obre tots els dies de la setmana en horari de tarda entre setmana i jornada completa els caps de setmana.",
+    disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds: TOT, dg: TOT},
+    avisos: []
+  },
+   {
+    id: "futbol-maresme",
+    nom: "Camp Municipal de Fútbol Maresme",
+    tipologia: "futbol",
+    districte: "Sant Martí",
+    barri: "El Besòs i el Maresme",
+    adreca: "Carrer de Puigcerdà, 50-70 (accés al núm. 56), 08019 Barcelona.",
+    descripcio: "Disposa d'un gran camp exterior de futbol 7 de gespa artificial d'última generació divisible transversalment en 3 camps de futbol sala (també sobre gespa artificial), destinat a lloguers per hores, lligues amateurs i escola de futbol sala.",
+    fotos: ["img/FutbolMaresme.png"],
+    manteniment: "bo",
+    acces: "Compta amb entrada accessible per a cadires de rodes i obre de dilluns a divendres a partir de la tarda i durant tota la jornada els caps de setmana per als entrenaments, casals i competicions del club gestor, així com per al lloguer d'hores de camp. Horaris de dilluns a divendres de 17:00 a 23:30 i dissabtes i diumenges de 08:00 a 21:00.",
+    disponibilitat: { dl: ["tarda", "vespre"], dm: ["tarda", "vespre"], dx: ["tarda", "vespre"], dj: ["tarda", "vespre"], dv: ["tarda", "vespre"], ds: TOTS, dg: TOTS },
+    avisos: []
+  },
+     {
+    id: "agapito-fernandez",
+    nom: "Camp Municipal de Fútbol Poblenou - Agapito Fernández",
+    tipologia: "futbol",
+    districte: "Sant Martí",
+    barri: "Diagonal Mar i el Front Marítim del Poblenou",
+    adreca: "Avinguda del Litoral, 100-104 (també referenciat al núm. 85), 08005 Barcelona.",
+    descripcio: "A tocar de la platja, disposa d'un camp de futbol de gespa artificial a l'aire lliure homologat per a partits de futbol 11 i divisible transversalment en camps de futbol 7 (i futbol 5), amb il·luminació artificial, marcador electrònic, graderia, vestidors, taquilles i accés adaptat.",
+    fotos: ["img/MunicipalFutbolAgapito.png"],
+    manteniment: "manteniment",
+    acces: "Compta amb entrada accessible per a cadires de rodes i obre de dilluns a divendres a partir de la tarda i durant tota la jornada els caps de setmana per als entrenaments i partits del club, així com per al lloguer d'hores de camp. Horaris de dilluns a divendres de 17:00 a 23:00 i dissabtes i diumenges de 09:00 a 22:00.",
+    disponibilitat: { dl: ["tarda", "vespre"], dm: ["tarda", "vespre"], dx: ["tarda", "vespre"], dj: ["tarda", "vespre"], dv: ["tarda", "vespre"], ds: TOTS, dg: TOTS },
+    avisos: []
+  },
+    {
+    id: "bogatell",
+    nom: "CEM Bogatell",
+    tipologia: "futbol",
+    districte: "Sant Martí",
+    barri: "El Poblenou",
+    adreca: "Carrer de Carmen Amaya, 4-6, 08005 Barcelona.",
+    descripcio: "Disposa d'un gran camp exterior de futbol 7 de gespa artificial d'última generació divisible transversalment en 3 camps de futbol sala (també sobre gespa artificial), destinat a lloguers per hores, lligues amateurs i escola de futbol sala.",
+    fotos: ["img/CEMBogatell.png"],
+    manteniment: "bo",
+    acces: "Compta amb entrada i aparcament accessibles per a cadires de rodes i obre tots els dies de la setmana per al lloguer de camps de futbol 7 i futbol sala, lligues amateurs i escola de futbol base.",
+    disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds: TOTS, dg: TOTS },
+    avisos: []
+  },
+      {
+    id: "clot-mel",
+    nom: "CEM Clot de la Mel · Fútbol 7 i 11",
+    tipologia: "futbol",
+    districte: "Sant Martí",
+    barri: "El Clot",
+    adreca: "Carrer d'Andrade, 40, 08018 Barcelona.",
+    descripcio: "Disposa d'un camp de futbol de gespa artificial a l'aire lliure homologat per a partits de futbol 11 i divisible transversalment en 2 camps de futbol 7, amb il·luminació artificial.",
+    fotos: ["img/CEMClotMelFutbol.png"],
+    manteniment: "bo",
+    acces: "És accessible per a persones amb discapacitat física i obre tots els dies de la setmana per als entrenaments i partits del club, així com per al lloguer d'hores de camp i pistes",
+    disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds: TOTS, dg: TOTS },
+    avisos: []
+  },
+      {
+    id: "baro-viver",
+    nom: "Camp de Fútbol de Baró de Viver",
+    tipologia: "futbol",
+    districte: "Sant Andreu",
+    barri: "Baró de Viver",
+    adreca: "Carrer de la Ciutat d'Asunción, 73-81 (també referenciat al núm. 60 o amb accés pel Carrer de Tucumán), 08030 Barcelona.",
+    descripcio: "És un equipament esportiu públic a l'aire lliure estrenat a finals de 2020, que disposa d'un camp de futbol de gespa artificial reglamentari a l'aire lliure (105 x 63 m) homologat per a partits de futbol 11 i divisible transversalment en camps de futbol 7, amb il·luminació artificial, graderia descoberta, vestidors i espais de servei.",
+    fotos: ["img/BaroDeViver.png"],
+    manteniment: "bo",
+    acces: "És una instal·lació moderna i totalment accessible que centra la seva disponibilitat en els entrenaments i competicions de clubs residents, campus esportius i lloguer d'hores amb reserva prèvia. Per consultar horaris trucar al 619845140.",
     disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds: TOT, dg: TOT},
     avisos: []
   },
@@ -1496,6 +1858,34 @@ const ESPAIS = [
     disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds: TOT, dg: TOT},
     avisos: []
   },
+   {
+    id: "pavellons-camp-ferro",
+    nom: "Pavellons Poliesportius Municipal Camp del Ferro",
+    tipologia: "handbol",
+    districte: "Sant Andreu",
+    barri: "La Sagrera",
+    adreca: "Plaça d'Albert Badia i Mur, 1 (toca amb el Carrer del Camp del Ferro), 08027 Barcelona.",
+    descripcio: "Disposa de tres pistes poliesportives cobertes independents de 40 x 20 m amb graderies (aforament total de fins a 1.600-1.800 persones): · Pista 1 a la planta -2: Paviment de parquet amb tanca perimetral mòbil i graderia per a 491 espectadors, habilitada per a bàsquet, futbol sala, handbol, hoquei patins i patinatge artístic. · Pista 2 a la planta -2: Paviment de terratzo amb tanques fixes i graderia per a 123 espectadors, especialitzada en hoquei sobre patins i patinatge artístic. · Pista 3 a la planta 1: : Paviment de parquet divisible amb 2 cortines separadores i graderia per a 272 espectadors, habilitada per a bàsquet, voleibol, futbol sala, handbol i bàdminton.",
+    fotos: ["img/PavelloCampDelFerro.png" , "img/PavelloCampDelFerro2" , "img/PavelloCampDelFerro3"],
+    manteniment: "bo",
+    acces: "Són totalment accessibles per a persones amb discapacitat física i obren tots els dies de la setmana amb un ampli horari per a activitats dirigides, clubs esportius, escoles i lloguer de pistes.",
+    disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds: TOTS, dg: TOTS },
+    avisos: []
+  },
+         {
+    id: "la-marbella",
+    nom: "CEM Mar Bella · Pavelló",
+    tipologia: "handbol",
+    districte: "Sant Martí",
+    barri: "Diagonal Mar i el Front Marítim del Poblenou",
+    adreca: "Avinguda del Litoral, 86-96, 08005 Barcelona.",
+    descripcio: "Compta amb el gran Pavelló Olímpic de La Mar Bella (70,5 x 34 m, renovat amb nou paviment esportiu, graderies per a més de 1.000 espectadors i divisible en 4 sectors mitjançant cortines), senyalitzat amb 4 pistes de bàsquet, 4 de voleibol, 3 de futbol sala, 3 d'handbol i fins a 16 de bàdminton.",
+    fotos: ["img/CEMLaMarBellaPavello.png" , "img/CEMLaMarBellaPavello2.png"],
+    manteniment: "bo",
+    acces: "És totalment accessible per a persones amb discapacitat física i obre tots els dies de la setmana d'1 de setembre a 31 de juliol (tancat tot el mes d'agost). Construït per als Jocs Olímpics de 1992 i renovat recentment (amb nou paviment al pavelló i vestidors reformats), presenta les següents condicions d'accés i espais: accés i aparcaments adaptats, gran pavelló de 2.400m², espais exteriors i serveis, i molt bona comunicació de transport públic. Horaris de dilluns a dissabtes de 09:00 a 23:00 i diumenges de 09:00 a 15:00. ",
+    disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds: TOTS, dg: ["mati", "tarda"] },
+    avisos: []
+  },
   {
     id: "virrei-amat",
     nom: "Pavelló Poliesportiu Municipal Virrei Amat - Ramon Aldrufeu",
@@ -1723,6 +2113,34 @@ const ESPAIS = [
     disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds: TOTS, dg: ["mati", "tarda"] },
     avisos: ["Horaris especials en festius o dates assenyalades."]
   },
+         {
+    id: "la-marbella",
+    nom: "CEM Mar Bella · Pavelló",
+    tipologia: "pavello",
+    districte: "Sant Martí",
+    barri: "Diagonal Mar i el Front Marítim del Poblenou",
+    adreca: "Avinguda del Litoral, 86-96, 08005 Barcelona.",
+    descripcio: "Compta amb el gran Pavelló Olímpic de La Mar Bella (70,5 x 34 m, renovat amb nou paviment esportiu, graderies per a més de 1.000 espectadors i divisible en 4 sectors mitjançant cortines), senyalitzat amb 4 pistes de bàsquet, 4 de voleibol, 3 de futbol sala, 3 d'handbol i fins a 16 de bàdminton.",
+    fotos: ["img/CEMLaMarBellaPavello.png" , "img/CEMLaMarBellaPavello2.png"],
+    manteniment: "bo",
+    acces: "És totalment accessible per a persones amb discapacitat física i obre tots els dies de la setmana d'1 de setembre a 31 de juliol (tancat tot el mes d'agost). Construït per als Jocs Olímpics de 1992 i renovat recentment (amb nou paviment al pavelló i vestidors reformats), presenta les següents condicions d'accés i espais: accés i aparcaments adaptats, gran pavelló de 2.400m², espais exteriors i serveis, i molt bona comunicació de transport públic. Horaris de dilluns a dissabtes de 09:00 a 23:00 i diumenges de 09:00 a 15:00. ",
+    disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds: TOTS, dg: ["mati", "tarda"] },
+    avisos: []
+  },
+   {
+    id: "pavellons-camp-ferro",
+    nom: "Pavellons Poliesportius Municipal Camp del Ferro",
+    tipologia: "pavello",
+    districte: "Sant Andreu",
+    barri: "La Sagrera",
+    adreca: "Plaça d'Albert Badia i Mur, 1 (toca amb el Carrer del Camp del Ferro), 08027 Barcelona.",
+    descripcio: "Disposa de tres pistes poliesportives cobertes independents de 40 x 20 m amb graderies (aforament total de fins a 1.600-1.800 persones): · Pista 1 a la planta -2: Paviment de parquet amb tanca perimetral mòbil i graderia per a 491 espectadors, habilitada per a bàsquet, futbol sala, handbol, hoquei patins i patinatge artístic. · Pista 2 a la planta -2: Paviment de terratzo amb tanques fixes i graderia per a 123 espectadors, especialitzada en hoquei sobre patins i patinatge artístic. · Pista 3 a la planta 1: : Paviment de parquet divisible amb 2 cortines separadores i graderia per a 272 espectadors, habilitada per a bàsquet, voleibol, futbol sala, handbol i bàdminton.",
+    fotos: ["img/PavelloCampDelFerro.png" , "img/PavelloCampDelFerro2" , "img/PavelloCampDelFerro3"],
+    manteniment: "bo",
+    acces: "Són totalment accessibles per a persones amb discapacitat física i obren tots els dies de la setmana amb un ampli horari per a activitats dirigides, clubs esportius, escoles i lloguer de pistes.",
+    disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds: TOTS, dg: TOTS },
+    avisos: []
+  },
   {
     id: "la-sagi",
     nom: "Pavelló Poliesportiu La Sagi",
@@ -1735,6 +2153,20 @@ const ESPAIS = [
     manteniment: "bo",
     acces: "Compta amb entrada accessible per a cadires de rodes i obre tots els dies de la setmana en franges horàries definides per a activitats dirigides, escoles i entitats esportives. Horaris: de dilluns a divendres 09:30 a 11:30 i de 16:00 a 23:00, dissabtes de 16:00 a 22:00 i diumenges i festius de 09:00 a 14:00.",
     disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds: TOTS, dg: ["mati"]},
+    avisos: []
+  },
+         {
+    id: "pavello-nau-clot",
+    nom: "Pavelló Poliesportiu Municipal la Nau del Clot",
+    tipologia: "pavello",
+    districte: "Sant Martí",
+    barri: "El Clot",
+    adreca: "Carrer de la Llacuna, 172, 08018 Barcelona.",
+    descripcio: "Disposa d'una pista poliesportiva interior coberta (seu de partits i entrenaments d'entitats com el CB Grup Barna) equipada i marcada per a bàsquet, futbol sala i voleibol, amb vestidors i espais de servei.",
+    fotos: ["img/MunicipalNauDelClot.png"],
+    manteniment: "bo",
+    acces: "És un equipament cobert integrat en una antiga nau industrial rehabilitada que obre tots els dies de la setmana per a entrenaments de clubs, competicions federades, ús escolar i lloguer de pista. Horaris de dilluns a divendres de 17:30 a 23:00 i dissabtes i diumenges de 10:00 a 14:00.",
+    disponibilitat: { dl: ["tarda", "vespre"], dm: ["tarda", "vespre"], dx: ["tarda", "vespre"], dj: ["tarda", "vespre"], dv: ["tarda", "vespre"], ds: ["mati"], dg: ["mati"] },
     avisos: []
   },
           {
@@ -2278,6 +2710,20 @@ const ESPAIS = [
     disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds: TOTS, dg:["mati", "tarda"] },
     avisos: []
   },
+    {
+    id: "bon-pastor",
+    nom: "Pistes Municipals de Pàdel Bon Pastor (La Llosa)",
+    tipologia: "padel",
+    districte: "Sant Andreu",
+    barri: "El Bon Pastor",
+    adreca: "Carrer d'Arbeca, 1, 08030 Barcelona.",
+    descripcio: " Disposa de pistes de pàdel exteriors dins del mateix complex esportiu.",
+    fotos: ["img/PadelBonPastor1.png" , "img/PadelBonPastor.png"],
+    manteniment: "bo",
+    acces: "Compten amb accés adaptat per a persones amb discapacitat física i obren tots els dies de la setmana per al lloguer de pistes a particulars, escoles esportives i tornejos. Horaris de dilluns a divendres de 08:00 a 22:30, i dissabtes, diumenges i festius de 08:30 a 20:30.",
+    disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds: TOTS, dg: TOTS },
+    avisos: []
+  },
         {
     id: "municipal-can-caralleu",
     nom: "Centre Esportiu Municipal Can Caralleu · Padel",
@@ -2365,6 +2811,20 @@ const ESPAIS = [
     disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds: TOTS, dg:["mati", "tarda"] },
     avisos: []
   },
+         {
+    id: "la-marbella",
+    nom: "CEM Mar Bella · Cal·listènia",
+    tipologia: "calistenia",
+    districte: "Sant Martí",
+    barri: "Diagonal Mar i el Front Marítim del Poblenou",
+    adreca: "Avinguda del Litoral, 86-96, 08005 Barcelona.",
+    descripcio: "Disposa d'una zona d'entrenament exterior a l'aire lliure equipada amb estructures i barres per a exercicis de cal·listènia, dominades i treball funcional.",
+    fotos: ["img/CEMLaMarBellaCalistenia.png"],
+    manteniment: "bo",
+    acces: "És totalment accessible per a persones amb discapacitat física i obre tots els dies de la setmana d'1 de setembre a 31 de juliol (tancat tot el mes d'agost). Construït per als Jocs Olímpics de 1992 i renovat recentment (amb nou paviment al pavelló i vestidors reformats), presenta les següents condicions d'accés i espais: accés i aparcaments adaptats, espais exteriors i serveis, i molt bona comunicació de transport públic. Horaris de dilluns a dissabtes de 09:00 a 23:00 i diumenges de 09:00 a 15:00. ",
+    disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds: TOTS, dg: ["mati", "tarda"] },
+    avisos: []
+  },
     {
     id: "municipal-mundet",
     nom: "Centre Esportiu Municipal Mundet · Calistenia",
@@ -2381,6 +2841,20 @@ const ESPAIS = [
   },
   
   // ================= ATLETISME =================
+           {
+    id: "la-marbella",
+    nom: "CEM Mar Bella · Atletisme",
+    tipologia: "atletisme",
+    districte: "Sant Martí",
+    barri: "Diagonal Mar i el Front Marítim del Poblenou",
+    adreca: "Avinguda del Litoral, 86-96, 08005 Barcelona.",
+    descripcio: "Disposa d'una pista d'atletisme exterior homologada de 400 metres i 8 carrils (amb paviment sintètic renovat) equipada amb fossats de salt de llargada i triple salt, zones de salt d'alçada i perxa, i passadís i gàbies per a llançaments (javelina, pes, disc i martell).",
+    fotos: ["img/CEMLaMarBellaAtletisme1.png" , "CEMLaMarBellaAtletisme2.png"],
+    manteniment: "bo",
+    acces: "És totalment accessible per a persones amb discapacitat física i obre tots els dies de la setmana d'1 de setembre a 31 de juliol (tancat tot el mes d'agost). Construït per als Jocs Olímpics de 1992 i renovat recentment (amb nou paviment al pavelló i vestidors reformats), presenta les següents condicions d'accés i espais: accés i aparcaments adaptats, espais exteriors i serveis, i molt bona comunicació de transport públic. Horaris de dilluns a dissabtes de 09:00 a 23:00 i diumenges de 09:00 a 15:00. ",
+    disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds: TOTS, dg: ["mati", "tarda"] },
+    avisos: []
+  },
   // ================= SKATEPARKS =================
   // ================= PISCINES DESCOBERTES =================
       {
@@ -2497,4 +2971,18 @@ const ESPAIS = [
     avisos: []
   },
   // ================= SALTS I LLANÇAMENTS =================
+    {
+    id: "la-marbella",
+    nom: "CEM Mar Bella · Salts i Llançaments",
+    tipologia: "salts",
+    districte: "Sant Martí",
+    barri: "Diagonal Mar i el Front Marítim del Poblenou",
+    adreca: "Avinguda del Litoral, 86-96, 08005 Barcelona.",
+    descripcio: "Disposa d'una pista d'atletisme exterior homologada de 400 metres i 8 carrils (amb paviment sintètic renovat) equipada amb fossats de salt de llargada i triple salt, zones de salt d'alçada i perxa, i passadís i gàbies per a llançaments (javelina, pes, disc i martell).",
+    fotos: ["img/CEMLaMarBellaSaltos.png"],
+    manteniment: "bo",
+    acces: "És totalment accessible per a persones amb discapacitat física i obre tots els dies de la setmana d'1 de setembre a 31 de juliol (tancat tot el mes d'agost). Construït per als Jocs Olímpics de 1992 i renovat recentment (amb nou paviment al pavelló i vestidors reformats), presenta les següents condicions d'accés i espais: accés i aparcaments adaptats, espais exteriors i serveis, i molt bona comunicació de transport públic. Horaris de dilluns a dissabtes de 09:00 a 23:00 i diumenges de 09:00 a 15:00. ",
+    disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds: TOTS, dg: ["mati", "tarda"] },
+    avisos: []
+  },
 ];
