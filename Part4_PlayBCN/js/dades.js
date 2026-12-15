@@ -68,6 +68,76 @@ const ESPAIS = [
     disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds: TOTS, dg: TOTS },
     avisos: []
   },
+        {
+    id: "valldaura",
+    nom: "Pavelló Poliesportiu Municipal Valldaura",
+    tipologia: "basquet",
+    districte: "La Prosperitat",
+    barri: "La Guineueta",
+    adreca: "Carrer de Baltasar Gracián, 9-15, 08016 Barcelona.",
+    descripcio: "És un pavelló poliesportiu cobert de barri orientat a l'ús escolar, de clubs (com el CB Nou Barris o l'AE Trinitat Unió Espai) i d'entitats esportives del districte.",
+    fotos: ["img/PavelloValldaura.png"],
+    manteniment: "bo",
+    acces: "Compta amb entrada accessible per a cadires de rodes i destina els matins feiners a l'ús escolar, mentre que les tardes i els caps de setmana s'obren a l'activitat de clubs, entitats del barri i lloguer d'hores. Horaris de dilluns a divendres fins les 20:30-23:00 (pels matins es cedeixen a entitats escolars) i dissabtes i diumenges de 09:00 a 20:00.",
+    disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds: ["mati", "tarda"], dg: ["mati", "tarda"] },
+    avisos: []
+  },
+    {
+    id: "municipal-guineueta",
+    nom: "Complex Esportiu Municipal Guineueta",
+    tipologia: "basquet",
+    districte: "Nou Barris",
+    barri: "La Guineueta",
+    adreca: "Carrer del Castor, 1-9 (també referenciat com a núm. 7), 08042 Barcelon",
+    descripcio: "Compta amb una pista poliesportiva semicoberta (amb coberta superior i graderies) estrenada el 2021, habilitada per a esports de sala com bàsquet, futbol sala i patinatge artístic.",
+    fotos: ["img/CEMLaGuineuetaPista.png"],
+    manteniment: "bo",
+    acces: "Compta amb entrada accessible per a cadires de rodes i obre tots els dies de la setmana per als entrenaments i partits del club, així com per al lloguer d'espais amb reserva prèvia. Horaris de dilluns a diumenge de 08:00 a 23:00.",
+    disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds: TOTS, dg: TOTS },
+    avisos: []
+  },
+    {
+    id: "virrei-amat",
+    nom: "Pavelló Poliesportiu Municipal Virrei Amat - Ramon Aldrufeu",
+    tipologia: "basquet",
+    districte: "Nou Barris",
+    barri: "Vilapicina i la Torre Llobeta",
+    adreca: "Carrer de Joan Alcover, 6, 08031 Barcelona.",
+    descripcio: "Disposa d'un pavelló poliesportiu cobert amb pista central de parquet (on entrenen i competeixen els equips del SESE, un club referent de bàsquet a Barcelona), graderia i vestidors reformats.",
+    fotos: ["img/PavelloVirreiAmat.png" , "img/PavelloVirreiAmat2.png"],
+    manteniment: "bo",
+    acces: "Compta amb entrada a peu pla des del carrer i centra la seva disponibilitat en els entrenaments, campus i competicions de bàsquet del club gestor, així com en el lloguer d'hores de pista i l'ús del seu rocòdrom interior. Horaris de dilluns a divendres de 17:00 a 23:00 (franges matinals reservades per a escoles) i dissabtes i diumenges obert durant tota la jornada.",
+    disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds: TOTS, dg: TOTS },
+    avisos: []
+  },
+    {
+    id: "can-baro",
+    nom: "Pista Poliesportiva Municipal Can Baró",
+    tipologia: "basquet",
+    districte: "Horta-Guinardó",
+    barri: "Can Baró",
+    adreca: "Carrer de Tenerife, 30-42, 08024 Barcelona.",
+    descripcio: "És una instal·lació esportiva pública a l'aire lliure que combina franges d'accés lliure per al veïnat amb horaris de reserva i lloguer per a entitats o particulars. Disposa d'una pista poliesportiva descoberta equipada amb 4 cistelles de bàsquet i 2 porteries de futbol sala / handbol, il·luminació artificial i 2 vestidors amb dutxes i lavabos.",
+    fotos: ["img/MunicipalCanBaro.png"],
+    manteniment: "bo",
+    acces: " L'estacionament als carrers de Can Baró és molt limitat i el barri presenta desnivells importants. L'opció més accessible per arribar-hi és l'autobús de barri o urbà o el metro. Horaris escolars i d'accés lliure de dilluns a divendres de 09:00 a 17:00, dissabtes de 09:00 a 10:00 i de 21:00 a 22:30 i diumenges de 09:00 a 22:30. Els horaris de lloguer i activitat reservada són de dilluns a divendres de 17:00 a 22:30 i dissabtes de 10:00 a 21:00.",
+    disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds: TOT, dg: TOT},
+    avisos: []
+  },
+        {
+    id: "municipal-creueta-coll",
+    nom: "Pistes Poliesportives Municipals Creueta del Coll",
+    tipologia: "basquet",
+    districte: "Gràcia",
+    barri: "El Coll",
+    adreca: "Carrer de Castellterçol, 15, 08023 Barcelona.",
+    descripcio: "Gestionades per l'AEE Ins Montserrat són un equipament esportiu municipal que combina una pista interior de pavelló i una pista exterior coberta envoltada de natura.",
+    fotos: ["img/CreuetaDelCollPavello.png"],
+    manteniment: "bo",
+    acces: "Compten amb entrada i aparcament accessibles per a cadires de rodes i obren tots els dies de la setmana amb un ampli horari per a clubs, entitats i lloguer de pistes a particulars.",
+    disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds: TOT, dg: TOT},
+    avisos: []
+  },
   {
     id: "jardins-clotilde-cerda",
     nom: "Jardins de Clotilde Cerdà",
@@ -222,6 +292,20 @@ const ESPAIS = [
     disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds:["mati", "tarda"], dg:["mati", "tarda"] },
     avisos: [" Alguns usuaris assenyalen que per anar dels vestidors a la piscina cal pujar trams d'escales, per la qual cosa convé confirmar amb el centre l'itinerari adaptat concret si tens mobilitat reduïda. L'ús d'espais com la piscina coberta de 25 m, la sala de fitness, les sales d'activitats dirigides o les pistes esportives pot estar subjecte a torns, cursos o normativa de socis/entrades."]
   },
+{
+    id: "la-sagi",
+    nom: "Pavelló Poliesportiu La Sagi",
+    tipologia: "basquet",
+    districte: "Sants-Montjuïc",
+    barri: "Sants-Badal",
+    adreca: "Carrer de Roger, 52, 08028 Barcelona.",
+    descripcio: "Disposa d'un pavelló cobert de parquet dividit en dues pistes transversals (amb capacitat per a uns 250 esportistes i graderia de fusta per a 130 espectadors), vestidors i espais de servei. Hi consten activitats i marcatges per a bàsquet, handbol, voleibol, futbol sala i gimnàstica.",
+    fotos: ["img/FutbolLaSagi.png" , "img/PavelloLaSagi2"],
+    manteniment: "bo",
+    acces: "Compta amb entrada accessible per a cadires de rodes i obre tots els dies de la setmana en franges horàries definides per a activitats dirigides, escoles i entitats esportives. Horaris: de dilluns a divendres 09:30 a 11:30 i de 16:00 a 23:00, dissabtes de 16:00 a 22:00 i diumenges i festius de 09:00 a 14:00.",
+    disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds: TOTS, dg: ["mati"]},
+    avisos: []
+  },
    {
     id: "municipal-sagrada-familia",
     nom: "Centre Esportiu Municipal Sagrada Família · Pavelló",
@@ -265,6 +349,34 @@ const ESPAIS = [
     avisos: []
   },
             {
+    id: "fort-pienc",
+    nom: "Complex Esportiu Municipal Fort Pienc",
+    tipologia: "basquet",
+    districte: "Eixample",
+    barri: "El Fort Pienc",
+    adreca: "Carrer de la Marina, 111-115, 08018 Barcelona.",
+    descripcio: "Compta amb 2 pistes exteriors de bàsquet dins del mateix complex esportiu, per a tot tipus de públic, tallers i tornejos.",
+    fotos: ["img/ComplexFortPiencBasquet.png"],
+    manteniment: "bo",
+    acces: "L'equipament no disposa d'aparcament propi adaptat per a cadires de rodes i l'estacionament a la zona del Carrer de la Marina és complicat en hores punta o caps de setmana. No disposa de servei de bar ni cafeteria interior. Els horaris son de dilluns a diumenge de 08:00 a 23:00",
+    disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds: TOTS, dg: TOTS },
+    avisos: []
+  },
+              {
+    id: "pista-joan-miro",
+    nom: "Pistes Poliesportives Municipals Parc Joan Miró",
+    tipologia: "basquet",
+    districte: "Eixample",
+    barri: "La Nova Esquerra de l'Eixample",
+    adreca: "Carrer d'Aragó, 2, 08015 Barcelona.",
+    descripcio: "Disposa de 2 pistes de fútbol sala i una de bàsquet a l'aire lliure amb tancament perimetral, il·luminació artificial, vestidors i lavabos, perfecte pels més petits i joves que volen passar uan gran estona amb amics.",
+    fotos: ["img/PistaJoanMiro.png"],
+    manteniment: "bo",
+    acces: "Compten amb entrada accessible per a cadires de rodes i combinen el lloguer d'hores amb reserva prèvia entre setmana i l'accés obert durant els caps de setmana",
+    disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds: TOTS, dg: TOTS },
+    avisos: []
+  },
+            {
     id: "municipal-sardenya",
     nom: "Centre Esportiu Municipal Sardenya · Pavelló",
     tipologia: "basquet",
@@ -290,6 +402,34 @@ const ESPAIS = [
     manteniment: "bo",
     acces: "Les instal·lacions van ser objecte d'una reforma integral per eliminar barreres arquitectòniques i facilitar l'accés a tots els usuaris, i l'equipament està oficialment catalogat com a accesible per a persones amb mobilitat reduida. Horaris: de dilluns a divendres de 7:00 a 22:00 i dissabtes, diumenges i festius de 9:00 a 14:30.",
     disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds:["mati", "tarda"], dg:["mati", "tarda"] },
+    avisos: []
+  },
+            {
+    id: "aristides-maillol",
+    nom: "Complex Esportiu Municipal Arístides Maillol · Pavelló",
+    tipologia: "basquet",
+    districte: "Les Corts",
+    barri: "La Maternitat i Sant Ramon",
+    adreca: "Carrer de Martí i Franquès, 19-21 (toca amb el Carrer d'Arístides Maillol), 08028 Barcelona.",
+    descripcio: "Compte amb una pista doble poliesportiva coberta (amb coberta superior però oberta als laterals, de formigó arrebossat, 968 m²) equipada i marcada per a futbol sala i bàsquet.",
+    fotos: ["img/MunicipalAristidesMaillol.png"],
+    manteniment: "bo",
+    acces: "Compta amb entrada accessible per a cadires de rodes i aparcament adaptat, i obre tots els dies de la setmana en horari de tarda entre setmana i jornada completa els caps de setmana.",
+    disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds: TOT, dg: TOT},
+    avisos: []
+  },
+      {
+    id: "la-marina",
+    nom: "Pavelló Poliesportiu La Marina",
+    tipologia: "basquet",
+    districte: "Sants-Montjuïc",
+    barri: "La Marina de Barri",
+    adreca: "Carrer de l'Energia, 21-35 (també amb accés principal pel Carrer del Coure, 5), 08038 Barcelona.",
+    descripcio: "Inaugurat el 2016 com a pavelló polivalent actualment està en procés d'ampliació per incorporar un edifici annex amb piscina coberta i sales de fitness.",
+    fotos: ["img/FutbolLaMarina.png"],
+    manteniment: "bo",
+    acces: "Compta amb entrada accessible per a cadires de rodes i funciona mitjançant l'activitat de clubs, escoles i lloguer d'hores, tot i que el seu funcionament es troba condicionat per les obres d'ampliació per transformar-lo en Centre Esportiu Municipal (CEM). Els horaris son de dilluns a divendres de 16:30 a 23:30 i dissabtes i diumenges obert en funció del calendari de competicions i partits programats.",
+    disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds: TOTS, dg: TOT},
     avisos: []
   },
            {
@@ -320,6 +460,20 @@ const ESPAIS = [
     disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds: ["mati", "tarda"], dg:["mati"] },
     avisos: []
   },
+              {
+    id: "campillo-virgen",
+    nom: "Espai Esportiu del Campillo de la Virgen",
+    tipologia: "basquet",
+    districte: "Nou Barris",
+    barri: "Torre Baró",
+    adreca: "Passatge del Brull, 8 (també amb accés pel Carrer del Brull, 4 i Carrer de Vilatorta), 08033 Barcelona.",
+    descripcio: "Disposa d'una pista reglamentària de futbol sala i bàsquet de formigó amb coberta metàl·lica superior (pèrgola oberta als laterals amb xarxes de niló de protecció), graderies integrades i il·luminació. (Nota: tot i tenir coberta superior i estar registrada a la FCF com a Pista Coberta Municipal, és una instal·lació oberta al parc i no un pavelló tancat convencional).",
+    fotos: ["img/PistaCampilloVirgen1.png" , "PistaCampilloVirgen2.png"],
+    manteniment: "bo",
+    acces: "És un equipament públic a l'aire lliure d'accés lliure i gratuït que compta amb entrada accessible per a cadires de rodes i servei de dinamització esportiva i comunitària.",
+    disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds: TOTS, dg: TOTS },
+    avisos: []
+  },
 
   // ================= FUTBOL SALA =================
   {
@@ -336,6 +490,48 @@ const ESPAIS = [
     // Dl-dv 7-23 h · ds 8.30-21 h · dg 9-16 h
     disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds: TOTS, dg: ["mati", "tarda"] },
     avisos: ["Horaris especials en festius o dates assenyalades."]
+  },
+    {
+    id: "can-baro",
+    nom: "Pista Poliesportiva Municipal Can Baró",
+    tipologia: "futbol-sala",
+    districte: "Horta-Guinardó",
+    barri: "Can Baró",
+    adreca: "Carrer de Tenerife, 30-42, 08024 Barcelona.",
+    descripcio: "És una instal·lació esportiva pública a l'aire lliure que combina franges d'accés lliure per al veïnat amb horaris de reserva i lloguer per a entitats o particulars. Disposa d'una pista poliesportiva descoberta equipada amb 4 cistelles de bàsquet i 2 porteries de futbol sala / handbol, il·luminació artificial i 2 vestidors amb dutxes i lavabos.",
+    fotos: ["img/MunicipalCanBaro.png"],
+    manteniment: "bo",
+    acces: " L'estacionament als carrers de Can Baró és molt limitat i el barri presenta desnivells importants. L'opció més accessible per arribar-hi és l'autobús de barri o urbà o el metro. Horaris escolars i d'accés lliure de dilluns a divendres de 09:00 a 17:00, dissabtes de 09:00 a 10:00 i de 21:00 a 22:30 i diumenges de 09:00 a 22:30. Els horaris de lloguer i activitat reservada són de dilluns a divendres de 17:00 a 22:30 i dissabtes de 10:00 a 21:00.",
+    disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds: TOT, dg: TOT},
+    avisos: []
+  },
+          {
+    id: "valldaura",
+    nom: "Pavelló Poliesportiu Municipal Valldaura",
+    tipologia: "futbol-sala",
+    districte: "Nou Barris",
+    barri: "La Prosperitat",
+    adreca: "Carrer de Baltasar Gracián, 9-15, 08016 Barcelona.",
+    descripcio: "És un pavelló poliesportiu cobert de barri orientat a l'ús escolar, de clubs (com el CB Nou Barris o l'AE Trinitat Unió Espai) i d'entitats esportives del districte.",
+    fotos: ["img/PavelloValldaura.png"],
+    manteniment: "bo",
+    acces: "Compta amb entrada accessible per a cadires de rodes i destina els matins feiners a l'ús escolar, mentre que les tardes i els caps de setmana s'obren a l'activitat de clubs, entitats del barri i lloguer d'hores. Horaris de dilluns a divendres fins les 20:30-23:00 (pels matins es cedeixen a entitats escolars) i dissabtes i diumenges de 09:00 a 20:00.",
+    disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds: ["mati", "tarda"], dg: ["mati", "tarda"] },
+    avisos: []
+  },
+ {
+    id: "pista-joan-miro",
+    nom: "Pistes Poliesportives Municipals Parc Joan Miró",
+    tipologia: "futbol-sala",
+    districte: "Eixample",
+    barri: "La Nova Esquerra de l'Eixample",
+    adreca: "Carrer d'Aragó, 2, 08015 Barcelona.",
+    descripcio: "Disposa de 2 pistes de fútbol sala i una de bàsquet a l'aire lliure amb tancament perimetral, il·luminació artificial, vestidors i lavabos, perfecte pels més petits i joves que volen passar uan gran estona amb amics.",
+    fotos: ["img/PistaJoanMiro.png"],
+    manteniment: "bo",
+    acces: "Compten amb entrada accessible per a cadires de rodes i combinen el lloguer d'hores amb reserva prèvia entre setmana i l'accés obert durant els caps de setmana",
+    disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds: TOTS, dg: TOTS },
+    avisos: []
   },
       {
     id: "municipal-parc-ciutadella",
@@ -366,6 +562,34 @@ const ESPAIS = [
     avisos: []
   },
           {
+    id: "municipal-creueta-coll",
+    nom: "Pistes Poliesportives Municipals Creueta del Coll",
+    tipologia: "futbol-sala",
+    districte: "Gràcia",
+    barri: "El Coll",
+    adreca: "Carrer de Castellterçol, 15, 08023 Barcelona.",
+    descripcio: "Gestionades per l'AEE Ins Montserrat són un equipament esportiu municipal que combina una pista interior de pavelló i una pista exterior coberta envoltada de natura.",
+    fotos: ["img/CreuetaDelCollPavello.png"],
+    manteniment: "bo",
+    acces: "Compten amb entrada i aparcament accessibles per a cadires de rodes i obren tots els dies de la setmana amb un ampli horari per a clubs, entitats i lloguer de pistes a particulars.",
+    disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds: TOT, dg: TOT},
+    avisos: []
+  },
+      {
+    id: "municipal-guineueta",
+    nom: "Complex Esportiu Municipal Guineueta",
+    tipologia: "futbol-sala",
+    districte: "Nou Barris",
+    barri: "La Guineueta",
+    adreca: "Carrer del Castor, 1-9 (també referenciat com a núm. 7), 08042 Barcelon",
+    descripcio: "Compta amb una pista poliesportiva semicoberta (amb coberta superior i graderies) estrenada el 2021, habilitada per a esports de sala com bàsquet, futbol sala i patinatge artístic.",
+    fotos: ["img/CEMLaGuineuetaPista.png"],
+    manteniment: "bo",
+    acces: "Compta amb entrada accessible per a cadires de rodes i obre tots els dies de la setmana per als entrenaments i partits del club, així com per al lloguer d'espais amb reserva prèvia. Horaris de dilluns a diumenge de 08:00 a 23:00.",
+    disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds: TOTS, dg: TOTS },
+    avisos: []
+  },
+          {
     id: "aiguajoc-borrell",
     nom: "Centre Esportiu Municipal Aiguajoc Borrell · Pavelló",
     tipologia: "futbol-sala",
@@ -377,6 +601,20 @@ const ESPAIS = [
     manteniment: "bo",
     acces: " Compta amb entrada, aparcament, lavabos i seients accessibles en cadira de rodes; disposa d'aparcament de pagamaent. Horaris (fer reserva prèvia): de dilluns a divendres de 6:30 a 22:00, dissabtes de 8:00 a 21:00 i diumenges i festius de 8:00 a 15:00; cal desallotjar les sales 15 minuts abans del tancament.",
     disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds: TOTS, dg:["mati", "tarda"] },
+    avisos: []
+  },
+  {
+    id: "la-sagi",
+    nom: "Pavelló Poliesportiu La Sagi",
+    tipologia: "futbol-sala",
+    districte: "Sants-Montjuïc",
+    barri: "Sants-Badal",
+    adreca: "Carrer de Roger, 52, 08028 Barcelona.",
+    descripcio: "Disposa d'un pavelló cobert de parquet dividit en dues pistes transversals (amb capacitat per a uns 250 esportistes i graderia de fusta per a 130 espectadors), vestidors i espais de servei. Hi consten activitats i marcatges per a bàsquet, handbol, voleibol, futbol sala i gimnàstica.",
+    fotos: ["img/FutbolLaSagi.png" , "img/PavelloLaSagi2"],
+    manteniment: "bo",
+    acces: "Compta amb entrada accessible per a cadires de rodes i obre tots els dies de la setmana en franges horàries definides per a activitats dirigides, escoles i entitats esportives. Horaris: de dilluns a divendres 09:30 a 11:30 i de 16:00 a 23:00, dissabtes de 16:00 a 22:00 i diumenges i festius de 09:00 a 14:00.",
+    disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds: TOTS, dg: ["mati"]},
     avisos: []
   },
                 {
@@ -435,6 +673,34 @@ const ESPAIS = [
     disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds: TOTS, dg:["mati", "tarda"] },
     avisos: []
   },
+            {
+    id: "aristides-maillol",
+    nom: "Complex Esportiu Municipal Arístides Maillol · Pavelló",
+    tipologia: "futbol-sala",
+    districte: "Les Corts",
+    barri: "La Maternitat i Sant Ramon",
+    adreca: "Carrer de Martí i Franquès, 19-21 (toca amb el Carrer d'Arístides Maillol), 08028 Barcelona.",
+    descripcio: "Compte amb una pista doble poliesportiva coberta (amb coberta superior però oberta als laterals, de formigó arrebossat, 968 m²) equipada i marcada per a futbol sala i bàsquet.",
+    fotos: ["img/MunicipalAristidesMaillol.png"],
+    manteniment: "bo",
+    acces: "Compta amb entrada accessible per a cadires de rodes i aparcament adaptat, i obre tots els dies de la setmana en horari de tarda entre setmana i jornada completa els caps de setmana.",
+    disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds: TOT, dg: TOT},
+    avisos: []
+  },
+              {
+    id: "campillo-virgen",
+    nom: "Espai Esportiu del Campillo de la Virgen",
+    tipologia: "futbol-sala",
+    districte: "Nou Barris",
+    barri: "Torre Baró",
+    adreca: "Passatge del Brull, 8 (també amb accés pel Carrer del Brull, 4 i Carrer de Vilatorta), 08033 Barcelona.",
+    descripcio: "Disposa d'una pista reglamentària de futbol sala i bàsquet de formigó amb coberta metàl·lica superior (pèrgola oberta als laterals amb xarxes de niló de protecció), graderies integrades i il·luminació. (Nota: tot i tenir coberta superior i estar registrada a la FCF com a Pista Coberta Municipal, és una instal·lació oberta al parc i no un pavelló tancat convencional).",
+    fotos: ["img/PistaCampilloVirgen1.png" , "PistaCampilloVirgen2.png"],
+    manteniment: "bo",
+    acces: "És un equipament públic a l'aire lliure d'accés lliure i gratuït que compta amb entrada accessible per a cadires de rodes i servei de dinamització esportiva i comunitària.",
+    disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds: TOTS, dg: TOTS },
+    avisos: []
+  },
            {
     id: "municipal-les-corts",
     nom: "Centre Esportiu Municipal Les Corts · Pistes Poliesportives",
@@ -463,6 +729,20 @@ const ESPAIS = [
     disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds: TOTS, dg:["mati", "tarda"] },
     avisos: []
   },
+  {
+    id: "virrei-amat",
+    nom: "Pavelló Poliesportiu Municipal Virrei Amat - Ramon Aldrufeu",
+    tipologia: "futbol-sala",
+    districte: "Nou Barris",
+    barri: "Vilapicina i la Torre Llobeta",
+    adreca: "Carrer de Joan Alcover, 6, 08031 Barcelona.",
+    descripcio: "Disposa d'un pavelló poliesportiu cobert amb pista central de parquet (on entrenen i competeixen els equips del SESE, un club referent de bàsquet a Barcelona), graderia i vestidors reformats.",
+    fotos: ["img/PavelloVirreiAmat.png" , "img/PavelloVirreiAmat2.png"],
+    manteniment: "bo",
+    acces: "Compta amb entrada a peu pla des del carrer i centra la seva disponibilitat en els entrenaments, campus i competicions de bàsquet del club gestor, així com en el lloguer d'hores de pista i l'ús del seu rocòdrom interior. Horaris de dilluns a divendres de 17:00 a 23:00 (franges matinals reservades per a escoles) i dissabtes i diumenges obert durant tota la jornada.",
+    disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds: TOTS, dg: TOTS },
+    avisos: []
+  },
                 {
     id: "municipal-carmel",
     nom: "Centre Esportiu Municipal Carmel · Pavelló",
@@ -475,6 +755,20 @@ const ESPAIS = [
     manteniment: "bo",
     acces: "Les instal·lacions van ser objecte d'una reforma integral per eliminar barreres arquitectòniques i facilitar l'accés a tots els usuaris, i l'equipament està oficialment catalogat com a accesible per a persones amb mobilitat reduida. Horaris: de dilluns a divendres de 7:00 a 22:00 i dissabtes, diumenges i festius de 9:00 a 14:30.",
     disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds:["mati", "tarda"], dg:["mati", "tarda"] },
+    avisos: []
+  },
+      {
+    id: "la-marina",
+    nom: "Pavelló Poliesportiu La Marina",
+    tipologia: "futbol-sala",
+    districte: "Sants-Montjuïc",
+    barri: "La Marina de Barri",
+    adreca: "Carrer de l'Energia, 21-35 (també amb accés principal pel Carrer del Coure, 5), 08038 Barcelona.",
+    descripcio: "Inaugurat el 2016 com a pavelló polivalent actualment està en procés d'ampliació per incorporar un edifici annex amb piscina coberta i sales de fitness.",
+    fotos: ["img/FutbolLaMarina.png"],
+    manteniment: "bo",
+    acces: "Compta amb entrada accessible per a cadires de rodes i funciona mitjançant l'activitat de clubs, escoles i lloguer d'hores, tot i que el seu funcionament es troba condicionat per les obres d'ampliació per transformar-lo en Centre Esportiu Municipal (CEM). Els horaris son de dilluns a divendres de 16:30 a 23:30 i dissabtes i diumenges obert en funció del calendari de competicions i partits programats.",
+    disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds: TOTS, dg: TOT},
     avisos: []
   },
             {
@@ -592,10 +886,24 @@ const ESPAIS = [
     disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds:["mati", "tarda"], dg:["mati", "tarda"] },
     avisos: [" Alguns usuaris assenyalen que per anar dels vestidors a la piscina cal pujar trams d'escales, per la qual cosa convé confirmar amb el centre l'itinerari adaptat concret si tens mobilitat reduïda. L'ús d'espais com la piscina coberta de 25 m, la sala de fitness, les sales d'activitats dirigides o les pistes esportives pot estar subjecte a torns, cursos o normativa de socis/entrades."]
   },
+  {
+    id: "la-sagi",
+    nom: "Pavelló Poliesportiu La Sagi",
+    tipologia: "voleibol",
+    districte: "Sants-Montjuïc",
+    barri: "Sants-Badal",
+    adreca: "Carrer de Roger, 52, 08028 Barcelona.",
+    descripcio: "Disposa d'un pavelló cobert de parquet dividit en dues pistes transversals (amb capacitat per a uns 250 esportistes i graderia de fusta per a 130 espectadors), vestidors i espais de servei. Hi consten activitats i marcatges per a bàsquet, handbol, voleibol, futbol sala i gimnàstica.",
+    fotos: ["img/FutbolLaSagi.png" , "img/PavelloLaSagi2"],
+    manteniment: "bo",
+    acces: "Compta amb entrada accessible per a cadires de rodes i obre tots els dies de la setmana en franges horàries definides per a activitats dirigides, escoles i entitats esportives. Horaris: de dilluns a divendres 09:30 a 11:30 i de 16:00 a 23:00, dissabtes de 16:00 a 22:00 i diumenges i festius de 09:00 a 14:00.",
+    disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds: TOTS, dg: ["mati"]},
+    avisos: []
+  },
    {
     id: "municipal-sagrada-familia",
     nom: "Centre Esportiu Municipal Sagrada Família · Pavelló",
-    tipologia: "handbol",
+    tipologia: "voleibol",
     districte: "Eixample",
     barri: "La Sagrada Família",
     adreca: "Carrer de Cartagena, 231-239 (08013 Barcelona)",
@@ -634,6 +942,34 @@ const ESPAIS = [
     disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds:["mati", "tarda"], dg:["mati", "tarda"] },
     avisos: []
   },
+      {
+    id: "la-marina",
+    nom: "Pavelló Poliesportiu La Marina",
+    tipologia: "voleibol",
+    districte: "Sants-Montjuïc",
+    barri: "La Marina de Barri",
+    adreca: "Carrer de l'Energia, 21-35 (també amb accés principal pel Carrer del Coure, 5), 08038 Barcelona.",
+    descripcio: "Inaugurat el 2016 com a pavelló polivalent actualment està en procés d'ampliació per incorporar un edifici annex amb piscina coberta i sales de fitness.",
+    fotos: ["img/FutbolLaMarina.png"],
+    manteniment: "bo",
+    acces: "Compta amb entrada accessible per a cadires de rodes i funciona mitjançant l'activitat de clubs, escoles i lloguer d'hores, tot i que el seu funcionament es troba condicionat per les obres d'ampliació per transformar-lo en Centre Esportiu Municipal (CEM). Els horaris son de dilluns a divendres de 16:30 a 23:30 i dissabtes i diumenges obert en funció del calendari de competicions i partits programats.",
+    disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds: TOTS, dg: TOT},
+    avisos: []
+  },
+          {
+    id: "valldaura",
+    nom: "Pavelló Poliesportiu Municipal Valldaura",
+    tipologia: "voleibol",
+    districte: "Nou Barris",
+    barri: "La Prosperitat",
+    adreca: "Carrer de Baltasar Gracián, 9-15, 08016 Barcelona.",
+    descripcio: "És un pavelló poliesportiu cobert de barri orientat a l'ús escolar, de clubs (com el CB Nou Barris o l'AE Trinitat Unió Espai) i d'entitats esportives del districte.",
+    fotos: ["img/PavelloValldaura.png"],
+    manteniment: "bo",
+    acces: "Compta amb entrada accessible per a cadires de rodes i destina els matins feiners a l'ús escolar, mentre que les tardes i els caps de setmana s'obren a l'activitat de clubs, entitats del barri i lloguer d'hores. Horaris de dilluns a divendres fins les 20:30-23:00 (pels matins es cedeixen a entitats escolars) i dissabtes i diumenges de 09:00 a 20:00.",
+    disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds: ["mati", "tarda"], dg: ["mati", "tarda"] },
+    avisos: []
+  },
             {
     id: "municipal-vall-dhebron",
     nom: "Centre Municipal Esportiu Olímpics Vall d'Hèbron · Pavelló",
@@ -646,6 +982,20 @@ const ESPAIS = [
     manteniment: "bo",
     acces: "És totalment accessible per a persones amb discapacitat física; amb aparcament accesible per cadires de rodes. Obre tots els dies de la setmana amb horaris de dilluns a divendres de 7:00 a 22:30, dissabtes de 9:00 a 20:00 i diumenges i festius de 9:00 a 15:00.",
     disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds:["mati", "tarda"], dg:["mati", "tarda"] },
+    avisos: []
+  },
+            {
+    id: "aristides-maillol",
+    nom: "Complex Esportiu Municipal Arístides Maillol · Pavelló",
+    tipologia: "voleibol",
+    districte: "Les Corts",
+    barri: "La Maternitat i Sant Ramon",
+    adreca: "Carrer de Martí i Franquès, 19-21 (toca amb el Carrer d'Arístides Maillol), 08028 Barcelona.",
+    descripcio: "Compte amb una pista doble poliesportiva coberta (amb coberta superior però oberta als laterals, de formigó arrebossat, 968 m²) equipada i marcada per a futbol sala i bàsquet.",
+    fotos: ["img/MunicipalAristidesMaillol.png"],
+    manteniment: "bo",
+    acces: "Compta amb entrada accessible per a cadires de rodes i aparcament adaptat, i obre tots els dies de la setmana en horari de tarda entre setmana i jornada completa els caps de setmana.",
+    disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds: TOT, dg: TOT},
     avisos: []
   },
           {
@@ -734,6 +1084,34 @@ const ESPAIS = [
     disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds: TOTS, dg:["mati", "tarda"] },
     avisos: []
   },
+      {
+    id: "municipal-guineueta",
+    nom: "Complex Esportiu Municipal Guineueta",
+    tipologia: "poliesportiva",
+    districte: "Nou Barris",
+    barri: "La Guineueta",
+    adreca: "Carrer del Castor, 1-9 (també referenciat com a núm. 7), 08042 Barcelon",
+    descripcio: "Compta amb una pista poliesportiva semicoberta (amb coberta superior i graderies) estrenada el 2021, habilitada per a esports de sala com bàsquet, futbol sala i patinatge artístic.",
+    fotos: ["img/CEMLaGuineuetaPista.png"],
+    manteniment: "bo",
+    acces: "Compta amb entrada accessible per a cadires de rodes i obre tots els dies de la setmana per als entrenaments i partits del club, així com per al lloguer d'espais amb reserva prèvia. Horaris de dilluns a diumenge de 08:00 a 23:00.",
+    disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds: TOTS, dg: TOTS },
+    avisos: []
+  },
+      {
+    id: "can-baro",
+    nom: "Pista Poliesportiva Municipal Can Baró",
+    tipologia: "poliesportiva",
+    districte: "Horta-Guinardó",
+    barri: "Can Baró",
+    adreca: "Carrer de Tenerife, 30-42, 08024 Barcelona.",
+    descripcio: "És una instal·lació esportiva pública a l'aire lliure que combina franges d'accés lliure per al veïnat amb horaris de reserva i lloguer per a entitats o particulars. Disposa d'una pista poliesportiva descoberta equipada amb 4 cistelles de bàsquet i 2 porteries de futbol sala / handbol, il·luminació artificial i 2 vestidors amb dutxes i lavabos.",
+    fotos: ["img/MunicipalCanBaro.png"],
+    manteniment: "bo",
+    acces: " L'estacionament als carrers de Can Baró és molt limitat i el barri presenta desnivells importants. L'opció més accessible per arribar-hi és l'autobús de barri o urbà o el metro. Horaris escolars i d'accés lliure de dilluns a divendres de 09:00 a 17:00, dissabtes de 09:00 a 10:00 i de 21:00 a 22:30 i diumenges de 09:00 a 22:30. Els horaris de lloguer i activitat reservada són de dilluns a divendres de 17:00 a 22:30 i dissabtes de 10:00 a 21:00.",
+    disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds: TOT, dg: TOT},
+    avisos: []
+  },
          {
     id: "municipal-les-corts",
     nom: "Centre Esportiu Municipal Les Corts · Pistes Poliesportives",
@@ -776,6 +1154,20 @@ const ESPAIS = [
     disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds:["mati", "tarda"], dg:["mati", "tarda"] },
     avisos: []
   },
+                {
+    id: "pista-joan-miro",
+    nom: "Pistes Poliesportives Municipals Parc Joan Miró",
+    tipologia: "poliesportiva",
+    districte: "Eixample",
+    barri: "La Nova Esquerra de l'Eixample",
+    adreca: "Carrer d'Aragó, 2, 08015 Barcelona.",
+    descripcio: "Disposa de 2 pistes de fútbol sala i una de bàsquet a l'aire lliure amb tancament perimetral, il·luminació artificial, vestidors i lavabos, perfecte pels més petits i joves que volen passar uan gran estona amb amics.",
+    fotos: ["img/PistaJoanMiro.png"],
+    manteniment: "bo",
+    acces: "Compten amb entrada accessible per a cadires de rodes i combinen el lloguer d'hores amb reserva prèvia entre setmana i l'accés obert durant els caps de setmana",
+    disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds: TOTS, dg: TOTS },
+    avisos: []
+  },
             {
     id: "municipal-vall-dhebron",
     nom: "Centre Municipal Esportiu Olímpics Vall d'Hèbron · Pavelló",
@@ -788,6 +1180,34 @@ const ESPAIS = [
     manteniment: "bo",
     acces: "És totalment accessible per a persones amb discapacitat física; amb aparcament accesible per cadires de rodes. Obre tots els dies de la setmana amb horaris de dilluns a divendres de 7:00 a 22:30, dissabtes de 9:00 a 20:00 i diumenges i festius de 9:00 a 15:00.",
     disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds:["mati", "tarda"], dg:["mati", "tarda"] },
+    avisos: []
+  },
+            {
+    id: "campillo-virgen",
+    nom: "Espai Esportiu del Campillo de la Virgen",
+    tipologia: "poliesportiva",
+    districte: "Nou Barris",
+    barri: "Torre Baró",
+    adreca: "Passatge del Brull, 8 (també amb accés pel Carrer del Brull, 4 i Carrer de Vilatorta), 08033 Barcelona.",
+    descripcio: "Disposa d'una pista reglamentària de futbol sala i bàsquet de formigó amb coberta metàl·lica superior (pèrgola oberta als laterals amb xarxes de niló de protecció), graderies integrades i il·luminació. (Nota: tot i tenir coberta superior i estar registrada a la FCF com a Pista Coberta Municipal, és una instal·lació oberta al parc i no un pavelló tancat convencional).",
+    fotos: ["img/PistaCampilloVirgen1.png" , "PistaCampilloVirgen2.png"],
+    manteniment: "bo",
+    acces: "És un equipament públic a l'aire lliure d'accés lliure i gratuït que compta amb entrada accessible per a cadires de rodes i servei de dinamització esportiva i comunitària.",
+    disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds: TOTS, dg: TOTS },
+    avisos: []
+  },
+            {
+    id: "aristides-maillol",
+    nom: "Complex Esportiu Municipal Arístides Maillol · Pavelló",
+    tipologia: "poliesportiva",
+    districte: "Les Corts",
+    barri: "La Maternitat i Sant Ramon",
+    adreca: "Carrer de Martí i Franquès, 19-21 (toca amb el Carrer d'Arístides Maillol), 08028 Barcelona.",
+    descripcio: "Compte amb una pista doble poliesportiva coberta (amb coberta superior però oberta als laterals, de formigó arrebossat, 968 m²) equipada i marcada per a futbol sala i bàsquet.",
+    fotos: ["img/MunicipalAristidesMaillol.png"],
+    manteniment: "bo",
+    acces: "Compta amb entrada accessible per a cadires de rodes i aparcament adaptat, i obre tots els dies de la setmana en horari de tarda entre setmana i jornada completa els caps de setmana.",
+    disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds: TOT, dg: TOT},
     avisos: []
   },
           {
@@ -806,6 +1226,48 @@ const ESPAIS = [
   },
 
   // ================= FUTBOL 7 I 11 =================
+    {
+    id: "aristides-maillol",
+    nom: "Complex Esportiu Municipal Arístides Maillol · Fútbol 7 i 11",
+    tipologia: "futbol",
+    districte: "Les Corts",
+    barri: "La Maternitat i Sant Ramon",
+    adreca: "Carrer de Martí i Franquès, 19-21 (toca amb el Carrer d'Arístides Maillol), 08028 Barcelona.",
+    descripcio: "Compte amb una pista doble poliesportiva coberta (amb coberta superior però oberta als laterals, de formigó arrebossat, 968 m²) equipada i marcada per a futbol sala i bàsquet.",
+    fotos: ["img/MunicipalAristidesMaillolFutbol.png"],
+    manteniment: "bo",
+    acces: "Compta amb entrada accessible per a cadires de rodes i aparcament adaptat, i obre tots els dies de la setmana en horari de tarda entre setmana i jornada completa els caps de setmana.",
+    disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds: TOT, dg: TOT},
+    avisos: []
+  },
+      {
+    id: "futbol-vallvidriera",
+    nom: "Camp Municipal de Fútbol Vallvidriera",
+    tipologia: "futbol",
+    districte: "Sarrià-Sant Gervasi",
+    barri: "Vallvidriera, el Tibidadbo i Les Planes",
+    adreca: "Carrer d'Elisa Moragas i Badia, 35-37, 08017 Barcelona.",
+    descripcio: "És un equipament esportiu públic a l'aire lliure envoltat de natura a Collserola dedicat exclusivament al futbol. Disposa d'un camp de futbol de gespa artificial a l'aire lliure habilitat per a entrenaments, partits oficials, lligues socials i lloguers puntuals de futbol 11 i futbol 7, amb il·luminació artificial, vestidors i serveis complementaris del recinte.",
+    fotos: ["img/FutbolVallvidriera.png"],
+    manteniment: "bo",
+    acces: "Compta amb entrada accessible per a cadires de rodes i obre de dilluns a divendres a partir de la tarda i en jornada completa els caps de setmana.",
+    disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds: TOT, dg: TOT},
+    avisos: []
+  },
+      {
+    id: "municipal-guineueta",
+    nom: "Complex Esportiu Municipal Guineueta",
+    tipologia: "futbol",
+    districte: "Nou Barris",
+    barri: "La Guineueta",
+    adreca: "Carrer del Castor, 1-9 (també referenciat com a núm. 7), 08042 Barcelon",
+    descripcio: "Disposa d'un camp de futbol de gespa artificial reglamentari a l'aire lliure homologat per a futbol 11 i divisible transversalment en camps de futbol 7, amb graderia a peu de camp i marcador electrònic.",
+    fotos: ["img/CEMLaGuineuetaFutbol.png"],
+    manteniment: "bo",
+    acces: "Compta amb entrada accessible per a cadires de rodes i obre tots els dies de la setmana per als entrenaments i partits del club, així com per al lloguer d'espais amb reserva prèvia. Horaris de dilluns a diumenge de 08:00 a 23:00.",
+    disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds: TOTS, dg: TOTS },
+    avisos: []
+  },
 {
     id: "municipal-can-caralleu",
     nom: "Centre Esportiu Municipal Can Caralleu · Pista Futbol 7 i 11",
@@ -818,6 +1280,20 @@ const ESPAIS = [
     manteniment: "bo",
     acces: "És accessible per a persones amb mobilitat reduïda i els Horaris són: de dilluns a divendres de 6:45 a 22:30, dissabtes de 8:00 a 20:30 i diumenges i festius de 8:30 a 15:30. Cal fer reserva prèvia al web per a activitats dirigides, fitness o ciclisme indoor i lloguers d'espais, i l'edat mínima requerida és de 15 anys per activitats fitness, de ciclisme i indoor, 12 anys per a piscina lliure (menors acompanyats) i 16 anys per hidromassatge i saunes.",
     disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds: TOTS, dg:["mati", "tarda"] },
+    avisos: []
+  },
+          {
+    id: "fort-pienc",
+    nom: "Complex Esportiu Municipal Fort Pienc",
+    tipologia: "futbol",
+    districte: "Eixample",
+    barri: "El Fort Pienc",
+    adreca: "Carrer de la Marina, 111-115, 08018 Barcelona.",
+    descripcio: "Disposa d'un camp gran de gespa artificial homologat per a futbol 11 i divisible transversalment en 2 camps de futbol 7 (a més d'un espai annex de futbol 5), amb gradería descoberta i il·luminació artificial.",
+    fotos: ["img/ComplexFortPiencFutbol1.png" , "img/ComplexFortPiencFutbol2"],
+    manteniment: "bo",
+    acces: "L'equipament no disposa d'aparcament propi adaptat per a cadires de rodes i l'estacionament a la zona del Carrer de la Marina és complicat en hores punta o caps de setmana. No disposa de servei de bar ni cafeteria interior. Els horaris son de dilluns a diumenge de 08:00 a 23:00",
+    disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds: TOTS, dg: TOTS },
     avisos: []
   },
               {
@@ -847,8 +1323,92 @@ const ESPAIS = [
     acces: "És totalment accessible per a persones amb discapacitat física i intel·lectual. Disposa d'entrada accessible per a cadires de rodes i aparcament gratuït dins del recinte i compta amb escoles esportives especialitzades (amb fins a 15 modalitats per a persones amb discapacitat intel·lectual) i activitats aquàtiques adaptades. Horaris: de dilluns a divendres de 07:00 a 23:00, dissabtes de 08:00 a 20:00 i diumenges i festius de 09:00 a 13:30.",
     disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds: ["mati", "tarda"], dg:["mati"] },
     avisos: []
+  },         
+   {
+    id: "escola-industrial",
+    nom: "Instal·lacions Esportives de l'Escola Industrial · Fútbol 7 i 11",
+    tipologia: "futbol",
+    districte: "Eixample",
+    barri: "La Nova Esquerra de l'Eixample",
+    adreca: " Carrer de Viladomat, 262, 08029 Barcelona.",
+    descripcio: "Compte amb un camp de futbol de gespa artificial a l'aire lliure (on juguen clubs com el Catalonia UB o la Penya Anguera), apte per a futbol 11 i divisible en camps de futbol 7.",
+    fotos: ["img/EscolaIndustrialFutbol.png"],
+    manteniment: "bo",
+    acces: "Compte amb entrada accessible per a cadires de rodes i obren tots els dies de la setmana en un ampli horari; de dilluns a divendres de 08:00 a 00:00, dissabtes de 08:00 a 22:00 i diumenges i festius de 08:00 a 20:00.",
+    disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds: TOT, dg:["mati" , "tarda"] },
+    avisos: []
   },
-            {
+     {
+    id: "velodrom-horta",
+    nom: "Velòdrom Municipal d'Horta",
+    tipologia: "futbol",
+    districte: "Horta-Guinardó",
+    barri: "Horta",
+    adreca: "Passeig de la Vall d'Hebron, 185-201 (també indicat com a Passeig dels Castanyers, 16), 08035 Barcelona",
+    descripcio: "Construït per als Jocs Olímpics de 1992 i renovat amb nous espais esportius, disposa de 2 camps de gespa artificial a l'aire lliure (orientats a futbol 7 i futbol 5, situats a l'espai interior i annexos del complex) on es juguen lligues amateurs i lloguers.",
+    fotos: ["img/VelodromHortaFutbol1.png" , "img/VelodromHortaFutbol2"],
+    manteniment: "bo",
+    acces: "Compta amb entrada accessible, ampli aparcament gratuït a peu de recinte i obre tots els dies de la setmana per a ciclisme en pista, lloguer de camps de futbol i activitats dirigides. Horaris de dilluns a divendres de 09:00 a 23:00, dissabtes de 08:00 a 20:00 i diumenges i festius de 08:00 a 15:00",
+    disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds: ["mati", "tarda"], dg:["mati" , "tarda"] },
+    avisos: []
+  },
+       {
+    id: "municipal-sant-genis",
+    nom: "Camp Municipal de Fútbol Sant Genís - Institut Vall d'Hebron",
+    tipologia: "futbol",
+    districte: "Horta-Guinardó",
+    barri: "Sant Genís dels Agudells",
+    adreca: "Carrer de Samària, 12 (també situat al tram núm. 9-19), 08035 Barcelona",
+    descripcio: "Disposa d'un camp de futbol de gespa artificial a l'aire lliure (reformat i estrenat el 2016/2017 mitjançant un conveni entre l'Ajuntament i l'Institut Vall d'Hebron), homologat per a futbol 11 i divisible transversalment en camps de futbol 7. Compta amb il·luminació artificial, graderia, vestidors i servei de bar.",
+    fotos: ["img/FutbolSantGenis.png"],
+    manteniment: "bo",
+    acces: "Compta amb entrada i aparcament accessibles per a cadires de rodes i funciona en horari lectiu per a l'institut veí, a les tardes per a entrenaments del club i els caps de setmana per a competicions.",
+    disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds: TOTS, dg: TOTS },
+    avisos: []
+  },
+        {
+    id: "municipal-canyelles",
+    nom: "Camp Municipal de Fútbol Canyelles",
+    tipologia: "futbol",
+    districte: "Horta-Guinardó",
+    barri: "Horta",
+    adreca: "Carretera Alta de les Roquetes, 55-63, 08035 Barcelona.",
+    descripcio: " Disposa d'un camp de futbol de gespa artificial a l'aire lliure homologat per a partits de futbol 11 i divisible transversalment en camps de futbol 7, amb graderia per a espectadors, marcador electrònic, il·luminació artificial i vestidors.",
+    fotos: ["img/FutbolCanyelles.png"],
+    manteniment: "bo",
+    acces: "Compta amb entrada accessible per a cadires de rodes i funciona principalment mitjançant l'activitat formativa i federada del club, lligues privades i lloguer d'hores de camp.",
+    disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds: TOTS, dg: TOTS },
+    avisos: []
+  },
+         {
+    id: "municipal-ciutat-meridiana",
+    nom: "Camp Municipal de Fútbol Ciutat Meridiana - Torrent del Bosc",
+    tipologia: "futbol",
+    districte: "Nou Barris",
+    barri: "Ciutat Meridiana",
+    adreca: "Avinguda dels Rasos de Peguera, 222-226 (també referenciat al tram 232-248), 08033 Barcelona.",
+    descripcio: "Disposa d'un camp de futbol de gespa artificial a l'aire lliure homologat per a partits de futbol 11 i divisible transversalment en camps de futbol 7, amb graderia per a espectadors, il·luminació artificial, vestidors i servei de bar.",
+    fotos: ["img/FutbolCiutatMeridiana.png"],
+    manteniment: "bo",
+    acces: "És un equipament públic de gestió comunitària que centra la seva disponibilitat en els entrenaments de tarda i els partits de competició de cap de setmana del club gestor.",
+    disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds: TOTS, dg: TOTS },
+    avisos: []
+  },
+           {
+    id: "municipal-turo-peira",
+    nom: "Camp Municipal de Fútbol Turó de la Peira",
+    tipologia: "futbol",
+    districte: "Nou Barris",
+    barri: "El Turó de la Peira",
+    adreca: "Carrer de Beret, 5, 08031 Barcelona.",
+    descripcio: "Disposa d'un camp de futbol de gespa artificial a l'aire lliure (renovat recentment amb gespa d'última generació) homologat per a partits de futbol 11 i divisible transversalment en camps de futbol 7. Compta amb graderia per a uns 200 espectadors, il·luminació artificial i vestidors renovat.",
+    fotos: ["img/TuroDeLaPeira.png"],
+    manteniment: "bo",
+    acces: "Compta amb entrada adaptada sense escales (tot i que no té aparcament accessible propi) i centra la seva disponibilitat en els entrenaments i competicions del club gestor, amb horari general d'obertura entre setmana i jornada de partits els caps de setmana",
+    disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds: TOTS, dg: TOTS },
+    avisos: []
+  },
+    {
     id: "futbol-parc-catalana",
     nom: "Camp Municipal de Fútbol Parc de la Catalana",
     tipologia: "futbol",
@@ -862,6 +1422,34 @@ const ESPAIS = [
     disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds: ["mati", "tarda"], dg:["mati"] },
     avisos: []
   },  
+              {
+    id: "la-satalia",
+    nom: "Camp Municipal de Fútbol La Satalia",
+    tipologia: "futbol",
+    districte: "Sants-Montjuïc",
+    barri: "El Poble Sec",
+    adreca: "Carrer de Margarit, 67, 08004 Barcelona (també té accés pel Passeig de l'Exposició).",
+    descripcio: "És un equipament esportiu públic a l'aire lliure dedicat exclusivament a la pràctica del futbol, conegut també per les seves vistes panoràmiques de la ciutat. Compte amb dos camps independents de gespa artificial d'última generació a l'aire lliure: un camp gran de futbol 11 (divisible transversalment en camps de futbol 7) amb graderia per a espectadors i il·luminació artificial, i un camp annex específic de futbol 7.",
+    fotos: ["img/FutbolLaSatalia.png" , "img/FutbolLaSatalia2"],
+    manteniment: "bo",
+    acces: "Compta amb entrada accessible per a cadires de rodes, però no disposa d'aparcament adaptat propi; obre per a entrenaments, competicions de clubs i lloguer de camps prèvia reserva.",
+    disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds: ["mati", "tarda"], dg:["mati"] },
+    avisos: []
+  },
+                {
+    id: "futbol-iberia",
+    nom: "Camp Municipal de Fútbol Ibèria",
+    tipologia: "futbol",
+    districte: "Sants-Montjuïc",
+    barri: "La Marina de Port",
+    adreca: "Carrer de la Mare de Déu de Port, 205 (també indicat com a núm. 205–209), 08038 Barcelona.",
+    descripcio: "Disposa d'un camp de futbol de gespa artificial a l'aire lliure (100 x 65 m) homologat per a futbol 11 i divisible transversalment a camps de futbol 7. El recinte compta amb gradería nova renovada recentment, il·luminació artificial, mòdul de vestuaris i lavabos per al públic.",
+    fotos: ["img/FutbolIberia.png"],
+    manteniment: "bo",
+    acces: "Compte amb entrada accessible per a cadires de rodes i funciona principalment sota el calendari d'entrenaments, competicions de clubs i lloguer d'hores prèvia reserva.",
+    disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds: TOTS, dg: TOTS},
+    avisos: []
+  },
   // ================= VÒLEI PLATJA =================
         {
     id: "espai-mar-barceloneta",
@@ -893,6 +1481,48 @@ const ESPAIS = [
     // Dl-dv 7-23 h · ds 8.30-21 h · dg 9-16 h
     disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds: TOTS, dg: ["mati", "tarda"] },
     avisos: ["Horaris especials en festius o dates assenyalades."]
+  },
+      {
+    id: "can-baro",
+    nom: "Pista Poliesportiva Municipal Can Baró",
+    tipologia: "handbol",
+    districte: "Horta-Guinardó",
+    barri: "Can Baró",
+    adreca: "Carrer de Tenerife, 30-42, 08024 Barcelona.",
+    descripcio: "És una instal·lació esportiva pública a l'aire lliure que combina franges d'accés lliure per al veïnat amb horaris de reserva i lloguer per a entitats o particulars. Disposa d'una pista poliesportiva descoberta equipada amb 4 cistelles de bàsquet i 2 porteries de futbol sala / handbol, il·luminació artificial i 2 vestidors amb dutxes i lavabos.",
+    fotos: ["img/MunicipalCanBaro.png"],
+    manteniment: "bo",
+    acces: " L'estacionament als carrers de Can Baró és molt limitat i el barri presenta desnivells importants. L'opció més accessible per arribar-hi és l'autobús de barri o urbà o el metro. Horaris escolars i d'accés lliure de dilluns a divendres de 09:00 a 17:00, dissabtes de 09:00 a 10:00 i de 21:00 a 22:30 i diumenges de 09:00 a 22:30. Els horaris de lloguer i activitat reservada són de dilluns a divendres de 17:00 a 22:30 i dissabtes de 10:00 a 21:00.",
+    disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds: TOT, dg: TOT},
+    avisos: []
+  },
+  {
+    id: "virrei-amat",
+    nom: "Pavelló Poliesportiu Municipal Virrei Amat - Ramon Aldrufeu",
+    tipologia: "handbol",
+    districte: "Nou Barris",
+    barri: "Vilapicina i la Torre Llobeta",
+    adreca: "Carrer de Joan Alcover, 6, 08031 Barcelona.",
+    descripcio: "Disposa d'un pavelló poliesportiu cobert amb pista central de parquet (on entrenen i competeixen els equips del SESE, un club referent de bàsquet a Barcelona), graderia i vestidors reformats.",
+    fotos: ["img/PavelloVirreiAmat.png" , "img/PavelloVirreiAmat2.png"],
+    manteniment: "bo",
+    acces: "Compta amb entrada a peu pla des del carrer i centra la seva disponibilitat en els entrenaments, campus i competicions de bàsquet del club gestor, així com en el lloguer d'hores de pista i l'ús del seu rocòdrom interior. Horaris de dilluns a divendres de 17:00 a 23:00 (franges matinals reservades per a escoles) i dissabtes i diumenges obert durant tota la jornada.",
+    disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds: TOTS, dg: TOTS },
+    avisos: []
+  },
+  {
+    id: "la-sagi",
+    nom: "Pavelló Poliesportiu La Sagi",
+    tipologia: "handbol",
+    districte: "Sants-Montjuïc",
+    barri: "Sants-Badal",
+    adreca: "Carrer de Roger, 52, 08028 Barcelona.",
+    descripcio: "Disposa d'un pavelló cobert de parquet dividit en dues pistes transversals (amb capacitat per a uns 250 esportistes i graderia de fusta per a 130 espectadors), vestidors i espais de servei. Hi consten activitats i marcatges per a bàsquet, handbol, voleibol, futbol sala i gimnàstica.",
+    fotos: ["img/FutbolLaSagi.png" , "img/PavelloLaSagi2"],
+    manteniment: "bo",
+    acces: "Compta amb entrada accessible per a cadires de rodes i obre tots els dies de la setmana en franges horàries definides per a activitats dirigides, escoles i entitats esportives. Horaris: de dilluns a divendres 09:30 a 11:30 i de 16:00 a 23:00, dissabtes de 16:00 a 22:00 i diumenges i festius de 09:00 a 14:00.",
+    disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds: TOTS, dg: ["mati"]},
+    avisos: []
   },
                 {
     id: "pista-drassanes",
@@ -936,6 +1566,20 @@ const ESPAIS = [
     disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds:["mati", "tarda"], dg:["mati"] },
     avisos: []
   },
+      {
+    id: "la-marina",
+    nom: "Pavelló Poliesportiu La Marina",
+    tipologia: "handbol",
+    districte: "Sants-Montjuïc",
+    barri: "La Marina de Barri",
+    adreca: "Carrer de l'Energia, 21-35 (també amb accés principal pel Carrer del Coure, 5), 08038 Barcelona.",
+    descripcio: "Inaugurat el 2016 com a pavelló polivalent actualment està en procés d'ampliació per incorporar un edifici annex amb piscina coberta i sales de fitness.",
+    fotos: ["img/FutbolLaMarina.png"],
+    manteniment: "bo",
+    acces: "Compta amb entrada accessible per a cadires de rodes i funciona mitjançant l'activitat de clubs, escoles i lloguer d'hores, tot i que el seu funcionament es troba condicionat per les obres d'ampliació per transformar-lo en Centre Esportiu Municipal (CEM). Els horaris son de dilluns a divendres de 16:30 a 23:30 i dissabtes i diumenges obert en funció del calendari de competicions i partits programats.",
+    disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds: TOTS, dg: TOT},
+    avisos: []
+  },
           {
     id: "aiguajoc-borrell",
     nom: "Centre Esportiu Municipal Aiguajoc Borrell · Pavelló",
@@ -967,7 +1611,7 @@ const ESPAIS = [
      {
     id: "municipal-sagrada-familia",
     nom: "Centre Esportiu Municipal Sagrada Família · Pavelló",
-    tipologia: "voleibol",
+    tipologia: "handbol",
     districte: "Eixample",
     barri: "La Sagrada Família",
     adreca: "Carrer de Cartagena, 231-239 (08013 Barcelona)",
@@ -977,6 +1621,20 @@ const ESPAIS = [
     acces: " Compta amb accés adaptat per a persones amb discapacitat física i accés en cadira de rodes. Horaris: de dilluns a divendres de 7:00 a 23:00, dissabtes de 8:30 a 20:30 i diumenges i festius de 9:00 a 15:30.",
     disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds: TOTS, dg:["mati", "tarda"] },
     avisos: ["En horaris d'estiu consultar la seva web, per variació d'horaris."]
+  },
+            {
+    id: "aristides-maillol",
+    nom: "Complex Esportiu Municipal Arístides Maillol · Pavelló",
+    tipologia: "handbol",
+    districte: "Les Corts",
+    barri: "La Maternitat i Sant Ramon",
+    adreca: "Carrer de Martí i Franquès, 19-21 (toca amb el Carrer d'Arístides Maillol), 08028 Barcelona.",
+    descripcio: "Compte amb una pista doble poliesportiva coberta (amb coberta superior però oberta als laterals, de formigó arrebossat, 968 m²) equipada i marcada per a futbol sala i bàsquet.",
+    fotos: ["img/MunicipalAristidesMaillol.png"],
+    manteniment: "bo",
+    acces: "Compta amb entrada accessible per a cadires de rodes i aparcament adaptat, i obre tots els dies de la setmana en horari de tarda entre setmana i jornada completa els caps de setmana.",
+    disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds: TOT, dg: TOT},
+    avisos: []
   },
       {
     id: "municipal-la-bordeta",
@@ -1065,6 +1723,77 @@ const ESPAIS = [
     disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds: TOTS, dg: ["mati", "tarda"] },
     avisos: ["Horaris especials en festius o dates assenyalades."]
   },
+  {
+    id: "la-sagi",
+    nom: "Pavelló Poliesportiu La Sagi",
+    tipologia: "pavello",
+    districte: "Sants-Montjuïc",
+    barri: "Sants-Badal",
+    adreca: "Carrer de Roger, 52, 08028 Barcelona.",
+    descripcio: "Disposa d'un pavelló cobert de parquet dividit en dues pistes transversals (amb capacitat per a uns 250 esportistes i graderia de fusta per a 130 espectadors), vestidors i espais de servei. Hi consten activitats i marcatges per a bàsquet, handbol, voleibol, futbol sala i gimnàstica.",
+    fotos: ["img/FutbolLaSagi.png" , "img/PavelloLaSagi2"],
+    manteniment: "bo",
+    acces: "Compta amb entrada accessible per a cadires de rodes i obre tots els dies de la setmana en franges horàries definides per a activitats dirigides, escoles i entitats esportives. Horaris: de dilluns a divendres 09:30 a 11:30 i de 16:00 a 23:00, dissabtes de 16:00 a 22:00 i diumenges i festius de 09:00 a 14:00.",
+    disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds: TOTS, dg: ["mati"]},
+    avisos: []
+  },
+          {
+    id: "valldaura",
+    nom: "Pavelló Poliesportiu Municipal Valldaura",
+    tipologia: "pavello",
+    districte: "Nou Barris",
+    barri: "La Prosperitat",
+    adreca: "Carrer de Baltasar Gracián, 9-15, 08016 Barcelona.",
+    descripcio: "És un pavelló poliesportiu cobert de barri orientat a l'ús escolar, de clubs (com el CB Nou Barris o l'AE Trinitat Unió Espai) i d'entitats esportives del districte.",
+    fotos: ["img/PavelloValldaura.png"],
+    manteniment: "bo",
+    acces: "Compta amb entrada accessible per a cadires de rodes i destina els matins feiners a l'ús escolar, mentre que les tardes i els caps de setmana s'obren a l'activitat de clubs, entitats del barri i lloguer d'hores. Horaris de dilluns a divendres fins les 20:30-23:00 (pels matins es cedeixen a entitats escolars) i dissabtes i diumenges de 09:00 a 20:00.",
+    disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds: ["mati", "tarda"], dg: ["mati", "tarda"] },
+    avisos: []
+  },
+    {
+    id: "la-marina",
+    nom: "Pavelló Poliesportiu La Marina",
+    tipologia: "pavello",
+    districte: "Sants-Montjuïc",
+    barri: "La Marina de Barri",
+    adreca: "Carrer de l'Energia, 21-35 (també amb accés principal pel Carrer del Coure, 5), 08038 Barcelona.",
+    descripcio: "Inaugurat el 2016 com a pavelló polivalent actualment està en procés d'ampliació per incorporar un edifici annex amb piscina coberta i sales de fitness.",
+    fotos: ["img/FutbolLaMarina.png"],
+    manteniment: "bo",
+    acces: "Compta amb entrada accessible per a cadires de rodes i funciona mitjançant l'activitat de clubs, escoles i lloguer d'hores, tot i que el seu funcionament es troba condicionat per les obres d'ampliació per transformar-lo en Centre Esportiu Municipal (CEM). Els horaris son de dilluns a divendres de 16:30 a 23:30 i dissabtes i diumenges obert en funció del calendari de competicions i partits programats.",
+    disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds: TOTS, dg: TOT},
+    avisos: []
+  },
+  {
+    id: "virrei-amat",
+    nom: "Pavelló Poliesportiu Municipal Virrei Amat - Ramon Aldrufeu",
+    tipologia: "pavello",
+    districte: "Nou Barris",
+    barri: "Vilapicina i la Torre Llobeta",
+    adreca: "Carrer de Joan Alcover, 6, 08031 Barcelona.",
+    descripcio: "Disposa d'un pavelló poliesportiu cobert amb pista central de parquet (on entrenen i competeixen els equips del SESE, un club referent de bàsquet a Barcelona), graderia i vestidors reformats.",
+    fotos: ["img/PavelloVirreiAmat.png" , "img/PavelloVirreiAmat2.png"],
+    manteniment: "bo",
+    acces: "Compta amb entrada a peu pla des del carrer i centra la seva disponibilitat en els entrenaments, campus i competicions de bàsquet del club gestor, així com en el lloguer d'hores de pista i l'ús del seu rocòdrom interior. Horaris de dilluns a divendres de 17:00 a 23:00 (franges matinals reservades per a escoles) i dissabtes i diumenges obert durant tota la jornada.",
+    disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds: TOTS, dg: TOTS },
+    avisos: []
+  },
+          {
+    id: "municipal-creueta-coll",
+    nom: "Pistes Poliesportives Municipals Creueta del Coll",
+    tipologia: "pavello",
+    districte: "Gràcia",
+    barri: "El Coll",
+    adreca: "Carrer de Castellterçol, 15, 08023 Barcelona.",
+    descripcio: "Gestionades per l'AEE Ins Montserrat són un equipament esportiu municipal que combina una pista interior de pavelló i una pista exterior coberta envoltada de natura.",
+    fotos: ["img/CreuetaDelCollPavello.png"],
+    manteniment: "bo",
+    acces: "Compten amb entrada i aparcament accessibles per a cadires de rodes i obren tots els dies de la setmana amb un ampli horari per a clubs, entitats i lloguer de pistes a particulars.",
+    disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds: TOT, dg: TOT},
+    avisos: []
+  },
+  
       {
     id: "municipal-parc-ciutadella",
     nom: "Centre Esportiu Municipal Parc de la Ciutadella · Pavelló",
@@ -1077,6 +1806,20 @@ const ESPAIS = [
     manteniment: "bo",
     acces: "Compta amb entrada accessible, lavabos adaptats i seients accessibles per a persones amb discapacitat física. Accessible per a persones amb mobilitat reduïda i obre de dilluns a divendres de 7:00 a 23:00, els dissabtes de 8:00 a 20:00 i els diumenges i festius de 8:00 a 15:00. ",
     disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds:["mati", "tarda"], dg:["mati"] },
+    avisos: []
+  },
+          {
+    id: "municipal-creueta-coll",
+    nom: "Pistes Poliesportives Municipals Creueta del Coll",
+    tipologia: "poliesportiva",
+    districte: "Gràcia",
+    barri: "El Coll",
+    adreca: "Carrer de Castellterçol, 15, 08023 Barcelona.",
+    descripcio: "Gestionades per l'AEE Ins Montserrat són un equipament esportiu municipal que combina una pista interior de pavelló i una pista exterior coberta envoltada de natura.",
+    fotos: ["img/CreuetaDelCollPavello.png"],
+    manteniment: "bo",
+    acces: "Compten amb entrada i aparcament accessibles per a cadires de rodes i obren tots els dies de la setmana amb un ampli horari per a clubs, entitats i lloguer de pistes a particulars.",
+    disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds: TOT, dg: TOT},
     avisos: []
   },
       {
@@ -1205,6 +1948,20 @@ const ESPAIS = [
     disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds: ["mati", "tarda"], dg:["mati"] },
     avisos: []
   },
+          {
+    id: "aristides-maillol",
+    nom: "Complex Esportiu Municipal Arístides Maillol · Pavelló",
+    tipologia: "pavello",
+    districte: "Les Corts",
+    barri: "La Maternitat i Sant Ramon",
+    adreca: "Carrer de Martí i Franquès, 19-21 (toca amb el Carrer d'Arístides Maillol), 08028 Barcelona.",
+    descripcio: "Compte amb una pista doble poliesportiva coberta (amb coberta superior però oberta als laterals, de formigó arrebossat, 968 m²) equipada i marcada per a futbol sala i bàsquet.",
+    fotos: ["img/MunicipalAristidesMaillol.png"],
+    manteniment: "bo",
+    acces: "Compta amb entrada accessible per a cadires de rodes i aparcament adaptat, i obre tots els dies de la setmana en horari de tarda entre setmana i jornada completa els caps de setmana.",
+    disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds: TOT, dg: TOT},
+    avisos: []
+  },
   
   // ================= PISTES COBERTES =================
 
@@ -1264,6 +2021,20 @@ const ESPAIS = [
     manteniment: "bo",
     acces: "Entrada accessible per a cadira de rodes i connexió directa amb l'entorn de la platja de Sant Sebastià. També, disposa d'aparcament accessible per a cadira de rodes i lavabos adaptats. Horaris: de dilluns a divendres de 6:30 a 23:00, dissabtes de 7:00 a 23:00 i diumenges i festius de 8:00 a 17:00.",
     disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds:TOT, dg:["mati", "tarda"] },
+    avisos: []
+  },
+            {
+    id: "piscina-creueta-coll",
+    nom: "Llac-Piscina Municipal Creueta del Coll",
+    tipologia: "piscina-descoberta",
+    districte: "Gràcia",
+    barri: "El Coll",
+    adreca: "Passeig de la Mare de Déu del Coll, 77, 08023 Barcelona.",
+    descripcio: "Disposa d'un gran llac-piscina exterior a l'aire lliure de 2.100 m² (aforament per a 800 persones) dividit per una illeta central amb palmeres.",
+    fotos: ["img/PiscinaCreuetaDelColl.png"],
+    manteniment: "bo",
+    acces: "És totalment accessible per a persones amb discapacitat física i funciona exclusivament durant la temporada d'estiu (de principis de juny a principis de setembre), per la qual cosa actualment (al desembre) es troba tancat al bany.",
+    disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds: TOT, dg: TOT},
     avisos: []
   },
         {
@@ -1390,6 +2161,20 @@ const ESPAIS = [
     manteniment: "bo",
     acces: "És accessible per a persones amb discapacitat física i disposa d'entrada accessible per a cadira de rodes, i la piscina exterior disposa d'accés a peu pla després de la seva renovació. Horaris: de dilluns a divendres de 7:00 a 23:00, dissabtes de 7:00 a 21:30 i diumenges i festius de 7:00 a 15:00.",
     disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds: TOTS, dg:["mati", "tarda"] },
+    avisos: []
+  },
+  {
+    id: "escola-industrial",
+    nom: "Instal·lacions Esportives de l'Escola Industrial · Piscina",
+    tipologia: "piscina-coberta",
+    districte: "Eixample",
+    barri: "La Nova Esquerra de l'Eixample",
+    adreca: " Carrer de Viladomat, 262, 08029 Barcelona.",
+    descripcio: "Just al costat del camp de futbol 7 i 11 es troben les Piscines Sant Jordi, gestionades per la Federació Catalana de Natació.",
+    fotos: ["img/EscolaIndustrialPiscina.png"],
+    manteniment: "bo",
+    acces: "Compte amb entrada accessible per a cadires de rodes i obren tots els dies de la setmana en un ampli horari; de dilluns a divendres de 08:00 a 00:00, dissabtes de 08:00 a 22:00 i diumenges i festius de 08:00 a 20:00.",
+    disponibilitat: { dl: TOTS, dm: TOTS, dx: TOTS, dj: TOTS, dv: TOTS, ds: TOT, dg:["mati" , "tarda"] },
     avisos: []
   },
         {
