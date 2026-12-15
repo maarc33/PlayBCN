@@ -30,6 +30,10 @@
       <p>Has detectat un desperfecte o tens una proposta de millora en un espai esportiu? Omple el formulari i indica de quin espai es tracta.</p> <!-- Explicació -->
       <p class="nota">Nota: aquesta versió és acadèmica. Les dades no s'envien enlloc: només es mostra un resum a la mateixa pàgina.</p> <!-- Avís de demostració -->
 
+      <!-- Disposició en dues columnes: formulari i resum a l'esquerra, imatge a la dreta (en mòbil, una sota l'altra) -->
+      <div class="contacte-disposicio">
+      <div class="contacte-formulari">
+
       <!-- ========== FORMULARI (adaptat de la Part 1) ========== -->
       <form id="formulari" class="formulari" novalidate> <!-- novalidate: la validació la fa el nostre JavaScript, no el navegador -->
 
@@ -117,6 +121,16 @@
 
       <!-- ========== RESUM DE LA INCIDÈNCIA ========== -->
       <section id="resum" class="resum" hidden aria-live="polite"></section> <!-- JS hi mostrarà el resum; hidden = amagada de moment; aria-live avisa els lectors de pantalla -->
+
+      </div> <!-- fi de .contacte-formulari -->
+
+      <!-- ========== IMATGE LATERAL ========== -->
+      <figure class="contacte-imatge">
+        <img src="../img/JardinsClotildeCerda.png" alt="Un nen juga a ping-pong en una pista del barri, amb murals pintats al fons" loading="lazy">
+        <figcaption>Jardins de Clotilde Cerdà (Eixample). Entre tots mantenim els espais en bon estat.</figcaption>
+      </figure>
+
+      </div> <!-- fi de .contacte-disposicio -->
 
     </section>
   </main>
