@@ -56,24 +56,21 @@ Cada tipologia esportiva té un color propi:
 | Pistes de vòlei platja | 🩵 Turquesa | `#20C5A8` |
 | Pistes d'handbol | 🟣 Lila | `#9B7EDE` |
 | Pavellons poliesportius | 🔷 Blau fosc | `#1E3A8A` |
-| Pistes esportives cobertes | ⚪ Gris | `#868E96` |
 | Piscines cobertes | 🩵 Blau cel | `#7CC6F2` |
 | Pistes de tennis | 🟩 Verd fosc | `#1F6F3A` |
 | Pistes de pàdel | 🩷 Magenta | `#B5179E` |
-| Pistes de petanca | 🟤 Marró | `#8D5524` |
 | Frontons | 🟨 Groc daurat | `#D4A017` |
 | Àrees de cal·listènia | 💗 Fúcsia | `#F72585` |
 | Pistes i espais d'atletisme | 🟥 Vermell fosc | `#9B1C1C` |
-| Skateparks | 🟪 Violeta | `#6D28D9` |
 | Piscines descobertes | 🔵 Blau marí | `#0077B6` |
 | Espais de vela i activitats nàutiques | 🩵 Cian | `#00B8D9` |
 | Zones de salts i llançaments | 🟢 Verd llima | `#A3E635` |
 
-*Nota: la paleta cromàtica i els codis HEX són una proposta inicial i es podran ajustar durant el desenvolupament de la interfície.*
+*Nota: la paleta cromàtica és la que fa servir la web (`js/dades.js`). Les tipologies de pistes esportives cobertes, petanca i skateparks (colors `#868E96`, `#8D5524` i `#6D28D9`) s'han deixat fora de moment perquè encara no tenen cap espai al catàleg; es poden afegir tornant-les a posar a `TIPOLOGIES`.*
 
 ## 🏟️ 4. Tipologies d'espais esportius incloses
 
-El projecte contempla inicialment les següents 20 tipologies d'espais esportius públics i d'accés lliure:
+El projecte contempla inicialment les següents 17 tipologies d'espais esportius públics i d'accés lliure:
 
 **⚽ Esports col·lectius i pistes poliesportives**
 - Pistes de bàsquet.
@@ -86,19 +83,16 @@ El projecte contempla inicialment les següents 20 tipologies d'espais esportius
 
 **🏢 Instal·lacions esportives cobertes**
 - Pavellons poliesportius.
-- Pistes esportives cobertes.
 - Piscines cobertes.
 
 **🎾 Esports individuals i de raqueta**
 - Pistes de tennis.
 - Pistes de pàdel.
-- Pistes de petanca.
 - Frontons.
 
 **🛹 Activitat física i esport urbà**
 - Àrees de cal·listènia.
 - Pistes i espais d'atletisme.
-- Skateparks.
 
 **🏊 Instal·lacions aquàtiques i especialitzades**
 - Piscines descobertes.
@@ -202,21 +196,21 @@ El projecte es divideix en quatre parts:
 Notes sobre la web (parts 3 i 4):
 
 - Les imatges són pròpies o amb llicència lliure, i se n'indica la font.
-- A la versió HTML/CSS/JS, els espais es guarden com a **dades fictícies** dins d'un array de JavaScript, i els filtres i el cercador manipulen el DOM amb esdeveniments.
+- A la versió HTML/CSS/JS, els **208 espais** es guarden dins d'un array de JavaScript (`js/dades.js`): les adreces, els barris i les descripcions són reals, mentre que la disponibilitat, l'estat de manteniment i els avisos són orientatius i de demostració. Els filtres, el cercador, la fitxa i el formulari manipulen el DOM amb esdeveniments.
 - El disseny és *responsive* (adaptat a pantalles petites) i cuida l'accessibilitat bàsica (etiquetes als formularis, text alternatiu a les imatges i contrast suficient).
 
 ## 🚀 9. Estat del projecte
 
-**Última actualització:** 4 de desembre de 2026 (Lliurament 2). El projecte és una versió inicial en desenvolupament: continuarem treballant fins a la versió final.
+**Última actualització:** 16 de desembre de 2026 (versió funcional preparada per a la defensa).
 
-**Llegenda:** ✅ fet · 🔄 en curs · ⏳ pendent
+**Llegenda:** ✅ fet · 🔄 en revisió · ⏳ pendent
 
 | Part | Responsable | Estat | Què funciona | Què queda pendent |
 |---|---|---|---|---|
-| **1** · Formulari | Marc | ✅ | Formulari complet amb totes les validacions, mostra/amaga contrasenya, esborrar i resum sense contrasenyes | Revisió final i adaptació per reutilitzar-lo a la Part 4 |
-| **2** · Dades obertes | Pol | 🔄 | Càrrega del CSV, recompte total d'accidents (2.1) i dia de la setmana amb més accidents (2.2) | Exercicis 2.3, 2.4 i 2.5; provar-ho amb el CSV real de 2025 |
-| **3** · WordPress.com | Pau | 🔄 | Web publicada amb 4 pàgines (Inici, El projecte, Espais esportius, Contacte i incidències) i menú de navegació | Categories pròpies, entrades amb text i imatges, enllaços del peu de pàgina i confirmar pla i tema gratuïts |
-| **4** · Web HTML/CSS/JS | Marc | 🔄 | Pàgina d'inici (`index.html`) amb portada, menú *responsive* que s'obre i es tanca amb JavaScript, CSS propi i fitxer de dades dels espais amb els primers espais reals | Pàgines del catàleg, del projecte i de contacte; cercador, filtres i fitxa; formulari d'incidències; més espais i fotografies |
+| **1** · Formulari | Marc | ✅ | Formulari complet amb totes les validacions, mostra/amaga contrasenya, esborrar i resum sense contrasenyes | — |
+| **2** · Dades obertes | Pol | ✅ | Càrrega del CSV i exercicis 2.1 a 2.5: total d'accidents, dia amb més accidents, llista per districte (amb els sense districte), selector amb `eventListener` i estils propis | Millora menor: l'exercici 2.1 escriu l'any «2025» al text en lloc de llegir-lo de `#any` |
+| **3** · WordPress.com | Pau | ✅ | Web publicada amb 4 pàgines, menú amb submenú de categories, dues categories pròpies, tres entrades amb text i imatges i peu de pàgina amb enllaços | Confirmar al panell que el pla i el tema són gratuïts |
+| **4** · Web HTML/CSS/JS | Marc | ✅ | 4 pàgines (Inici, El projecte, Espais esportius, Contacte i incidències), menú *responsive*, catàleg de 208 espais amb cercador, filtres, carrusel i fitxa, i formulari d'incidències validat | Comprimir les imatges més pesades i afegir tipologies encara sense espais (vegeu l'apartat 10) |
 
 ### ✅ Part 1 · Formulari i validacions
 
@@ -230,46 +224,45 @@ Notes sobre la web (parts 3 i 4):
 - [x] Esborrar: restableix camps, seleccions i missatges
 - [x] Enviar: confirmació i resum de dades sense mostrar les contrasenyes
 - [x] Fitxers HTML, CSS i JS separats i comentats, sense expressions regulars
-- [ ] Adaptar-lo per a l'apartat d'incidències de la Part 4
+- [x] Adaptat per a l'apartat d'incidències de la Part 4 (la versió original es manté a part)
 
-### 🔄 Part 2 · Anàlisi de dades obertes
+### ✅ Part 2 · Anàlisi de dades obertes
 
 - [x] Fitxers inicials del professorat incorporats al repositori
-- [x] Càrrega del CSV (de moment només provat amb un CSV de prova; falta provar-ho amb el CSV oficial de 2025)
+- [x] Càrrega del CSV de 2025 (no inclòs al repositori)
 - [x] 2.1 Nombre total de registres d'accident
 - [x] 2.2 Dia de la setmana que concentra més accidents
-- [ ] 2.3 Accidents per districte (llista dinàmica, incloent-hi els sense districte)
-- [ ] 2.4 Selector de districte amb `eventListener`
-- [ ] 2.5 Estils CSS propis (mínim cinc regles; de moment n'hi ha dues)
-- [ ] Llegir l'any del camp `#any` a l'exercici 2.1 (ara està escrit a mà)
+- [x] 2.3 Accidents per districte (llista dinàmica, incloent-hi els sense districte, codi `-1`)
+- [x] 2.4 Selector de districte amb `eventListener` que mostra el total del districte triat
+- [x] 2.5 Estils CSS propis (sis regles a `css/estudiants.css`)
 
-**📦 Origen del codi de partida de la Part 2:** repositori del professorat, https://github.com/MarcEsteve/projecte-final-pai
+**📦 Origen del codi de partida de la Part 2:** repositori del professorat, https://github.com/MarcEsteve/projecte-final-pai (`index.html` i `js/script.js` sense modificar; els exercicis són a `js/estudiants.js`).
 
-### 🔄 Part 3 · WordPress.com
+### ✅ Part 3 · WordPress.com
 
 - [x] Lloc creat i publicat: https://playbcn1.wordpress.com/
 - [ ] Confirmar al panell que el pla i el tema són gratuïts
 - [x] Aspecte visual i títol personalitzats
 - [x] Quatre pàgines amb contingut (Inici, El projecte, Espais esportius, Contacte i incidències)
-- [ ] Almenys dues categories pròpies
-- [ ] Tres entrades amb text i imatges, assignades a categories
-- [x] Navegació funcional (menú)
-- [ ] Revisar els enllaços del peu de pàgina (ara porten a `#`)
+- [x] Dues categories pròpies («Esports gratuïts i col·lectius» i «Esport urbà i individual»)
+- [x] Tres entrades amb text i imatges, assignades a categories
+- [x] Navegació funcional (menú amb submenú de categories)
+- [x] Peu de pàgina amb enllaços reals
 - [x] URL pública disponible
 
-### ⏳ Part 4 · Web des de zero
+### ✅ Part 4 · Web des de zero
 
-- [x] Estructura de carpetes creada (`pagines/`, `css/`, `js/`, `img/`)
-- [x] Pàgina d'inici (`index.html`): portada, blocs informatius i peu de pàgina amb enllaç a la versió WordPress.com
-- [x] CSS propi (`css/style.css`): paleta de colors, disseny *responsive* i menú adaptat a mòbil
-- [x] Menú que s'obre i es tanca amb JavaScript (`js/menu.js`: DOM i esdeveniments)
-- [x] Fitxer de dades (`js/dades.js`): les 20 tipologies amb el seu color i els primers espais reals (bàsquet, pavelló i piscina coberta)
-- [ ] Pàgina del catàleg (`pagines/espais.html`) amb targetes en carrusel, cercador i filtres amb JavaScript
-- [ ] Fitxa de cada espai (fotografies, disponibilitat per data i franja, manteniment i avisos)
-- [ ] Pàgina del projecte (`pagines/projecte.html`)
-- [ ] Pàgina de contacte i incidències (`pagines/contacte.html`), amb el formulari de la Part 1 adaptat
-- [ ] Afegir la resta d'espais de les 20 tipologies i les fotografies (`img/`)
-- [ ] Revisar enllaços i interaccions; comprovar que s'executa en local sense errors
+- [x] Fitxers organitzats en carpetes (`pagines/`, `css/`, `js/`, `img/`)
+- [x] Quatre pàgines navegables, coherents amb la versió de WordPress.com: inici, projecte, catàleg d'espais i contacte i incidències
+- [x] Menú funcional que s'obre i es tanca amb JavaScript (`js/menu.js`)
+- [x] CSS propi (`css/style.css` i `css/cataleg.css`) i disseny *responsive* (comprovat en pantalla d'ordinador i de mòbil)
+- [x] Catàleg amb **208 espais** i **17 tipologies**, cadascuna amb el seu color (`js/dades.js`)
+- [x] Cercador per nom (sense accents ni majúscules) i filtres per tipologia, districte, barri (depèn del districte), dia, franja horària i estat de manteniment (`js/cataleg.js`)
+- [x] Llegenda de colors clicable i carrusel de targetes desplaçable
+- [x] Fitxa de cada espai (`<dialog>`): galeria de fotos, descripció, accés, disponibilitat per data i franja, taula setmanal i avisos
+- [x] Formulari d'incidències adaptat de la Part 1, amb selector d'espais i resum final (`js/incidents.js`)
+- [x] Preselecció de l'espai des de la fitxa (`contacte.html?espai=...`)
+- [x] Enllaços i interaccions sense errors a la consola; s'executa en local sense servidor
 
 **Nota sobre les dades:** les adreces i les descripcions dels espais són reals; l'estat de manteniment, la disponibilitat i els avisos són orientatius i de demostració.
 
@@ -279,32 +272,73 @@ Notes sobre la web (parts 3 i 4):
 |---|---|---|
 | Lliurament 1 · Equip i proposta de temàtica | 20/11/2026 | ✅ |
 | Lliurament 2 · Versió inicial i evidències de progrés | 04/12/2026 | ✅ |
-| Versió funcional preparada per a la defensa (orientatiu) | 16/12/2026, 23.59 h | ⏳ |
+| Versió funcional preparada per a la defensa (orientatiu) | 16/12/2026, 23.59 h | ✅ |
 | Defenses presencials | 17/12 i 18/12/2026 | ⏳ |
 | Lliurament final (termini administratiu) | 18/12/2026, 23.59 h | ⏳ |
 
 ## 🔮 10. Millores de futur
 
-Aspectes que no s'inclouen en aquesta versió però que es plantegen com a evolució natural de PlayBCN:
+Aspectes que no s'inclouen en aquesta versió però que es plantegen com a evolució natural de PlayBCN.
 
-- 🗺️ **Mapa 3D interactiu de Barcelona:** representació cartogràfica amb relleu, edificis en tres dimensions i la geometria dels espais esportius, sempre que les dades geogràfiques disponibles ho permetin. Cada zona i cada espai públic apareixeria amb el color de la seva tipologia, i es podrien explorar els districtes i barris. Requereix una llibreria de mapes i dades geogràfiques externes.
-- ✅ **Dades veraces i actualitzades:** fer viable que la disponibilitat, l'estat de manteniment i les incidències siguin reals i coherents amb les reserves i els avisos de l'**Ajuntament de Barcelona** i de cadascun dels **espais esportius públics o d'accés lliure**, així com amb els **avisos de la ciutadania i de les entitats esportives**.
-- 🗓️ **Reserves reals** dels espais, segons les condicions de cada equipament i els sistemes de gestió disponibles.
-- 🔐 **Comptes d'usuari i rols** (ciutadania, entitats i responsables) amb permisos d'edició.
-- 🗄️ **Servidor i base de dades** per guardar les incidències i fer-ne el seguiment.
-- 📊 **Dades reals** d'equipaments esportius a partir d'Open Data BCN.
-- 🔔 **Notificacions** sobre l'estat de les incidències i els canvis de disponibilitat.
+**🗺️ Mapa i localització**
+- **Mapa 3D interactiu de Barcelona** amb relleu, edificis en tres dimensions i la geometria dels espais esportius, cadascun amb el color de la seva tipologia, i amb exploració per districtes i barris. Requereix una llibreria de mapes i dades geogràfiques externes.
+- **Espais propers:** geolocalització de l'usuari per ordenar els espais per distància i calcular rutes a peu, en bici o en transport públic.
+
+**📊 Dades veraces i actualitzades**
+- **Disponibilitat, manteniment i avisos reals**, coherents amb les reserves i els avisos de l'**Ajuntament de Barcelona**, de cada espai esportiu i de la ciutadania i les entitats esportives.
+- **Dades reals d'equipaments** a partir d'Open Data BCN, per completar les tipologies que encara no tenen espais (pistes cobertes, petanca, skateparks) i mantenir el catàleg al dia.
+- **Creuar dades:** combinar el catàleg amb les dades d'accidents (Part 2) per recomanar desplaçaments més segurs fins als espais.
+
+**🔐 Servidor i usuaris**
+- **Servidor i base de dades** per guardar les incidències, fer-ne el seguiment i enviar-les als canals municipals.
+- **Comptes d'usuari i rols** (ciutadania, entitats i responsables dels equipaments) amb permisos d'edició.
+- **Reserves reals** dels espais, segons les condicions de cada equipament.
+- **Notificacions** sobre l'estat de les incidències i els canvis de disponibilitat.
+
+**✨ Experiència d'usuari**
+- **Espais preferits** i valoracions o fotografies aportades per la ciutadania.
+- **Filtre d'accessibilitat** (espais adaptats) i **mode fosc**.
+- **Versió multiidioma** (català, castellà i anglès).
+- **Calendari d'activitats i torneigs** dels espais.
+- **Web instal·lable (PWA)** que funcioni sense connexió.
+
+**🛠️ Tècniques**
+- Optimitzar les imatges (format WebP, càrrega diferida) per reduir el pes de la web.
+- Separar les dades en un fitxer JSON i fer proves automàtiques.
+- Un panell per als gestors, amb estadístiques d'ús i mapa de calor d'incidències.
 
 ## 📁 11. Fitxers de cada part i execució
 
 | Part | On és | Com executar-ho |
 |---|---|---|
 | **1** · Formulari | `formulari_part1/` | Obrir `index.html` |
-| **2** · Dades obertes | `Part2/` | Obrir `index.html` amb Live Server. Cal el CSV de 2025 d'Open Data BCN (no s'inclou al repositori) |
+| **2** · Dades obertes | `Part2/` | Obrir `index.html` amb Live Server, carregar el CSV de 2025 d'Open Data BCN (no s'inclou al repositori) i prémer cada exercici del menú |
 | **3** · WordPress.com | Web publicada | Enllaç a l'apartat 12 |
-| **4** · Web HTML/CSS/JS | `Part4_PlayBCN/` | Obrir `index.html` amb Live Server |
+| **4** · Web HTML/CSS/JS | `Part4_PlayBCN/` | Obrir `index.html` amb Live Server (o directament al navegador); no cal servidor |
 
 *Per executar-ho en local, obre la carpeta amb Visual Studio Code i fes servir l'extensió **Live Server**.*
+
+### Estructura de la Part 4
+
+```
+Part4_PlayBCN/
+├── index.html              Inici: portada i presentació
+├── pagines/
+│   ├── projecte.html       El projecte: objectius, funcionament, impacte
+│   ├── espais.html         Catàleg: filtres, carrusel de targetes i fitxa
+│   └── contacte.html       Formulari d'incidències
+├── css/
+│   ├── style.css           Estils generals (capçalera, menú, botons, formulari, peu)
+│   └── cataleg.css         Estils del catàleg (filtres, targetes, carrusel, fitxa)
+├── js/
+│   ├── menu.js             Menú responsive (obre/tanca amb classe "obert")
+│   ├── dades.js            Tipologies (color) i els 208 espais
+│   ├── cataleg.js          Cercador, filtres, targetes, carrusel i fitxa
+│   └── incidents.js        Validacions i resum del formulari d'incidències
+└── img/                    Fotografies dels espais i imatge de portada
+```
+
+**Com afegir un espai nou:** copiar un bloc `{ ... }` de `js/dades.js`, enganxar-lo dins de la seva tipologia i canviar-ne els valors (l'`id` ha de ser únic). Targetes, filtres, fitxa i selector del formulari es generen sols.
 
 ## 🔗 12. Enllaços
 
@@ -327,7 +361,13 @@ Tot i repartir-nos la feina, tots els integrants coneixem el funcionament global
 
 ## 🤖 14. Ús d'intel·ligència artificial
 
-Durant el projecte s'ha fet servir **Claude (Anthropic)** com a ajuda per entendre i escriure el codi, sobretot a la Part 4 (estructura, CSS i JavaScript). El codi s'ha anat explicant i revisant perquè tots els integrants el puguem entendre i defensar. L'ús d'IA es detallarà a la memòria final.
+Durant el projecte s'ha fet servir **Claude (Anthropic)** com a ajuda de manera rellevant:
+
+- **Part 4:** estructura de la web, CSS, JavaScript del menú, del catàleg i del formulari d'incidències, i revisió i neteja de `js/dades.js` (rutes d'imatges, identificadors únics i tipologies).
+- **Part 3:** revisió de la web respecte als requisits de l'enunciat i reordenació del menú de navegació.
+- **README i memòria:** redacció dels esborranys, revisats i completats per l'equip.
+
+El codi s'ha anat explicant i revisant perquè tots els integrants el puguem entendre i defensar. El detall és a la memòria final.
 
 ---
 
