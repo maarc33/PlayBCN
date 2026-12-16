@@ -1,11 +1,44 @@
+
 /* Estils propis dels resultats dels exercicis */
 
-.resultats h3 {
+/* 1. Estil dels títols */
+#resultats h3 {
   color: #006d77;
+  margin-bottom: 1rem;
+  font-size: 1.3rem;
+}
+
+/* 2. Estil dels textos destacats */
+#resultats strong {
+  color: #005158;
+  font-size: 1.2rem;
+}
+
+/* 3. Estil dels paràgrafs */
+#resultats p {
+  line-height: 1.6;
   margin-bottom: 1rem;
 }
 
-.resultats strong {
-  color: #005158;
-  font-size: 1.2rem;
+/* 4. Estil de les llistes */
+#resultats ul {
+  padding-left: 1.5rem;
+  margin-top: 1rem;
+}
+
+/* 5. Estil dels elements de les llistes */
+#resultats li {
+  padding: 0.6rem;
+  margin-bottom: 0.4rem;
+  background-color: #f0f7f7;
+  border-radius: 6px;
+}
+
+/* 6. Estil del selector de districtes */
+#resultats select {
+  padding: 0.6rem;
+  margin: 0.8rem 0;
+  border: 1px solid #006d77;
+  border-radius: 6px;
+  cursor: pointer;
 }
