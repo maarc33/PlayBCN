@@ -1,0 +1,251 @@
+<!DOCTYPE html> <!-- Document HTML5 -->
+<html lang="ca"> <!-- El contingut és en català -->
+<head>
+  <meta charset="UTF-8"> <!-- Permet accents, ç, l·l... -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Adapta la pàgina al mòbil -->
+  <meta name="description" content="Catàleg dels espais esportius públics de Barcelona: cerca per nom i filtra per tipologia, districte, barri, disponibilitat i estat de manteniment."> <!-- Descripció per als cercadors -->
+  <title>Espais esportius · PlayBCN</title> <!-- Títol de la pestanya -->
+  <link rel="stylesheet" href="../css/style.css"> <!-- Estils generals (la pàgina és dins de "pagines", per això el "../") -->
+  <link rel="stylesheet" href="../css/cataleg.css"> <!-- Estils propis del catàleg: filtres, targetes, carrusel i fitxa -->
+</head>
+<body>
+
+  <!-- ========== CAPÇALERA I MENÚ (igual a totes les pàgines) ========== -->
+  <header class="capcalera">
+    <a class="logo" href="../index.html">PlayBCN</a>
+    <button class="boto-menu" id="boto-menu" type="button" aria-expanded="false" aria-controls="menu">Menú</button> <!-- El programa menu.js -->
+    <nav id="menu" class="menu" aria-label="Navegació principal">
+      <ul>
+        <li><a href="../index.html">Inici</a></li>
+        <li><a href="projecte.html">El projecte</a></li>
+        <li><a href="espais.html" aria-current="page">Espais esportius</a></li> <!-- aria-current marca la pàgina actual -->
+        <li><a href="contacte.html">Contacte i incidències</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="contenidor">
+
+      <h1>Espais esportius</h1>
+      <p>Explora els espais esportius públics de Barcelona. Cerca per nom, filtra'ls i fes clic en una targeta per veure'n la fitxa completa.</p>
+      <p class="nota">Nota: aquesta versió és acadèmica. La disponibilitat i l'estat de manteniment són dades de demostració i no permeten fer reserves reals.</p>
+
+      <!-- Si el navegador no executa JavaScript, el catàleg no es pot generar -->
+      <noscript><p class="nota">Cal activar JavaScript per veure el catàleg d'espais.</p></noscript>
+
+      <!-- ========== CERCADOR I FILTRES ========== -->
+      <!-- Les opcions de tipologia, districte i barri les afegeix cataleg.js a partir de dades.js.
+           cataleg.js ha d'evitar que el formulari s'enviï (event.preventDefault() a "submit"). -->
+      <form id="filtres" class="filtres" role="search" aria-label="Cercador i filtres dels espais">
+
+        <div class="camp camp-cerca"> <!-- Cercador per nom: ocupa tot l'ample -->
+          <label for="cercador">Cerca per nom</label>
+          <input type="search" id="cercador" placeholder="Per exemple: Mar Bella" autocomplete="off">
+        </div>
+
+        <div class="camp">
+          <label for="filtre-tipologia">Tipologia</label>
+          <select id="filtre-tipologia">
+            <option value="">Totes les tipologies</option> <!-- value buit = sense filtre -->
+          </select>
+        </div>
+
+        <div class="camp">
+          <label for="filtre-districte">Districte</label>
+          <select id="filtre-districte">
+            <option value="">Tots els districtes</option>
+          </select>
+        </div>
+
+        <div class="camp">
+          <label for="filtre-barri">Barri</label>
+          <select id="filtre-barri">
+            <option value="">Tots els barris</option>
+          </select>
+        </div>
+
+        <div class="camp">
+          <label for="filtre-dia">Dia de la setmana</label>
+          <select id="filtre-dia"> <!-- Els values coincideixen amb les claus de "disponibilitat" a dades.js -->
+            <option value="">Qualsevol dia</option>
+            <option value="dl">Dilluns</option>
+            <option value="dm">Dimarts</option>
+            <option value="dx">Dimecres</option>
+            <option value="dj">Dijous</option>
+            <option value="dv">Divendres</option>
+            <option value="ds">Dissabte</option>
+            <option value="dg">Diumenge</option>
+          </select>
+        </div>
+
+        <div class="camp">
+          <label for="filtre-franja">Franja horària</label>
+          <select id="filtre-franja"> <!-- Els values coincideixen amb les franges de dades.js (TOTS) -->
+            <option value="">Qualsevol franja</option>
+            <option value="mati">Matí</option>
+            <option value="tarda">Tarda</option>
+            <option value="vespre">Vespre</option>
+          </select>
+        </div>
+
+        <div class="camp">
+          <label for="filtre-manteniment">Estat de manteniment</label>
+          <select id="filtre-manteniment"> <!-- Els values coincideixen amb els colors --estat-* del CSS -->
+            <option value="">Tots els estats</option>
+            <option value="bo">Bon estat</option>
+            <option value="manteniment">Necessita manteniment</option>
+            <option value="incidencia">Incidència comunicada</option>
+            <option value="fora">Fora de servei</option>
+          </select>
+        </div>
+
+        <div class="botons">
+          <button type="button" id="esborrar-filtres">Esborrar filtres</button> <!-- type="button": no envia el formulari -->
+        </div>
+      </form>
+
+      <!-- ========== LLEGENDA DE COLORS PER TIPOLOGIA ========== -->
+      <section class="llegenda" aria-labelledby="titol-llegenda">
+        <h2 id="titol-llegenda">Tipologies</h2>
+        <ul id="llegenda" class="llegenda-llista"></ul> <!-- cataleg.js hi crea un element per tipologia, amb el seu color -->
+      </section>
+
+      <!-- ========== RESULTATS: CARRUSEL DE TARGETES ========== -->
+      <section aria-labelledby="titol-resultats">
+        <h2 id="titol-resultats">Resultats</h2>
+        <p id="comptador" class="comptador" role="status" aria-live="polite"></p> <!-- Ex.: "12 espais trobats"; aria-live avisa els lectors de pantalla -->
+
+        <div class="carrusel-zona">
+          <button type="button" id="carrusel-anterior" class="carrusel-fletxa" aria-label="Espais anteriors" aria-controls="carrusel">&#8249;</button>
+          <ul id="carrusel" class="carrusel" tabindex="0" aria-label="Targetes dels espais"></ul> <!-- tabindex="0": es pot desplaçar amb el teclat -->
+          <button type="button" id="carrusel-seguent" class="carrusel-fletxa" aria-label="Espais següents" aria-controls="carrusel">&#8250;</button>
+        </div>
+
+        <!-- Missatge quan cap espai coincideix amb els filtres (cataleg.js l'amaga o el mostra) -->
+        <div id="sense-resultats" class="sense-resultats" hidden>
+          <p>Cap espai coincideix amb aquests filtres. Prova de canviar-los o esborra'ls per tornar a veure tots els espais.</p>
+          <button type="button" id="esborrar-filtres-buit" class="boto">Esborrar filtres</button>
+        </div>
+      </section>
+
+    </section>
+  </main>
+
+  <!-- ========== PLANTILLA D'UNA TARGETA ========== -->
+  <!-- No es veu: cataleg.js la clona per a cada espai i n'omple les dades.
+       La imatge no porta "src" perquè se l'assigna el JS (cada espai té la seva foto). -->
+  <template id="plantilla-targeta">
+    <li class="targeta">
+      <button type="button" class="targeta-boto"> <!-- Tota la targeta és un botó: obre la fitxa -->
+        <img class="targeta-foto" alt="" loading="lazy"> <!-- loading="lazy": les fotos es carreguen quan s'apropen a la pantalla -->
+        <span class="targeta-cos">
+          <span class="etiqueta-tipologia"></span> <!-- Nom de la tipologia, amb el color de la tipologia -->
+          <strong class="targeta-nom"></strong>
+          <span class="targeta-lloc"></span> <!-- Districte i barri -->
+          <span class="estat"></span> <!-- Estat de manteniment: cataleg.js hi afegeix estat-bo, estat-manteniment... -->
+        </span>
+      </button>
+    </li>
+  </template>
+
+  <!-- ========== FITXA DE L'ESPAI ========== -->
+  <!-- <dialog> és una finestra modal nativa: bloqueja la resta de la pàgina, atrapa el focus del teclat
+       i es tanca amb Escape. cataleg.js l'obre amb showModal() i la tanca amb close(). -->
+  <dialog id="fitxa" class="fitxa" aria-labelledby="fitxa-titol">
+    <article class="fitxa-contingut">
+
+      <button type="button" class="fitxa-tancar" data-tanca aria-label="Tanca la fitxa">&times;</button> <!-- data-tanca: cataleg.js tanca la fitxa amb tots els elements que el tinguin -->
+
+      <!-- Galeria de fotografies -->
+      <figure class="galeria">
+        <img id="fitxa-foto" class="galeria-foto" alt="">
+        <figcaption id="fitxa-peu" class="galeria-peu"></figcaption>
+      </figure>
+      <ul id="fitxa-miniatures" class="miniatures" aria-label="Més fotografies de l'espai"></ul> <!-- Una miniatura per foto, si n'hi ha més d'una -->
+
+      <!-- Capçalera de la fitxa -->
+      <header class="fitxa-capcalera">
+        <p id="fitxa-tipologia" class="etiqueta-tipologia"></p>
+        <h2 id="fitxa-titol"></h2>
+        <p id="fitxa-ubicacio" class="fitxa-ubicacio"></p> <!-- Adreça, barri i districte -->
+        <p id="fitxa-estat" class="estat"></p>
+      </header>
+
+      <section aria-labelledby="titol-descripcio">
+        <h3 id="titol-descripcio">Descripció</h3>
+        <p id="fitxa-descripcio"></p>
+      </section>
+
+      <section aria-labelledby="titol-acces">
+        <h3 id="titol-acces">Accés i condicions d'ús</h3>
+        <p id="fitxa-acces"></p>
+      </section>
+
+      <!-- Disponibilitat per data i franja -->
+      <section aria-labelledby="titol-disponibilitat">
+        <h3 id="titol-disponibilitat">Disponibilitat</h3>
+        <div class="fitxa-disponibilitat">
+          <div class="camp">
+            <label for="fitxa-data">Data</label>
+            <input type="date" id="fitxa-data"> <!-- cataleg.js la converteix en dia de la setmana (dl, dm...) -->
+          </div>
+          <div class="camp">
+            <label for="fitxa-franja">Franja horària</label>
+            <select id="fitxa-franja">
+              <option value="">Selecciona una franja</option>
+              <option value="mati">Matí</option>
+              <option value="tarda">Tarda</option>
+              <option value="vespre">Vespre</option>
+            </select>
+          </div>
+        </div>
+        <p id="fitxa-resultat" class="resultat-disponibilitat" role="status" aria-live="polite">Tria una data i una franja per consultar si l'espai està disponible.</p>
+
+        <!-- Resum setmanal: les cel·les les omple cataleg.js -->
+        <div class="taula-contenidor"> <!-- Si la taula no hi cap al mòbil, es desplaça dins d'aquest contenidor -->
+          <table class="taula-disponibilitat">
+            <caption>Disponibilitat setmanal</caption>
+            <thead>
+              <tr>
+                <th scope="col">Franja</th>
+                <th scope="col"><abbr title="Dilluns">Dl</abbr></th>
+                <th scope="col"><abbr title="Dimarts">Dm</abbr></th>
+                <th scope="col"><abbr title="Dimecres">Dx</abbr></th>
+                <th scope="col"><abbr title="Dijous">Dj</abbr></th>
+                <th scope="col"><abbr title="Divendres">Dv</abbr></th>
+                <th scope="col"><abbr title="Dissabte">Ds</abbr></th>
+                <th scope="col"><abbr title="Diumenge">Dg</abbr></th>
+              </tr>
+            </thead>
+            <tbody id="fitxa-taula"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <section aria-labelledby="titol-avisos">
+        <h3 id="titol-avisos">Avisos</h3>
+        <ul id="fitxa-avisos" class="avisos"></ul> <!-- Si l'espai no té avisos, cataleg.js hi posa un missatge -->
+      </section>
+
+      <div class="accions fitxa-accions">
+        <!-- cataleg.js hi afegeix "?espai=" + id perquè el formulari de contacte pugui preseleccionar l'espai -->
+        <a id="fitxa-incidencia" class="boto" href="contacte.html">Comunica una incidència</a>
+        <button type="button" class="boto boto-secundari" data-tanca>Tanca</button>
+      </div>
+
+    </article>
+  </dialog>
+
+  <!-- ========== PEU DE PÀGINA ========== -->
+  <footer class="peu">
+    <p>PlayBCN · Projecte final de PAI · UAB</p>
+    <p><a href="https://playbcn1.wordpress.com/">Versió WordPress.com</a></p>
+  </footer>
+
+  <!-- Scripts: l'ordre importa. Primer les dades, perquè cataleg.js les necessita -->
+  <script src="../js/dades.js"></script> <!-- TIPOLOGIES i ESPAIS -->
+  <script src="../js/cataleg.js"></script> <!-- Targetes, filtres, carrusel i fitxa -->
+  <script src="../js/menu.js"></script> <!-- Menú del mòbil -->
+</body>
+</html>

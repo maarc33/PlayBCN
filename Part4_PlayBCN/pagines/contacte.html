@@ -1,0 +1,149 @@
+<!DOCTYPE html> <!-- Indica al navegador que és un document HTML5 -->
+<html lang="ca"> <!-- Arrel del document; el contingut és en català -->
+<head> <!-- Informació de la pàgina que no es veu al cos -->
+  <meta charset="UTF-8"> <!-- Codificació: permet accents, ç, l·l... -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Adapta la pàgina a pantalles de mòbil -->
+  <meta name="description" content="Comunica una incidència sobre un espai esportiu públic de Barcelona."> <!-- Descripció per als cercadors -->
+  <title>Contacte i incidències · PlayBCN</title> <!-- Títol de la pestanya -->
+  <link rel="stylesheet" href="../css/style.css"> <!-- Aquesta pàgina és dins de "pagines", per això el "../" per pujar una carpeta -->
+</head>
+<body>
+
+  <!-- ========== CAPÇALERA I MENÚ (igual a totes les pàgines) ========== -->
+  <header class="capcalera"> <!-- Banda superior -->
+    <a class="logo" href="../index.html">PlayBCN</a> <!-- Logo; porta a l'inici (pugem una carpeta) -->
+    <button class="boto-menu" id="boto-menu" type="button" aria-expanded="false" aria-controls="menu">Menú</button> <!-- Botó del menú al mòbil (el programa menu.js) -->
+    <nav id="menu" class="menu" aria-label="Navegació principal"> <!-- Contenidor del menú -->
+      <ul> <!-- Llista d'enllaços -->
+        <li><a href="../index.html">Inici</a></li> <!-- Enllaç a la portada -->
+        <li><a href="projecte.html">El projecte</a></li> <!-- Mateixa carpeta: no cal "../" -->
+        <li><a href="espais.html">Espais esportius</a></li> <!-- Catàleg d'espais -->
+        <li><a href="contacte.html" aria-current="page">Contacte i incidències</a></li> <!-- aria-current marca la pàgina actual -->
+      </ul>
+    </nav>
+  </header>
+
+  <main> <!-- Contingut principal de la pàgina -->
+    <section class="contenidor"> <!-- Contenidor amb ample màxim i centrat -->
+
+      <h1>Contacte i incidències</h1> <!-- Títol de la pàgina -->
+      <p>Has detectat un desperfecte o tens una proposta de millora en un espai esportiu? Omple el formulari i indica de quin espai es tracta.</p> <!-- Explicació -->
+      <p class="nota">Nota: aquesta versió és acadèmica. Les dades no s'envien enlloc: només es mostra un resum a la mateixa pàgina.</p> <!-- Avís de demostració -->
+
+      <!-- Disposició en dues columnes: formulari i resum a l'esquerra, imatge a la dreta (en mòbil, una sota l'altra) -->
+      <div class="contacte-disposicio">
+      <div class="contacte-formulari">
+
+      <!-- ========== FORMULARI (adaptat de la Part 1) ========== -->
+      <form id="formulari" class="formulari" novalidate> <!-- novalidate: la validació la fa el nostre JavaScript, no el navegador -->
+
+        <!-- ( NOM I COGNOMS ) -->
+        <div class="camp"> <!-- Cada camp va dins un div.camp -->
+          <label for="nom">Nom i cognoms</label> <!-- Etiqueta; for="nom" la vincula amb l'input amb id="nom" -->
+          <input type="text" id="nom" autocomplete="name"> <!-- Camp de text; autocomplete ajuda a omplir-lo -->
+          <span class="error" id="error-nom"></span> <!-- Lloc on JS escriurà el missatge d'error -->
+        </div>
+
+        <!-- ( RANG D'EDAT ) -->
+        <div class="camp">
+          <label for="edat">Rang d'edat</label> <!-- Etiqueta vinculada al select -->
+          <select id="edat"> <!-- Llista desplegable -->
+            <option value="">Selecciona una opció</option> <!-- value buit = no vàlida -->
+            <option value="0-17">0–17</option>
+            <option value="18-25">18–25</option>
+            <option value="26-40">26–40</option>
+            <option value="41-55">41–55</option>
+            <option value="56-65">56–65</option>
+            <option value="65+">Més de 65</option>
+          </select>
+          <span class="error" id="error-edat"></span> <!-- Missatge d'error de l'edat -->
+        </div>
+
+        <!-- ( CODI POSTAL ) -->
+        <div class="camp">
+          <label for="cp">Codi postal</label>
+          <input type="text" id="cp" inputmode="numeric" autocomplete="postal-code"> <!-- Text (no number) per no perdre zeros; inputmode treu el teclat numèric al mòbil -->
+          <span class="error" id="error-cp"></span>
+        </div>
+
+        <!-- ( CORREU ELECTRÒNIC ) -->
+        <div class="camp">
+          <label for="correu">Correu electrònic</label>
+          <input type="text" id="correu" autocomplete="email"> <!-- type="text" perquè la validació la programem nosaltres -->
+          <span class="error" id="error-correu"></span>
+        </div>
+
+        <!-- ( ESPAI ESPORTIU ) -->
+        <div class="camp">
+          <label for="espai">Espai esportiu</label>
+          <select id="espai"> <!-- Les opcions les afegeix incidents.js a partir de dades.js -->
+            <option value="">Selecciona un espai</option> <!-- Opció per defecte, no vàlida -->
+          </select>
+          <span class="error" id="error-espai"></span>
+        </div>
+
+        <!-- ( TIPUS D'INCIDÈNCIA ) -->
+        <div class="camp">
+          <label for="tipus">Tipus d'incidència</label>
+          <select id="tipus">
+            <option value="">Selecciona una opció</option>
+            <option value="Desperfecte en les instal·lacions">Desperfecte en les instal·lacions</option>
+            <option value="Material esportiu deteriorat o inexistent">Material esportiu deteriorat o inexistent</option>
+            <option value="Neteja i conservació">Problema de neteja i conservació</option>
+            <option value="Il·luminació o mobiliari">Deficiència en la il·luminació o el mobiliari</option>
+            <option value="Accessibilitat">Problema d'accessibilitat</option>
+            <option value="Proposta de millora">Proposta de millora</option>
+            <option value="Altres">Altres observacions</option>
+          </select>
+          <span class="error" id="error-tipus"></span>
+        </div>
+
+        <!-- ( DESCRIPCIÓ ) -->
+        <div class="camp">
+          <label for="descripcio">Descripció</label>
+          <textarea id="descripcio" rows="5" placeholder="Explica breument què has observat..."></textarea> <!-- Text llarg; placeholder = text d'exemple que desapareix en escriure -->
+          <span class="error" id="error-descripcio"></span>
+        </div>
+
+        <!-- ( PRIVACITAT ) -->
+        <div class="camp camp-checkbox"> <!-- camp-checkbox = estil especial per a caselles -->
+          <input type="checkbox" id="privacitat"> <!-- Casella obligatòria -->
+          <label for="privacitat">Accepto la política de privacitat</label>
+          <span class="error" id="error-privacitat"></span>
+        </div>
+
+        <!-- ( BOTONS ) -->
+        <div class="botons">
+          <button type="button" id="esborrar">Esborrar</button> <!-- type="button": no envia el formulari -->
+          <button type="submit" id="enviar">Enviar</button> <!-- type="submit": activa la validació final -->
+        </div>
+      </form>
+
+      <!-- ========== RESUM DE LA INCIDÈNCIA ========== -->
+      <section id="resum" class="resum" hidden aria-live="polite"></section> <!-- JS hi mostrarà el resum; hidden = amagada de moment; aria-live avisa els lectors de pantalla -->
+
+      </div> <!-- fi de .contacte-formulari -->
+
+      <!-- ========== IMATGE LATERAL ========== -->
+      <figure class="contacte-imatge">
+        <img src="../img/JardinsClotildeCerda.png" alt="Un nen juga a ping-pong en una pista del barri, amb murals pintats al fons" loading="lazy">
+        <figcaption>Jardins de Clotilde Cerdà (Eixample). Entre tots mantenim els espais en bon estat.</figcaption>
+      </figure>
+
+      </div> <!-- fi de .contacte-disposicio -->
+
+    </section>
+  </main>
+
+  <!-- ========== PEU DE PÀGINA ========== -->
+  <footer class="peu">
+    <p>PlayBCN · Projecte final de PAI · UAB</p>
+    <p><a href="https://playbcn1.wordpress.com/">Versió WordPress.com</a></p> <!-- Enllaç a la web de la Part 3 -->
+  </footer>
+
+  <!-- Scripts: l'ordre importa. Primer les dades, perquè incidents.js les necessita -->
+  <script src="../js/dades.js"></script> <!-- Llista d'espais (ESPAIS) -->
+  <script src="../js/incidents.js"></script> <!-- Validacions i resum del formulari -->
+  <script src="../js/menu.js"></script> <!-- Menú del mòbil -->
+</body>
+</html>

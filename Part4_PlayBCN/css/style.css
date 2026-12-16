@@ -1,0 +1,353 @@
+/* ---------- 1) VARIABLES (colors i mides reutilitzables) ---------- */
+:root {
+  --color-primari: #000000;   /* negre: capçalera, peu i títols */
+  --color-accent: #F77002;    /* taronja de la portada (pastilla del menú): botons, franges i destacats */
+  --color-accent-fosc: #B84E00; /* taronja fosc: text d'enllaços (contrast suficient sobre blanc) */
+  --color-accent-suau: #FFF1E6; /* taronja molt clar: fons d'avisos i de passar-hi per sobre */
+  --color-fons: #F5F7FA;      /* gris molt clar: fons de la pàgina */
+  --color-text: #000000;      /* negre: text normal */
+  --color-vora: #D8DEE8;      /* gris suau: vores de targetes */
+  --color-blanc: #FFFFFF;     /* blanc */
+
+  /* Colors de l'estat de manteniment (els farem servir a la fitxa i les targetes) */
+  --estat-bo: #2F9E44;           /* verd */
+  --estat-manteniment: #FACC15;  /* groc */
+  --estat-incidencia: #F97316;   /* taronja */
+  --estat-fora: #E03131;         /* vermell */
+
+  --radi: 12px;               /* arrodoniment de les cantonades */
+  --ample-max: 1100px;        /* ample màxim del contingut */
+}
+
+/* ---------- 2) BASE (valors per a tota la pàgina) ---------- */
+* { box-sizing: border-box; }  /* l'ample inclou padding i vora: fa els càlculs més fàcils */
+
+body {
+  margin: 0;                                          /* treu el marge per defecte del navegador */
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; /* tipus de lletra del sistema */
+  line-height: 1.6;                                   /* espai entre línies: més llegible */
+  color: var(--color-text);                           /* color del text */
+  background: var(--color-fons);                      /* color de fons */
+}
+
+h1, h2, h3 { color: var(--color-primari); line-height: 1.2; } /* títols en negre */
+a { color: var(--color-accent-fosc); }                /* enllaços en taronja fosc (llegible sobre fons clar) */
+img { max-width: 100%; height: auto; display: block; } /* les imatges mai surten del seu contenidor */
+
+/* ---------- 3) CAPÇALERA I MENÚ ---------- */
+.capcalera {
+  display: flex;                    /* posa logo i botó en fila */
+  flex-wrap: wrap;                  /* permet que el menú baixi a una línia nova */
+  justify-content: space-between;   /* logo a l'esquerra, botó a la dreta */
+  align-items: center;              /* alineats verticalment */
+  padding: 0.75rem 1rem;            /* espai interior */
+  background: var(--color-primari); /* fons negre */
+  position: sticky;                 /* es queda fixa a dalt en fer scroll */
+  top: 0;                           /* enganxada a la part superior */
+  z-index: 10;                      /* per sobre de la resta de contingut */
+}
+
+.logo {
+  color: var(--color-blanc);        /* text blanc */
+  font-size: 1.4rem;                /* mida gran */
+  font-weight: 800;                 /* molt gruixut */
+  text-decoration: none;            /* sense subratllat */
+}
+
+.boto-menu {
+  background: transparent;                  /* sense fons */
+  color: var(--color-blanc);                /* text blanc */
+  border: 2px solid var(--color-blanc);     /* vora blanca */
+  border-radius: 8px;                       /* cantonades arrodonides */
+  padding: 0.4rem 0.9rem;                   /* espai interior */
+  font-size: 1rem;                          /* mida de lletra */
+  cursor: pointer;                          /* mà en passar-hi per sobre */
+}
+
+.menu {
+  display: none;                    /* al mòbil el menú està amagat... */
+  width: 100%;                      /* ...i quan es veu, ocupa tot l'ample */
+}
+.menu.obert { display: block; }     /* menu.js afegirà la classe "obert" per mostrar-lo */
+
+.menu ul {
+  list-style: none;                 /* treu els punts de la llista */
+  margin: 0.75rem 0 0;              /* una mica d'espai a sobre */
+  padding: 0;                       /* sense sagnat */
+}
+
+.menu a {
+  display: block;                   /* tot el rectangle és clicable */
+  padding: 0.7rem 0.5rem;           /* espai per fer-lo fàcil de tocar amb el dit */
+  color: var(--color-blanc);        /* text blanc */
+  text-decoration: none;            /* sense subratllat */
+  border-radius: 8px;               /* cantonades arrodonides */
+}
+.menu a:hover { background: rgba(255, 255, 255, 0.15); } /* fons suau en passar-hi per sobre */
+.menu a[aria-current="page"] {      /* l'enllaç de la pàgina on som... */
+  background: var(--color-blanc);   /* ...es veu com una pastilla blanca... */
+  font-weight: 700;                 /* ...en negreta... */
+  color: var(--color-accent);       /* ...i amb el text taronja */
+}
+
+/* ---------- 4) PORTADA ---------- */
+.portada {
+  text-align: center;                                          /* tot centrat */
+  padding: 2.5rem 1rem;                                        /* espai a dalt/baix i als costats */
+  background: linear-gradient(180deg, #E6EEFB 0%, var(--color-fons) 100%); /* degradat blau clar cap al fons */
+}
+.portada h1 { font-size: 1.9rem; margin: 0 0 0.75rem; }        /* títol principal */
+.portada p { max-width: 640px; margin: 0 auto 1.5rem; }        /* lema: ample limitat i centrat */
+
+.portada-imatge {
+  width: 100%;                       /* ocupa l'ample disponible... */
+  max-width: 800px;                  /* ...però mai més de 800 px */
+  margin: 0 auto 1.5rem;             /* centrada i amb espai a sota */
+  border-radius: var(--radi);        /* cantonades arrodonides */
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15); /* ombra suau */
+}
+
+.accions {
+  display: flex;                     /* els dos botons en fila */
+  flex-wrap: wrap;                   /* si no caben, baixen a la línia següent */
+  gap: 0.75rem;                      /* espai entre botons */
+  justify-content: center;           /* centrats */
+}
+
+/* ---------- 5) BOTONS ---------- */
+.boto {
+  display: inline-block;             /* permet padding i mida pròpia a un enllaç */
+  padding: 0.75rem 1.4rem;           /* espai interior */
+  background: var(--color-accent);   /* fons taronja */
+  color: var(--color-primari);       /* text negre (millor contrast que el blanc sobre taronja) */
+  border: 2px solid var(--color-accent); /* vora del mateix color */
+  border-radius: 999px;              /* forma de píndola */
+  font-weight: 700;                  /* negreta */
+  text-decoration: none;             /* sense subratllat */
+}
+.boto:hover { background: var(--color-primari); border-color: var(--color-primari); color: var(--color-blanc); } /* negre amb text blanc en passar-hi per sobre */
+
+.boto-secundari {
+  background: transparent;           /* sense fons */
+  color: var(--color-primari);       /* text negre */
+  border-color: var(--color-primari); /* vora negra */
+}
+.boto-secundari:hover { color: var(--color-blanc); } /* en passar-hi, text blanc sobre fons negre */
+
+/* ---------- 6) CONTINGUT: "Què hi trobaràs?" ---------- */
+.contenidor {
+  max-width: var(--ample-max);       /* ample màxim */
+  margin: 0 auto;                    /* centrat horitzontalment */
+  padding: 2rem 1rem;                /* espai interior */
+}
+
+.blocs {
+  list-style: none;                  /* sense punts */
+  margin: 1.5rem 0;                  /* espai a dalt i a baix */
+  padding: 0;                        /* sense sagnat */
+  display: grid;                     /* graella... */
+  grid-template-columns: 1fr;        /* ...d'una sola columna al mòbil */
+  gap: 1rem;                         /* espai entre targetes */
+}
+
+.bloc {
+  background: var(--color-blanc);    /* targeta blanca */
+  border: 1px solid var(--color-vora); /* vora fina */
+  border-radius: var(--radi);        /* cantonades arrodonides */
+  padding: 1.25rem;                  /* espai interior */
+  border-top: 5px solid var(--color-accent); /* franja taronja a dalt */
+}
+.bloc h3 { margin: 0 0 0.5rem; }     /* títol de la targeta */
+.bloc p { margin: 0; }               /* text sense marge extra */
+
+.nota {
+  font-size: 0.9rem;                 /* lletra una mica més petita */
+  background: var(--color-accent-suau); /* fons taronja molt clar d'avís */
+  border-left: 4px solid var(--color-accent); /* barra taronja a l'esquerra */
+  padding: 0.75rem 1rem;             /* espai interior */
+  border-radius: 6px;                /* cantonades arrodonides */
+}
+
+/* ---------- 7) PEU DE PÀGINA ---------- */
+.peu {
+  background: var(--color-primari);  /* fons negre */
+  color: var(--color-blanc);         /* text blanc */
+  text-align: center;                /* centrat */
+  padding: 1.5rem 1rem;              /* espai interior */
+}
+.peu p { margin: 0.25rem 0; }        /* poc espai entre línies */
+.peu a { color: var(--color-blanc); } /* enllaç blanc */
+
+/* ---------- 8) FORMULARI D'INCIDÈNCIES (pagines/contacte.html) ---------- */
+[hidden] { display: none !important; }  /* l'atribut "hidden" guanya sempre (el resum comença amagat) */
+
+.formulari {
+  display: grid;                       /* un camp a sota de l'altre */
+  gap: 1rem;
+  max-width: 640px;
+  margin: 1.5rem 0;
+  padding: 1.25rem;
+  background: var(--color-blanc);
+  border: 1px solid var(--color-vora);
+  border-top: 5px solid var(--color-accent); /* franja taronja, com els blocs de la portada */
+  border-radius: var(--radi);
+}
+
+.formulari .camp { display: flex; flex-direction: column; gap: 0.3rem; }
+.formulari label { font-weight: 700; font-size: 0.9rem; }
+
+.formulari input[type="text"],
+.formulari select,
+.formulari textarea {
+  width: 100%;
+  padding: 0.6rem 0.7rem;
+  font: inherit;                       /* mateixa lletra que la resta de la pàgina */
+  color: var(--color-text);
+  background: var(--color-blanc);
+  border: 1px solid #6b7280;           /* vora fosca: contrast suficient */
+  border-radius: 8px;
+}
+.formulari textarea { resize: vertical; }
+
+.formulari input:focus-visible,
+.formulari select:focus-visible,
+.formulari textarea:focus-visible,
+.formulari button:focus-visible {
+  outline: 3px solid var(--color-primari);
+  outline-offset: 2px;
+}
+
+/* Camp amb error (la classe "invalid" la posa incidents.js) */
+.formulari .invalid {
+  border-color: var(--estat-fora);
+  box-shadow: 0 0 0 1px var(--estat-fora);
+}
+.formulari .error {
+  color: #B42318;                      /* vermell fosc: es llegeix bé sobre blanc */
+  font-size: 0.85rem;
+  font-weight: 700;
+}
+
+/* Casella de privacitat: casella i etiqueta en fila, l'error a sota */
+.formulari .camp-checkbox { flex-direction: row; flex-wrap: wrap; align-items: center; gap: 0.3rem 0.6rem; }
+.formulari .camp-checkbox input { width: 1.2rem; height: 1.2rem; accent-color: var(--color-accent); }
+.formulari .camp-checkbox label { font-weight: 400; font-size: 1rem; }
+.formulari .camp-checkbox .error { flex-basis: 100%; }
+
+/* Botons: Enviar (taronja) i Esborrar (contorn negre), com els botons de la portada */
+.formulari .botons { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 0.75rem; }
+.formulari .botons button {
+  padding: 0.7rem 1.4rem;
+  font: inherit;
+  font-weight: 700;
+  color: var(--color-primari);
+  background: transparent;
+  border: 2px solid var(--color-primari);
+  border-radius: 999px;
+  cursor: pointer;
+}
+.formulari .botons button:hover { background: var(--color-primari); color: var(--color-blanc); }
+.formulari .botons button[type="submit"] { background: var(--color-accent); border-color: var(--color-accent); }
+.formulari .botons button[type="submit"]:hover { background: var(--color-primari); border-color: var(--color-primari); }
+
+/* Resum després d'enviar (no s'usa display: així "hidden" continua funcionant) */
+.resum {
+  max-width: 640px;
+  margin-top: 1.5rem;
+  padding: 1.25rem;
+  background: var(--color-blanc);
+  border: 1px solid var(--color-vora);
+  border-top: 5px solid var(--estat-bo); /* verd: enviat correctament */
+  border-radius: var(--radi);
+}
+.resum h2 { margin-top: 0; }
+.resum ul { margin: 0 0 1rem; padding-left: 1.2rem; }
+.resum li { margin-bottom: 0.3rem; overflow-wrap: anywhere; } /* descripcions llargues no surten de la caixa */
+
+/* ---------- 9) IMATGES (projecte.html i contacte.html) ---------- */
+.figura-ample { margin: 1.5rem 0; }
+.figura-ample img {
+  width: 100%;
+  max-height: 420px;
+  object-fit: cover;                 /* la foto omple el requadre sense deformar-se */
+  border-radius: var(--radi);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15); /* mateixa ombra que la imatge de la portada */
+}
+.figura-ample figcaption,
+.figura-lateral figcaption,
+.contacte-imatge figcaption { margin-top: 0.4rem; font-size: 0.85rem; color: #4b5563; }
+
+/* Galeria de tres fotos amb peu */
+.galeria-projecte {
+  list-style: none;
+  margin: 1.5rem 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: 1fr;        /* mòbil: una a sota de l'altra */
+  gap: 1rem;
+}
+.galeria-projecte figure {
+  margin: 0;
+  height: 100%;
+  overflow: hidden;
+  background: var(--color-blanc);
+  border: 1px solid var(--color-vora);
+  border-top: 5px solid var(--color-accent); /* franja taronja, com els blocs */
+  border-radius: var(--radi);
+}
+.galeria-projecte img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
+.galeria-projecte figcaption { margin: 0; padding: 0.6rem 0.9rem; font-size: 0.9rem; }
+
+/* Text i imatge en dues columnes */
+.text-imatge { display: grid; gap: 1.5rem; align-items: center; }
+.figura-lateral { margin: 1.5rem 0; }
+.figura-lateral img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-radius: var(--radi);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* Contacte: formulari a l'esquerra i imatge a la dreta */
+.contacte-disposicio { display: grid; gap: 1.5rem; }
+.contacte-imatge { margin: 0; }
+.contacte-imatge img {
+  width: 100%;
+  aspect-ratio: 4 / 3;               /* mòbil: apaïsada */
+  object-fit: cover;
+  border-radius: var(--radi);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+}
+
+@media (min-width: 768px) {
+  .galeria-projecte { grid-template-columns: repeat(3, 1fr); } /* tres fotos en fila */
+  .text-imatge { grid-template-columns: 3fr 2fr; }             /* text més ample que la imatge */
+}
+
+@media (min-width: 900px) {
+  .contacte-disposicio {
+    grid-template-columns: minmax(0, 640px) minmax(0, 1fr);    /* formulari (640 px) + imatge a la resta */
+    gap: 2rem;
+    align-items: start;
+  }
+  .contacte-imatge { position: sticky; top: 5.5rem; }          /* la imatge acompanya mentre es baixa pel formulari */
+  .contacte-imatge img { aspect-ratio: 4 / 5; object-position: 12% 50%; } /* vertical; es retalla per la dreta perquè el nen quedi dins */
+}
+
+/* ---------- 10) ESCRIPTORI (pantalles de 768 px o més) ---------- */
+@media (min-width: 768px) {
+  .boto-menu { display: none; }      /* el botó Menú ja no cal: el menú sempre es veu */
+
+  .menu { display: block; width: auto; } /* el menú sempre visible i ajustat al contingut */
+  .menu ul { display: flex; gap: 0.25rem; margin: 0; } /* enllaços en fila */
+
+  .portada { padding: 4rem 1rem; }          /* portada més alta */
+  .portada h1 { font-size: 2.6rem; }        /* títol més gran */
+
+  .blocs { grid-template-columns: repeat(2, 1fr); } /* 2 columnes */
+}
+
+@media (min-width: 1000px) {
+  .blocs { grid-template-columns: repeat(4, 1fr); } /* 4 columnes en pantalles grans */
+}

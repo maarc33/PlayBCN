@@ -1,0 +1,147 @@
+<!DOCTYPE html> <!-- Document HTML5 -->
+<html lang="ca"> <!-- El contingut és en català -->
+<head>
+  <meta charset="UTF-8"> <!-- Permet accents, ç, l·l... -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Adapta la pàgina al mòbil -->
+  <meta name="description" content="PlayBCN és un catàleg dels espais esportius públics de Barcelona. Descobreix els objectius, com funciona i qui hi ha al darrere."> <!-- Descripció per als cercadors -->
+  <title>El projecte · PlayBCN</title> <!-- Títol de la pestanya -->
+  <link rel="stylesheet" href="../css/style.css"> <!-- La pàgina és dins de "pagines", per això el "../" -->
+</head>
+<body>
+
+  <!-- ========== CAPÇALERA I MENÚ (igual a totes les pàgines) ========== -->
+  <header class="capcalera">
+    <a class="logo" href="../index.html">PlayBCN</a>
+    <button class="boto-menu" id="boto-menu" type="button" aria-expanded="false" aria-controls="menu">Menú</button> <!-- El programa menu.js -->
+    <nav id="menu" class="menu" aria-label="Navegació principal">
+      <ul>
+        <li><a href="../index.html">Inici</a></li>
+        <li><a href="projecte.html" aria-current="page">El projecte</a></li> <!-- aria-current marca la pàgina actual -->
+        <li><a href="espais.html">Espais esportius</a></li>
+        <li><a href="contacte.html">Contacte i incidències</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="contenidor">
+
+      <h1>El projecte</h1>
+      <p><strong>PlayBCN</strong> és un catàleg web dels espais esportius públics de Barcelona. Volem que qualsevol persona pugui trobar on practicar esport, saber en quin estat està l'espai i avisar quan alguna cosa falla.</p>
+      <p>Cada espai té la seva fitxa, amb fotografies, descripció, condicions d'accés, disponibilitat i avisos. Cada tipologia té un color propi, per reconèixer-la d'un cop d'ull.</p>
+
+      <!-- Imatge destacada: una foto d'un dels espais del catàleg -->
+      <figure class="figura-ample">
+        <img src="../img/VoleiDeMar.png" alt="Grup de persones jugant a vòlei a la platja, amb els gratacels del front marítim de Barcelona al fons">
+        <figcaption>Instal·lació Esportiva Espai de Mar · Vòlei platja (Ciutat Vella)</figcaption>
+      </figure>
+
+      <!-- ========== OBJECTIUS ========== -->
+      <h2>Què volem aconseguir</h2>
+      <ul class="blocs"> <!-- Mateixa graella de targetes que la pàgina d'inici -->
+        <li class="bloc"><h3>Visibilitzar</h3><p>Centralitzar la informació dels espais esportius públics de la ciutat.</p></li>
+        <li class="bloc"><h3>Facilitar la cerca</h3><p>Localitzar i consultar les instal·lacions amb un cercador i filtres.</p></li>
+        <li class="bloc"><h3>Aprofitar els equipaments</h3><p>Consultar la disponibilitat per organitzar millor l'ús dels espais.</p></li>
+        <li class="bloc"><h3>Cuidar les instal·lacions</h3><p>Comunicar incidències i necessitats de manteniment, i ajudar a conservar-les.</p></li>
+        <li class="bloc"><h3>Fomentar la participació</h3><p>Connectar la ciutadania, les entitats esportives i els responsables dels equipaments.</p></li>
+        <li class="bloc"><h3>Promoure l'esport</h3><p>Afavorir l'activitat física, els hàbits saludables i l'accés a l'esport.</p></li>
+      </ul>
+
+      <!-- ========== COM FUNCIONA ========== -->
+      <h2>Com funciona</h2>
+      <ol class="passos"> <!-- Llista ordenada: aquí els passos sí que són una seqüència -->
+        <li><a href="espais.html">Explora el catàleg</a> o cerca un espai pel nom.</li>
+        <li>Filtra per tipologia, districte, barri, disponibilitat o estat de manteniment.</li>
+        <li>Llisca per les targetes i tria l'espai que t'interessa.</li>
+        <li>Obre la fitxa per veure'n les fotografies, la descripció, l'accés i els avisos.</li>
+        <li>Consulta la disponibilitat escollint una data i una franja horària.</li>
+        <li>Si detectes un desperfecte, <a href="contacte.html">comunica una incidència</a>.</li>
+      </ol>
+
+      <!-- Tres exemples d'espais del catàleg (cada <li> és una figura amb peu de foto) -->
+      <ul class="galeria-projecte">
+        <li>
+          <figure>
+            <img src="../img/CEMLaMarbellaAtletisme1.png" alt="Pista d'atletisme blava amb els carrers marcats, vorejada de palmeres" loading="lazy">
+            <figcaption>CEM Mar Bella · Atletisme (Sant Martí)</figcaption>
+          </figure>
+        </li>
+        <li>
+          <figure>
+            <img src="../img/PiscinaSantJordi.png" alt="Piscina coberta de 50 metres amb els carrils marcats i les graderies al costat" loading="lazy">
+            <figcaption>Piscina Sant Jordi · Piscina coberta (Eixample)</figcaption>
+          </figure>
+        </li>
+        <li>
+          <figure>
+            <img src="../img/PistaLaSagrera.png" alt="Pista poliesportiva coberta amb nens jugant i famílies mirant des de la graderia" loading="lazy">
+            <figcaption>Pista Poliesportiva La Sagrera · Pista coberta (Sant Andreu)</figcaption>
+          </figure>
+        </li>
+      </ul>
+
+      <!-- ========== PERFILS D'USUARI ========== -->
+      <h2>A qui s'adreça</h2>
+      <dl class="perfils"> <!-- Llista de definicions: cada perfil (dt) amb la seva descripció (dd) -->
+        <dt>Ciutadania</dt>
+        <dd>Consulta espais, n'esbrina els horaris i les condicions, comunica incidències i proposa millores.</dd>
+        <dt>Entitats esportives</dt>
+        <dd>Identifiquen espais adequats per a entrenaments i esdeveniments, i comuniquen necessitats de manteniment o de material.</dd>
+        <dt>Responsables dels equipaments</dt>
+        <dd>Consulten les incidències i detecten què cal arreglar. L'edició de la informació i el seguiment de les actuacions són una millora de futur.</dd>
+      </dl>
+
+      <!-- ========== COMPROMÍS AMB LA CIUTAT ========== -->
+      <div class="text-imatge"> <!-- Text a l'esquerra i imatge a la dreta (en mòbil, una sota l'altra) -->
+      <div class="text-imatge-text">
+      <h2>Una eina per a una ciutat més activa i sostenible</h2>
+      <p>PlayBCN s'emmarca en els espais públics i els serveis ciutadans. No vol ser només una eina de consulta, sinó també una manera de fer una ciutat més saludable, sostenible i participativa.</p>
+      <ul class="valors">
+        <li><strong>Activitat física:</strong> fomentar la pràctica regular d'esport en tots els grups d'edat.</li>
+        <li><strong>Accessibilitat i inclusió:</strong> que els espais siguin accessibles per a tothom, sense importar les capacitats de cadascú.</li>
+        <li><strong>Ús responsable:</strong> respectar les instal·lacions, el material i la resta d'usuaris.</li>
+        <li><strong>Manteniment preventiu:</strong> detectar els desperfectes aviat per evitar que els equipaments es deteriorin.</li>
+        <li><strong>Participació ciutadana:</strong> implicar la població a identificar necessitats i proposar millores.</li>
+        <li><strong>Sostenibilitat:</strong> aprofitar millor els espais que ja existeixen i gestionar-los de manera eficient.</li>
+      </ul>
+      </div>
+      <figure class="figura-lateral">
+        <img src="../img/VelaDeMar2.png" alt="Una persona fent equilibris sobre una tauleta blava, a la sorra, davant de l'Espai de Mar" loading="lazy">
+        <figcaption>Instal·lació Esportiva Espai de Mar · Vela (Ciutat Vella)</figcaption>
+      </figure>
+      </div>
+
+      <!-- ========== DUES VERSIONS DE LA WEB ========== -->
+      <h2>Una web, dues versions</h2>
+      <p>PlayBCN es desenvolupa dues vegades amb la mateixa temàtica: aquesta versió està feta des de zero amb HTML, CSS i JavaScript, i l'altra amb <a href="https://playbcn1.wordpress.com/">WordPress.com</a>. Així en podem comparar el funcionament, els avantatges i les limitacions.</p>
+      <p class="nota">Nota: aquesta versió acadèmica utilitza informació i estats de demostració. La disponibilitat, l'estat de manteniment i els avisos són orientatius, i no es poden fer reserves reals ni enviar incidències a l'Ajuntament.</p>
+
+      <!-- ========== MILLORES DE FUTUR ========== -->
+      <h2>Què podria arribar</h2>
+      <ul class="valors">
+        <li>Un mapa 3D de Barcelona amb els espais i els colors de cada tipologia.</li>
+        <li>Reserves reals, comptes d'usuari i un servidor per guardar les incidències i fer-ne el seguiment.</li>
+        <li>Notificacions sobre l'estat de les incidències i els canvis de disponibilitat.</li>
+      </ul>
+
+      <!-- ========== AUTORS ========== -->
+      <h2>Qui som</h2>
+      <p>PlayBCN és el projecte final de Programació d'Aplicacions a Internet (PAI), del Grau de Gestió de Ciutats Intel·ligents i Sostenibles de la UAB, curs 2026–2027. L'han fet Pau Gracia Hortigón, Marc Esteban Álvarez i Pol Riera Llatje.</p>
+
+      <div class="accions"> <!-- Mateixos botons que la portada -->
+        <a class="boto" href="espais.html">Explora els espais</a>
+        <a class="boto boto-secundari" href="contacte.html">Comunica una incidència</a>
+      </div>
+
+    </section>
+  </main>
+
+  <!-- ========== PEU DE PÀGINA ========== -->
+  <footer class="peu">
+    <p>PlayBCN · Projecte final de PAI · UAB</p>
+    <p><a href="https://playbcn1.wordpress.com/">Versió WordPress.com</a></p>
+  </footer>
+
+  <script src="../js/menu.js"></script> <!-- Menú del mòbil; al final perquè l'HTML ja existeixi quan s'executi -->
+</body>
+</html>

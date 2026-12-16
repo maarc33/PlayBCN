@@ -1,0 +1,403 @@
+/* =====================================================================
+   cataleg.css · Estils de pagines/espais.html
+   (filtres, llegenda, targetes, carrusel i fitxa de l'espai)
+   Es carrega DESPRÉS de style.css i en reutilitza les variables.
+   ===================================================================== */
+
+/* ---------- 0) AJUSTOS GENERALS ---------- */
+
+/* L'atribut "hidden" ha de guanyar sempre, encara que un element tingui "display: flex" */
+[hidden] { display: none !important; }
+
+/* Text només per a lectors de pantalla (no es veu, però es llegeix) */
+.visualment-ocult {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+/* Quan la fitxa és oberta, la pàgina de darrere no es desplaça */
+body:has(dialog[open]) { overflow: hidden; }
+
+/* Vora de focus ben visible per a qui navega amb teclat */
+.filtres input:focus-visible,
+.filtres select:focus-visible,
+.filtres button:focus-visible,
+.llegenda-boto:focus-visible,
+.targeta-boto:focus-visible,
+.carrusel:focus-visible,
+.carrusel-fletxa:focus-visible,
+.fitxa button:focus-visible,
+.fitxa input:focus-visible,
+.fitxa select:focus-visible,
+.fitxa a:focus-visible {
+  outline: 3px solid var(--color-primari);
+  outline-offset: 2px;
+}
+
+/* ---------- 1) CERCADOR I FILTRES ---------- */
+.filtres {
+  display: grid;                       /* graella de camps */
+  grid-template-columns: 1fr;          /* mòbil: un camp per fila */
+  gap: 0.9rem;
+  margin: 1.5rem 0;
+  padding: 1.25rem;
+  background: var(--color-blanc);
+  border: 1px solid var(--color-vora);
+  border-radius: var(--radi);
+}
+
+.filtres .camp { display: flex; flex-direction: column; gap: 0.3rem; }
+.filtres label { font-weight: 700; font-size: 0.9rem; }
+
+.filtres input,
+.filtres select {
+  width: 100%;
+  padding: 0.6rem 0.7rem;
+  font: inherit;                       /* mateixa lletra que la resta de la pàgina */
+  color: var(--color-text);
+  background: var(--color-blanc);
+  border: 1px solid #6b7280;           /* vora fosca: contrast suficient */
+  border-radius: 8px;
+}
+
+.filtres .botons { display: flex; justify-content: flex-end; }
+.filtres button {
+  padding: 0.6rem 1.2rem;
+  font: inherit;
+  font-weight: 700;
+  color: var(--color-primari);
+  background: transparent;
+  border: 2px solid var(--color-primari);
+  border-radius: 999px;
+  cursor: pointer;
+}
+.filtres button:hover { background: var(--color-primari); color: var(--color-blanc); }
+
+/* ---------- 2) LLEGENDA DE TIPOLOGIES ---------- */
+.llegenda-llista {
+  list-style: none;
+  margin: 0.75rem 0 1.5rem;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;                     /* si no caben, passen a la línia següent */
+  gap: 0.5rem;
+}
+
+.llegenda-boto {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.3rem 0.8rem 0.3rem 0.5rem;
+  font: inherit;
+  font-size: 0.88rem;
+  color: var(--color-text);
+  background: var(--color-blanc);
+  border: 1px solid #6b7280;
+  border-radius: 999px;
+  cursor: pointer;
+}
+.llegenda-boto:hover { background: var(--color-accent-suau); border-color: var(--color-accent-fosc); }
+.llegenda-boto[aria-pressed="true"] {  /* tipologia que s'està filtrant */
+  background: var(--color-primari);
+  color: var(--color-blanc);
+  border-color: var(--color-primari);
+  font-weight: 700;
+}
+
+.llegenda-color {
+  width: 1rem;
+  height: 1rem;
+  border-radius: 50%;
+  border: 1px solid rgba(0, 0, 0, 0.35);
+  flex: none;
+}
+
+/* ---------- 3) RESULTATS I CARRUSEL ---------- */
+.comptador { font-weight: 700; margin: 0 0 0.5rem; }
+
+.carrusel-zona {
+  display: flex;                       /* fletxa - carrusel - fletxa */
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.carrusel {
+  flex: 1;
+  min-width: 0;                        /* permet que el carrusel es faci més estret que el seu contingut */
+  list-style: none;
+  margin: 0;
+  padding: 0.5rem 0.25rem 1rem;
+  display: flex;
+  gap: 1rem;
+  overflow-x: auto;                    /* desplaçament horitzontal (lliscar amb el dit) */
+  scroll-snap-type: x mandatory;       /* cada targeta s'ajusta a l'inici en deixar anar */
+  scroll-padding-inline: 0.25rem;      /* l'ajust respecta el farciment: la primera targeta no es "menja" la vora */
+}
+
+.carrusel-fletxa {
+  display: none;                       /* al mòbil es llisca amb el dit: no calen fletxes */
+  flex: none;
+  width: 2.75rem;
+  height: 2.75rem;
+  font-size: 1.8rem;
+  line-height: 1;
+  color: var(--color-primari);
+  background: var(--color-blanc);
+  border: 2px solid var(--color-primari);
+  border-radius: 50%;
+  cursor: pointer;
+}
+.carrusel-fletxa:hover { background: var(--color-accent); border-color: var(--color-accent); color: var(--color-primari); }
+.carrusel-fletxa[aria-disabled="true"] { opacity: 0.35; cursor: default; }
+.carrusel-fletxa[aria-disabled="true"]:hover { background: var(--color-blanc); border-color: var(--color-primari); color: var(--color-primari); }
+
+/* Cada targeta té el color de la seva tipologia (variable --color-tipologia, posada per cataleg.js) */
+.targeta {
+  flex: 0 0 min(280px, 80%);           /* ample fix: 280 px, o el 80 % si la pantalla és molt petita */
+  scroll-snap-align: start;
+  background: var(--color-blanc);
+  border: 1px solid var(--color-vora);
+  border-top: 6px solid var(--color-tipologia, var(--color-primari));
+  border-radius: var(--radi);
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.targeta-boto {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  height: 100%;
+  padding: 0;
+  font: inherit;
+  color: inherit;
+  text-align: left;
+  background: transparent;
+  border: 0;
+  cursor: pointer;
+}
+.targeta:hover { box-shadow: 0 6px 16px rgba(0, 0, 0, 0.18); }
+
+.targeta-foto {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;                   /* la foto omple el requadre sense deformar-se */
+  background: #e5e7eb;                 /* color mentre carrega */
+}
+
+.targeta-cos {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.35rem;
+  padding: 0.9rem;
+}
+.targeta-nom { font-size: 1.05rem; line-height: 1.25; }
+.targeta-lloc { font-size: 0.88rem; color: #374151; }
+
+/* Etiqueta amb el nom de la tipologia, del color de la tipologia */
+.etiqueta-tipologia {
+  display: inline-block;
+  margin: 0;
+  padding: 0.15rem 0.65rem;
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--text-tipologia, #ffffff);
+  background: var(--color-tipologia, var(--color-primari));
+  border-radius: 999px;
+}
+
+/* Estat de manteniment: puntet de color + text (el color mai és l'única pista) */
+.estat {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  margin: 0;
+  font-size: 0.85rem;
+  font-weight: 700;
+}
+.estat::before {
+  content: "";
+  width: 0.75rem;
+  height: 0.75rem;
+  border-radius: 50%;
+  background: #6b7280;
+  border: 1px solid rgba(0, 0, 0, 0.35);
+}
+.estat-bo::before { background: var(--estat-bo); }
+.estat-manteniment::before { background: var(--estat-manteniment); }
+.estat-incidencia::before { background: var(--estat-incidencia); }
+.estat-fora::before { background: var(--estat-fora); }
+
+/* Cap espai coincideix amb els filtres */
+.sense-resultats {
+  padding: 2rem 1rem;
+  text-align: center;
+  background: var(--color-blanc);
+  border: 2px dashed var(--color-vora);
+  border-radius: var(--radi);
+}
+.sense-resultats .boto {               /* botó de style.css (taronja amb text negre); aquí només ajustem la lletra */
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+/* ---------- 4) FITXA DE L'ESPAI (finestra modal <dialog>) ---------- */
+.fitxa {
+  width: min(760px, calc(100% - 1.5rem));
+  max-height: calc(100dvh - 1.5rem);
+  padding: 0;
+  color: var(--color-text);
+  background: var(--color-blanc);
+  border: 0;
+  border-radius: var(--radi);
+  overflow: auto;                      /* si la fitxa és llarga, es desplaça dins la finestra */
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.4);
+}
+.fitxa::backdrop { background: rgba(0, 0, 0, 0.65); } /* fons fosc de darrere */
+
+.fitxa-contingut { padding: 0.5rem 1.25rem 1.5rem; }
+
+.fitxa-tancar {
+  position: sticky;                    /* es queda visible mentre es desplaça la fitxa */
+  top: 0.4rem;
+  z-index: 2;
+  display: block;
+  width: 2.5rem;
+  height: 2.5rem;
+  margin: 0 0 0.25rem auto;
+  font-size: 1.6rem;
+  line-height: 1;
+  color: var(--color-blanc);
+  background: var(--color-primari);
+  border: 2px solid var(--color-blanc);
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+.galeria { margin: 0; }
+.galeria-foto {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  background: #e5e7eb;
+  border-radius: 8px;
+}
+.galeria-peu { margin-top: 0.3rem; font-size: 0.85rem; color: #4b5563; }
+
+.miniatures {
+  list-style: none;
+  margin: 0.5rem 0 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+.miniatura {
+  width: 4.5rem;
+  height: 3.4rem;
+  padding: 0;
+  overflow: hidden;
+  background: transparent;
+  border: 3px solid transparent;
+  border-radius: 8px;
+  cursor: pointer;
+}
+.miniatura img { width: 100%; height: 100%; object-fit: cover; }
+.miniatura[aria-current="true"] { border-color: var(--color-accent); } /* foto que s'està veient */
+
+.fitxa-capcalera { margin: 1rem 0 0.5rem; }
+.fitxa-capcalera h2 { margin: 0.5rem 0 0.25rem; font-size: 1.6rem; }
+.fitxa-ubicacio { margin: 0 0 0.5rem; color: #374151; }
+.fitxa h3 { margin: 1.5rem 0 0.4rem; font-size: 1.15rem; }
+
+/* Selector de data i franja */
+.fitxa-disponibilitat {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.75rem;
+}
+.fitxa .camp { display: flex; flex-direction: column; gap: 0.3rem; }
+.fitxa .camp label { font-weight: 700; font-size: 0.9rem; }
+.fitxa .camp input,
+.fitxa .camp select {
+  padding: 0.6rem 0.7rem;
+  font: inherit;
+  border: 1px solid #6b7280;
+  border-radius: 8px;
+  background: var(--color-blanc);
+}
+
+/* Resposta a "està disponible?" */
+.resultat-disponibilitat {
+  margin: 0.75rem 0;
+  padding: 0.75rem 1rem;
+  background: #f3f4f6;
+  border-left: 5px solid #6b7280;
+  border-radius: 6px;
+}
+.resultat-disponibilitat.si { background: #e3f4e8; border-left-color: var(--estat-bo); }
+.resultat-disponibilitat.no { background: #fde8e8; border-left-color: var(--estat-fora); }
+
+/* Taula setmanal */
+.taula-contenidor {
+  position: relative;                  /* els textos ocults (position: absolute) queden dins d'aquest contenidor */
+  overflow-x: auto;                    /* si la taula no hi cap al mòbil, es desplaça */
+}
+.taula-disponibilitat {
+  width: 100%;
+  min-width: 440px;
+  border-collapse: collapse;
+  text-align: center;
+}
+.taula-disponibilitat caption { padding: 0.3rem 0; font-weight: 700; text-align: left; }
+.taula-disponibilitat th,
+.taula-disponibilitat td { padding: 0.45rem; border: 1px solid var(--color-vora); }
+.taula-disponibilitat thead th { background: var(--color-primari); color: var(--color-blanc); border-color: var(--color-primari); }
+.taula-disponibilitat tbody th { text-align: left; background: var(--color-fons); }
+.taula-disponibilitat td.si { background: #e3f4e8; color: #1b5e2e; font-weight: 700; }
+.taula-disponibilitat td.no { background: #f3f4f6; color: #6b7280; }
+
+/* Avisos */
+.avisos { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.5rem; }
+.avisos li {
+  padding: 0.6rem 0.9rem;
+  background: var(--color-accent-suau);
+  border-left: 5px solid var(--color-accent);
+  border-radius: 6px;
+}
+.avisos li.sense-avisos { background: #f3f4f6; border-left-color: #9ca3af; }
+
+/* Botons de la fitxa: mateixos colors que a la portada (principal taronja, secundari amb contorn negre).
+   Aquí només ajustem la lletra, perquè el botó "Tanca" és un <button> i no un enllaç. */
+.fitxa-accions { justify-content: flex-start; margin-top: 1.5rem; }
+.fitxa-accions .boto {
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+.fitxa-accions .boto-secundari { background: transparent; }
+.fitxa-accions .boto-secundari:hover { background: var(--color-primari); }
+
+/* ---------- 5) PANTALLES MITJANES I GRANS ---------- */
+@media (min-width: 600px) {
+  .filtres { grid-template-columns: repeat(2, 1fr); }
+  .camp-cerca, .filtres .botons { grid-column: 1 / -1; }  /* el cercador i el botó ocupen tot l'ample */
+  .fitxa-disponibilitat { grid-template-columns: 1fr 1fr; }
+  .carrusel-fletxa { display: block; }                    /* ara sí que mostrem les fletxes */
+  .fitxa-contingut { padding: 0.5rem 2rem 2rem; }
+}
+
+@media (min-width: 900px) {
+  .filtres { grid-template-columns: repeat(3, 1fr); }
+}
+
+/* Si l'usuari ha demanat menys moviment, treiem les transicions */
+@media (prefers-reduced-motion: reduce) {
+  * { scroll-behavior: auto !important; transition: none !important; }
+}
