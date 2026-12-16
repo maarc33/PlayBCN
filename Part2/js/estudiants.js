@@ -86,32 +86,6 @@ function exercici02() {
 
 }
 
-
-// CONNECTEM ELS EXERCICIS AMB EL MENÚ.
-
-document.getElementById("exer01").addEventListener("click", function(event) {
-  event.preventDefault();
-  exercici01();
-});
-
-document.getElementById("exer02").addEventListener("click", function(event) {
-  event.preventDefault();
-  exercici02();
-});
-
-document.getElementById("exer03").addEventListener("click", function(event) {
-  event.preventDefault();
-  exercici03();
-});
-
-document.getElementById("exer04").addEventListener("click", function(event) {
-  event.preventDefault();
-  exercici04();
-});
-
-// EXERCICIS PENDENTS.
-
-
 function exercici03() {
 
   const resultats = document.getElementById("resultats");
@@ -226,3 +200,25 @@ function exercici04() {
   actualitzaResultat();
 
 }
+
+// CONNECTEM ELS EXERCICIS AMB EL MENÚ.
+
+document.getElementById("exer01").addEventListener("click", function(event) {
+  event.preventDefault();
+  exercici01();
+});
+
+document.getElementById("exer02").addEventListener("click", function(event) {
+  event.preventDefault();
+  exercici02();
+});
+
+document.getElementById("exer03").addEventListener("click", function(event) {
+  event.preventDefault();
+  exercici03();
+});
+
+document.getElementById("exer04").addEventListener("click", function(event) {
+  event.preventDefault();
+  exercici04();
+});
